@@ -1,6 +1,13 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.54';
 import { COURSE_NAMES, courseCodeOf } from '../../shared/courseNames.ts';
 
+import { writtenForms } from '../../shared/cedWritten.js';
+import { psychologyWritten } from '../../shared/psychWritten.js';
+const practiceForms = new Map([...writtenForms,...psychologyWritten].map(q=>[q.id,{
+  type:'free_response',course_code:q.course || 'AP_PSYCH',question_text:q.question_text,
+  correct_answer:q.sample_response,rubric:q.scoring.flatMap(({points,criterion})=>Array(points).fill(criterion))
+}]));
+
 const GRADING_MODEL = 'claude-sonnet-5';
 const MAX_ANSWER_CHARS = 8000;
 
@@ -70,7 +77,7 @@ export default async function (req) {
       return Response.json({ error: `Answer is longer than ${MAX_ANSWER_CHARS} characters` }, { status: 400 });
     }
 
-    const question = await base44.entities.Question.get(body.question_id)
+    const question = practiceForms.get(body.question_id) || await base44.entities.Question.get(body.question_id)
       .catch((e) => (e.status === 404 ? null : Promise.reject(e)));
     if (!question || question.type !== 'free_response' || !question.rubric?.length) {
       return Response.json({ error: 'Written question not found' }, { status: 404 });

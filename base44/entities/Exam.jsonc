@@ -39,6 +39,7 @@
       ],
       "default": "pending"
     },
+    "ced_revision": {"type":"string"},
     "questions": {
       "type": "array",
       "items": {

@@ -2,70 +2,28 @@ import { useState, useEffect, useRef } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { base44 } from "@/api/base44Client";
 import { useAuth } from "@/lib/AuthContext";
-import { byCourseCode } from "@/lib/legacyFields";
+import { loadExamBank } from '@/lib/cedRepository';
+import { practicePercent, restoreExamQuestions, selectExamQuestions } from '@/lib/cedExam';
 import { ChevronLeft, ChevronRight, Clock, CheckCircle, AlertCircle, Flag } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 import { Link } from "react-router-dom";
 import MathText from "@/components/MathText";
-import shuffle from "lodash/shuffle";
 import { Textarea } from "@/components/ui/textarea";
 import ExamWrittenReview from "@/components/practice/ExamWrittenReview";
 
 const isWritten = (q) => q.type === "free_response";
 
 // A multiple-choice question is worth one point; a written question is worth one point per scoring-guide point.
-const tally = (questions, answers, written) => {
+const tally = (questions, answers, written, exam) => {
   const choice = questions.filter(q => !isWritten(q));
   const essays = questions.filter(isWritten);
   const correct = choice.filter(q => answers[q.id] === q.ans).length;
   const earned = essays.reduce((sum, q) => sum + (written[q.id]?.score || 0), 0);
   const possible = essays.reduce((sum, q) => sum + q.rubric.length, 0);
-  const score = Math.round(((correct + earned) / (choice.length + possible)) * 100);
+  const score = practicePercent(exam, choice, essays, correct, written);
   return { choice, essays, correct, earned, possible, score };
-};
-
-// Sample question generator (in production, questions come from DB via LLM)
-const generateSampleQuestions = (count, courseId) => {
-  const templates = [
-    {
-      q: "Which of the following statements about limits is true?",
-      opts: ["A limit must equal the function value at that point", "A limit can exist even if the function is undefined at that point", "Limits only exist for continuous functions", "If f(a) = L, then lim(x→a) f(x) = L always"],
-      ans: "B",
-      exp: "A limit describes the behavior of a function near a point, not necessarily at the point itself."
-    },
-    {
-      q: "If f(x) = 3x² - 2x + 1, what is f'(x)?",
-      opts: ["6x - 2", "3x - 2", "6x + 1", "3x² - 2"],
-      ans: "A",
-      exp: "Using the power rule: d/dx[3x²] = 6x, d/dx[-2x] = -2, d/dx[1] = 0. So f'(x) = 6x - 2."
-    },
-    {
-      q: "Which data display is most appropriate for showing the distribution of a quantitative variable?",
-      opts: ["Bar chart", "Pie chart", "Histogram", "Scatter plot"],
-      ans: "C",
-      exp: "A histogram shows the distribution of a single quantitative variable by grouping data into intervals."
-    },
-    {
-      q: "What is the probability that two independent events A and B both occur?",
-      opts: ["P(A) + P(B)", "P(A) × P(B)", "P(A) + P(B) - P(A∩B)", "P(A|B) × P(B)"],
-      ans: "B",
-      exp: "For independent events, P(A and B) = P(A) × P(B)."
-    },
-    {
-      q: "Which statement best describes Newton's Second Law?",
-      opts: ["Objects at rest stay at rest", "For every action there is an equal and opposite reaction", "Force equals mass times acceleration", "The net work done equals the change in kinetic energy"],
-      ans: "C",
-      exp: "Newton's Second Law states F = ma, meaning force equals mass times acceleration."
-    }
-  ];
-
-  return Array.from({ length: count }, (_, i) => {
-    const t = templates[i % templates.length];
-    return { id: i + 1, ...t, answered: null };
-  });
 };
 
 export default function PracticeExam() {
@@ -79,10 +37,13 @@ export default function PracticeExam() {
   const [flagged, setFlagged] = useState(new Set());
   const [timeLeft, setTimeLeft] = useState(null);
   const [submitted, setSubmitted] = useState(false);
-  const [showExplanation, setShowExplanation] = useState(false);
+
   const [written, setWritten] = useState({});
   const [grading, setGrading] = useState(false);
   const timerRef = useRef(null);
+  const submitting = useRef(false);
+  const [error,setError]=useState('');
+  const submitRef=useRef(null);
 
   useEffect(() => {
     loadExam();
@@ -94,22 +55,12 @@ export default function PracticeExam() {
       const e = await base44.entities.Exam.filter({ id: examId });
       if (e.length > 0) {
         setExam(e[0]);
-        const questionBank = await base44.entities.Question.filter({ ...byCourseCode(e[0].course_code ?? e[0].course_id), is_active: true }, "created_date", 2000);
-        const filteredBank = e[0].unit_id ? questionBank.filter(q => q.unit_id === e[0].unit_id) : questionBank;
+        const questionBank=await loadExamBank(e[0]);
         let picked;
-        if (e[0].questions?.length) {
-          // Resume: keep the same question set already assigned to this exam
-          const byId = new Map(questionBank.map(q => [q.id, q]));
-          picked = e[0].questions.map(id => byId.get(id)).filter(Boolean);
-        } else {
-          // New exam: a random draw from the bank, multiple choice first, then the written section
-          picked = [
-            ...shuffle(filteredBank.filter(q => !isWritten(q))).slice(0, e[0].total_questions || 10),
-            ...shuffle(filteredBank.filter(isWritten)).slice(0, e[0].free_response_count || 0),
-          ];
-          if (picked.length) {
-            base44.entities.Exam.update(e[0].id, { questions: picked.map(q => q.id) }).catch(() => {});
-          }
+        if (e[0].questions?.length) picked=restoreExamQuestions(e[0].questions,questionBank);
+        else {
+          picked=selectExamQuestions(e[0],questionBank);
+          await base44.entities.Exam.update(e[0].id,{questions:picked.map(q=>q.id)});
         }
         const selectedQuestions = picked
           .map((q, index) => ({
@@ -119,32 +70,46 @@ export default function PracticeExam() {
             ans: q.correct_answer,
             exp: q.explanation,
             type: q.type,
+            response_type:q.response_type,
             rubric: q.rubric || [],
             answered: null,
             number: index + 1
           }));
         setQuestions(selectedQuestions);
         const mins = e[0].time_limit_minutes || (e[0].total_questions <= 10 ? 15 : e[0].total_questions <= 20 ? 30 : 90);
-        setTimeLeft(mins * 60);
-        setAnswers(e[0].answers || {});
-        timerRef.current = setInterval(() => {
-          setTimeLeft(t => {
-            if (t <= 1) { clearInterval(timerRef.current); handleSubmit(); return 0; }
-            return t - 1;
-          });
-        }, 1000);
-      }
-    } catch (e) {}
+        let draft={};
+        if (e[0].status!=='completed') {
+          try { draft=JSON.parse(sessionStorage.getItem('exam-draft:'+user.id+':'+examId) || '{}'); } catch {}
+        }
+        setAnswers({...e[0].answers,...draft});
+        if (e[0].status==='completed') {
+          setWritten(e[0].free_response_results || {});
+          setSubmitted(true);
+        } else {
+          const deadline = Date.parse(e[0].started_at || e[0].created_date) + mins*60000;
+          const remaining=()=>Math.max(0,Math.ceil((deadline-Date.now())/1000));
+          setTimeLeft(remaining());
+          timerRef.current=setInterval(()=>setTimeLeft(remaining()),1000);
+        }
+      } else setError('This exam could not be found.');
+    } catch (err) { setError(err.message || 'The exam could not be loaded.'); }
   };
 
   const handleAnswer = (questionId, answer) => {
-    setAnswers(prev => ({ ...prev, [questionId]: answer }));
-    setShowExplanation(false);
+    setAnswers(prev => {
+      const next = {...prev,[questionId]:answer};
+      try {sessionStorage.setItem('exam-draft:'+user.id+':'+examId,JSON.stringify(next));} catch {}
+      return next;
+    });
+
   };
 
   const handleSubmit = async () => {
+    if (submitting.current || !questions.length) return;
+    submitting.current=true;
     clearInterval(timerRef.current);
     setGrading(true);
+    setError('');
     // Written answers are scored by AI; an unanswered one scores zero without a grading call.
     const essays = questions.filter(isWritten);
     const graded = await Promise.allSettled(essays.map(q =>
@@ -152,6 +117,12 @@ export default function PracticeExam() {
         ? base44.functions.invoke("gradeFreeResponse", { question_id: q.id, answer: answers[q.id] }).then(res => res.data)
         : { score: 0, max: q.rubric.length, points: [], feedback: "" }
     ));
+    if (graded.some(r=>r.status==='rejected' || !Number.isFinite(r.value?.score))) {
+      setError('Some written responses could not be scored. Your answers are still here. Retry submission.');
+      setGrading(false);
+      submitting.current=false;
+      return;
+    }
     const results = {};
     essays.forEach((q, i) => {
       if (graded[i].status === "fulfilled") results[q.id] = graded[i].value;
@@ -159,16 +130,27 @@ export default function PracticeExam() {
     try {
       await base44.entities.Exam.update(examId, {
         status: "completed",
-        score: tally(questions, answers, results).score,
+        score: tally(questions, answers, results, exam).score,
         answers,
         free_response_results: results,
         completed_at: new Date().toISOString()
       });
-    } catch (e) {}
+    } catch (err) {
+      setError('Your results could not be saved. Retry submission.');
+      setGrading(false);
+      submitting.current=false;
+      return;
+    }
+    try {sessionStorage.removeItem('exam-draft:'+user.id+':'+examId);} catch {}
     setWritten(results);
     setGrading(false);
     setSubmitted(true);
   };
+
+  submitRef.current=handleSubmit;
+  useEffect(()=>{
+    if (timeLeft===0 && questions.length && !submitted && !error) submitRef.current();
+  },[timeLeft,questions.length,submitted,error]);
 
   const formatTime = (s) => {
     const m = Math.floor(s / 60);
@@ -176,6 +158,7 @@ export default function PracticeExam() {
     return `${m}:${sec.toString().padStart(2, "0")}`;
   };
 
+  if (error && !questions.length) return <div role="alert" className="p-6">{error} <Button onClick={()=>navigate("/practice")}>Back to Practice</Button></div>;
   if (!exam) {
     return <div className="flex items-center justify-center h-64"><div className="w-8 h-8 border-4 border-primary border-t-transparent rounded-full animate-spin" /></div>;
   }
@@ -201,7 +184,7 @@ export default function PracticeExam() {
   }
 
   if (submitted) {
-    const { choice, essays, correct, earned, possible, score } = tally(questions, answers, written);
+    const { choice, essays, correct, earned, possible, score } = tally(questions, answers, written, exam);
     return (
       <div className="p-6 max-w-2xl mx-auto space-y-6">
         <Card className="border-border/50">
@@ -219,7 +202,7 @@ export default function PracticeExam() {
             <div className="mt-6 grid grid-cols-3 gap-4 text-center">
               <div><p className="text-2xl font-bold text-green-500">{correct}</p><p className="text-xs text-muted-foreground">Correct</p></div>
               <div><p className="text-2xl font-bold text-red-500">{choice.length - correct}</p><p className="text-xs text-muted-foreground">Incorrect</p></div>
-              <div><p className="text-2xl font-bold text-foreground">{score >= 70 ? "Pass" : "Retry"}</p><p className="text-xs text-muted-foreground">Result</p></div>
+              <div><p className="text-2xl font-bold text-foreground">{questions.length}</p><p className="text-xs text-muted-foreground">Questions</p></div>
             </div>
             <div className="flex gap-3 mt-8">
               <Button variant="outline" className="flex-1" onClick={() => navigate("/practice")}>New Exam</Button>
@@ -272,6 +255,7 @@ export default function PracticeExam() {
 
   return (
     <div className="flex flex-col h-full">
+      {error && <p role="alert" className="p-3 text-destructive">{error}</p>}
       {/* Header */}
       <div className="border-b border-border/50 bg-background/95 backdrop-blur px-6 py-3 flex items-center gap-4">
         <Link to="/practice" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors flex-shrink-0">
@@ -342,7 +326,7 @@ export default function PracticeExam() {
             ) : (
             <div className="space-y-3">
               {q.opts.map((opt, i) => {
-                const letter = ["A", "B", "C", "D"][i];
+                const letter = String.fromCharCode(65+i);
                 return (
                   <button
                     key={letter}

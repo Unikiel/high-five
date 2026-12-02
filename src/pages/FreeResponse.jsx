@@ -4,13 +4,14 @@ import shuffle from "lodash/shuffle";
 import { base44 } from "@/api/base44Client";
 import { useAuth } from "@/lib/AuthContext";
 import { COURSES } from "@/lib/courseData";
-import { byCourseCode, byCourseCodeAndUnit, byStudent, courseCodeOf } from "@/lib/legacyFields";
+import { byStudent, courseCodeOf } from "@/lib/legacyFields";
 import { Button } from "@/components/ui/button";
 import {
   Select, SelectContent, SelectItem, SelectTrigger, SelectValue
 } from "@/components/ui/select";
 import BackLink from "@/components/BackLink";
 import FreeResponseDeck from "@/components/practice/FreeResponseDeck";
+import { loadQuestionBank, loadCurriculum } from '@/lib/cedRepository';
 
 export default function FreeResponse() {
   const { user } = useAuth();
@@ -18,6 +19,7 @@ export default function FreeResponse() {
   const [courseCode, setCourseCode] = useState("");
   const [unitNumber, setUnitNumber] = useState("all");
   const [questions, setQuestions] = useState(null);
+  const [error, setError] = useState('');
 
   useEffect(() => {
     base44.entities.Enrollment.filter(byStudent(user)).then((enrollments) => {
@@ -31,15 +33,16 @@ export default function FreeResponse() {
     if (!courseCode) return;
     let cancelled = false;
     setQuestions(null);
+    setError('');
     (async () => {
-      const filter = { ...byCourseCode(courseCode), type: "free_response", is_active: true };
+      let rows = (await loadQuestionBank(courseCode)).filter((q) => q.type === 'free_response');
       if (unitNumber !== "all") {
-        const units = await base44.entities.Unit.filter(byCourseCodeAndUnit(courseCode, Number(unitNumber)));
-        filter.unit_id = units[0]?.id || "__none__";
+        const { units } = await loadCurriculum(courseCode);
+        const unitId = units.find((unit) => unit.unit_number === Number(unitNumber))?.id;
+        rows = rows.filter((q) => q.unit_id === unitId);
       }
-      const rows = await base44.entities.Question.filter(filter, "created_date", 500);
       if (!cancelled) setQuestions(shuffle(rows));
-    })();
+    })().catch(() => { if (!cancelled) { setError('Written practice could not be loaded. Please try again.'); setQuestions([]); } });
     return () => { cancelled = true; };
   }, [courseCode, unitNumber]);
 
@@ -85,7 +88,7 @@ export default function FreeResponse() {
               </SelectContent>
             </Select>
           </div>
-          <FreeResponseDeck key={`${courseCode}-${unitNumber}`} questions={questions} />
+          {error ? <p role="alert" className="text-destructive">{error}</p> : <FreeResponseDeck key={`${courseCode}-${unitNumber}`} questions={questions} />}
         </>
       )}
     </div>

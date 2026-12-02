@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import MathText from "@/components/MathText";
 
-const LETTERS = ["A", "B", "C", "D"];
+const LETTERS = ["A", "B", "C", "D", "E"];
 
 const OPTION_STYLES = {
   idle: "border-border hover:border-primary/40 hover:bg-muted/30",

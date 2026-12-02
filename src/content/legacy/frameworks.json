@@ -1,0 +1,7941 @@
+{
+ "AP_CALC_AB": {
+  "code": "AP_CALC_AB",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+   "effective": "Fall 2020, 2026–27 clarifications"
+  },
+  "units": [
+   {
+    "number": 1,
+    "title": "Limits and Continuity",
+    "topics": [
+     {
+      "id": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "page": 38,
+      "legacyTopics": [
+       "1.1"
+      ],
+      "knowledge": [
+       "CHA-1.A.1",
+       "CHA-1.A.2",
+       "CHA-1.A.3"
+      ]
+     },
+     {
+      "id": "1.2",
+      "title": "Defining Limits and Using Limit Notation",
+      "page": 39,
+      "legacyTopics": [
+       "1.2"
+      ],
+      "knowledge": [
+       "LIM-1.A.1",
+       "LIM-1.B.1"
+      ]
+     },
+     {
+      "id": "1.3",
+      "title": "Estimating Limit Values from Graphs",
+      "page": 40,
+      "legacyTopics": [
+       "1.3"
+      ],
+      "knowledge": [
+       "LIM-1.C.1",
+       "LIM-1.C.2",
+       "LIM-1.C.3",
+       "LIM-1.C.4"
+      ]
+     },
+     {
+      "id": "1.4",
+      "title": "Estimating Limit Values from Tables",
+      "page": 41,
+      "legacyTopics": [
+       "1.4"
+      ],
+      "knowledge": [
+       "LIM-1.C.5"
+      ]
+     },
+     {
+      "id": "1.5",
+      "title": "Determining Limits Using Algebraic Properties of Limits",
+      "page": 42,
+      "legacyTopics": [
+       "1.5"
+      ],
+      "knowledge": [
+       "LIM-1.D.1",
+       "LIM-1.D.2"
+      ]
+     },
+     {
+      "id": "1.6",
+      "title": "Determining Limits Using Algebraic Manipulation",
+      "page": 43,
+      "legacyTopics": [
+       "1.6"
+      ],
+      "knowledge": [
+       "LIM-1.E.1"
+      ]
+     },
+     {
+      "id": "1.7",
+      "title": "Selecting Procedures for Determining Limits",
+      "page": 44,
+      "legacyTopics": [
+       "1.7"
+      ],
+      "knowledge": [
+       "Skill 1.C"
+      ]
+     },
+     {
+      "id": "1.8",
+      "title": "Determining Limits Using the Squeeze Theorem",
+      "page": 45,
+      "legacyTopics": [
+       "1.8"
+      ],
+      "knowledge": [
+       "LIM-1.E.2"
+      ]
+     },
+     {
+      "id": "1.9",
+      "title": "Connecting Multiple Representations of Limits",
+      "page": 46,
+      "legacyTopics": [
+       "1.9"
+      ],
+      "knowledge": [
+       "Skill 2.C"
+      ]
+     },
+     {
+      "id": "1.10",
+      "title": "Exploring Types of Discontinuities",
+      "page": 47,
+      "legacyTopics": [
+       "1.10"
+      ],
+      "knowledge": [
+       "LIM-2.A.1"
+      ]
+     },
+     {
+      "id": "1.11",
+      "title": "Defining Continuity at a Point",
+      "page": 48,
+      "legacyTopics": [
+       "1.11"
+      ],
+      "knowledge": [
+       "LIM-2.A.2"
+      ]
+     },
+     {
+      "id": "1.12",
+      "title": "Confirming Continuity over an Interval",
+      "page": 49,
+      "legacyTopics": [
+       "1.12"
+      ],
+      "knowledge": [
+       "LIM-2.B.1",
+       "LIM-2.B.2"
+      ]
+     },
+     {
+      "id": "1.13",
+      "title": "Removing Discontinuities",
+      "page": 50,
+      "legacyTopics": [
+       "1.13"
+      ],
+      "knowledge": [
+       "LIM-2.C.1",
+       "LIM-2.C.2"
+      ]
+     },
+     {
+      "id": "1.14",
+      "title": "Connecting Infinite Limits and Vertical Asymptotes",
+      "page": 51,
+      "legacyTopics": [
+       "1.14"
+      ],
+      "knowledge": [
+       "LIM-2.D.1",
+       "LIM-2.D.2"
+      ]
+     },
+     {
+      "id": "1.15",
+      "title": "Connecting Limits at Infinity and Horizontal Asymptotes",
+      "page": 52,
+      "legacyTopics": [
+       "1.15"
+      ],
+      "knowledge": [
+       "LIM-2.D.3",
+       "LIM-2.D.4",
+       "LIM-2.D.5"
+      ]
+     },
+     {
+      "id": "1.16",
+      "title": "Working with the Intermediate Value Theorem (IVT)",
+      "page": 53,
+      "legacyTopics": [
+       "1.16"
+      ],
+      "knowledge": [
+       "FUN-1.A.1"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "topics": [
+     {
+      "id": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "page": 60,
+      "legacyTopics": [
+       "2.1"
+      ],
+      "knowledge": [
+       "CHA-2.A.1",
+       "CHA-2.B.1"
+      ]
+     },
+     {
+      "id": "2.2",
+      "title": "Defining the Derivative of a Function and Using Derivative Notation",
+      "page": 61,
+      "legacyTopics": [
+       "2.2"
+      ],
+      "knowledge": [
+       "CHA-2.B.2",
+       "CHA-2.B.3",
+       "CHA-2.B.4",
+       "CHA-2.C.1"
+      ]
+     },
+     {
+      "id": "2.3",
+      "title": "Estimating Derivatives of a Function at a Point",
+      "page": 62,
+      "legacyTopics": [
+       "2.3"
+      ],
+      "knowledge": [
+       "CHA-2.D.1",
+       "CHA-2.D.2"
+      ]
+     },
+     {
+      "id": "2.4",
+      "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist",
+      "page": 63,
+      "legacyTopics": [
+       "2.4"
+      ],
+      "knowledge": [
+       "FUN-2.A.1",
+       "FUN-2.A.2"
+      ]
+     },
+     {
+      "id": "2.5",
+      "title": "Applying the Power Rule",
+      "page": 64,
+      "legacyTopics": [
+       "2.5"
+      ],
+      "knowledge": [
+       "FUN-3.A.1"
+      ]
+     },
+     {
+      "id": "2.6",
+      "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple",
+      "page": 65,
+      "legacyTopics": [
+       "2.6"
+      ],
+      "knowledge": [
+       "FUN-3.A.2",
+       "FUN-3.A.3"
+      ]
+     },
+     {
+      "id": "2.7",
+      "title": "Derivatives of sine, cosine, the exponential and the natural logarithm",
+      "page": 66,
+      "legacyTopics": [
+       "2.7"
+      ],
+      "knowledge": [
+       "FUN-3.A.4",
+       "LIM-3.A.1"
+      ]
+     },
+     {
+      "id": "2.8",
+      "title": "The Product Rule",
+      "page": 67,
+      "legacyTopics": [
+       "2.8"
+      ],
+      "knowledge": [
+       "FUN-3.B.1"
+      ]
+     },
+     {
+      "id": "2.9",
+      "title": "The Quotient Rule",
+      "page": 68,
+      "legacyTopics": [
+       "2.9"
+      ],
+      "knowledge": [
+       "FUN-3.B.2"
+      ]
+     },
+     {
+      "id": "2.10",
+      "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions",
+      "page": 69,
+      "legacyTopics": [
+       "2.10"
+      ],
+      "knowledge": [
+       "FUN-3.B.3"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 3,
+    "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+    "topics": [
+     {
+      "id": "3.1",
+      "title": "The Chain Rule",
+      "page": 75,
+      "legacyTopics": [
+       "3.1"
+      ],
+      "knowledge": [
+       "FUN-3.C.1"
+      ]
+     },
+     {
+      "id": "3.2",
+      "title": "Implicit Differentiation",
+      "page": 76,
+      "legacyTopics": [
+       "3.2"
+      ],
+      "knowledge": [
+       "FUN-3.D.1"
+      ]
+     },
+     {
+      "id": "3.3",
+      "title": "Differentiating Inverse Functions",
+      "page": 77,
+      "legacyTopics": [
+       "3.3"
+      ],
+      "knowledge": [
+       "FUN-3.E.1"
+      ]
+     },
+     {
+      "id": "3.4",
+      "title": "Differentiating Inverse Trigonometric Functions",
+      "page": 78,
+      "legacyTopics": [
+       "3.4"
+      ],
+      "knowledge": [
+       "FUN-3.E.2"
+      ]
+     },
+     {
+      "id": "3.5",
+      "title": "Selecting Procedures for Calculating Derivatives",
+      "page": 79,
+      "legacyTopics": [
+       "3.5"
+      ],
+      "knowledge": [
+       "Skill 1.C"
+      ]
+     },
+     {
+      "id": "3.6",
+      "title": "Calculating Higher - Order Derivatives",
+      "page": 80,
+      "legacyTopics": [
+       "3.6"
+      ],
+      "knowledge": [
+       "FUN-3.F.1",
+       "FUN-3.F.2"
+      ]
+     }
+    ],
+    "weight": "5–10%"
+   },
+   {
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "topics": [
+     {
+      "id": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "page": 87,
+      "legacyTopics": [
+       "4.1"
+      ],
+      "knowledge": [
+       "CHA-3.A.1",
+       "CHA-3.A.2",
+       "CHA-3.A.3"
+      ]
+     },
+     {
+      "id": "4.2",
+      "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration",
+      "page": 88,
+      "legacyTopics": [
+       "4.2"
+      ],
+      "knowledge": [
+       "CHA-3.B.1"
+      ]
+     },
+     {
+      "id": "4.3",
+      "title": "Rates of Change in Applied Contexts Other Than Motion",
+      "page": 89,
+      "legacyTopics": [
+       "4.3"
+      ],
+      "knowledge": [
+       "CHA-3.C.1"
+      ]
+     },
+     {
+      "id": "4.4",
+      "title": "Introduction to Related Rates",
+      "page": 90,
+      "legacyTopics": [
+       "4.4"
+      ],
+      "knowledge": [
+       "CHA-3.D.1",
+       "CHA-3.D.2"
+      ]
+     },
+     {
+      "id": "4.5",
+      "title": "Solving Related Rates Problems",
+      "page": 91,
+      "legacyTopics": [
+       "4.5"
+      ],
+      "knowledge": [
+       "CHA-3.E.1"
+      ]
+     },
+     {
+      "id": "4.6",
+      "title": "Approximating Values of a Function Using Local Linearity and Linearization",
+      "page": 92,
+      "legacyTopics": [
+       "4.6"
+      ],
+      "knowledge": [
+       "CHA-3.F.1",
+       "CHA-3.F.2"
+      ]
+     },
+     {
+      "id": "4.7",
+      "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms",
+      "page": 93,
+      "legacyTopics": [
+       "4.7"
+      ],
+      "knowledge": [
+       "LIM-4.A.1",
+       "LIM-4.A.2"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "topics": [
+     {
+      "id": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "page": 99,
+      "legacyTopics": [
+       "5.1"
+      ],
+      "knowledge": [
+       "FUN-1.B.1"
+      ]
+     },
+     {
+      "id": "5.2",
+      "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
+      "page": 100,
+      "legacyTopics": [
+       "5.2"
+      ],
+      "knowledge": [
+       "FUN-1.C.1",
+       "FUN-1.C.2",
+       "FUN-1.C.3"
+      ]
+     },
+     {
+      "id": "5.3",
+      "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
+      "page": 101,
+      "legacyTopics": [
+       "5.3"
+      ],
+      "knowledge": [
+       "FUN-4.A.1"
+      ]
+     },
+     {
+      "id": "5.4",
+      "title": "Using the First Derivative Test to Determine Relative (Local) Extrema",
+      "page": 102,
+      "legacyTopics": [
+       "5.4"
+      ],
+      "knowledge": [
+       "FUN-4.A.2"
+      ]
+     },
+     {
+      "id": "5.5",
+      "title": "Using the Candidates Test to Determine Absolute (Global) Extrema",
+      "page": 103,
+      "legacyTopics": [
+       "5.5"
+      ],
+      "knowledge": [
+       "FUN-4.A.3"
+      ]
+     },
+     {
+      "id": "5.6",
+      "title": "Determining Concavity of Functions over Their Domains",
+      "page": 104,
+      "legacyTopics": [
+       "5.6"
+      ],
+      "knowledge": [
+       "FUN-4.A.4",
+       "FUN-4.A.5",
+       "FUN-4.A.6"
+      ]
+     },
+     {
+      "id": "5.7",
+      "title": "Using the Second Derivative Test to Determine Extrema",
+      "page": 105,
+      "legacyTopics": [
+       "5.7"
+      ],
+      "knowledge": [
+       "FUN-4.A.7",
+       "FUN-4.A.8"
+      ]
+     },
+     {
+      "id": "5.8",
+      "title": "Sketching Graphs of Functions and Their Derivatives",
+      "page": 106,
+      "legacyTopics": [
+       "5.8"
+      ],
+      "knowledge": [
+       "FUN-4.A.9",
+       "FUN-4.A.10"
+      ]
+     },
+     {
+      "id": "5.9",
+      "title": "Connecting a Function, Its First Derivative, and Its Second Derivative",
+      "page": 107,
+      "legacyTopics": [
+       "5.9"
+      ],
+      "knowledge": [
+       "FUN-4.A.11"
+      ]
+     },
+     {
+      "id": "5.10",
+      "title": "Introduction to Optimization Problems",
+      "page": 108,
+      "legacyTopics": [
+       "5.10"
+      ],
+      "knowledge": [
+       "FUN-4.B.1"
+      ]
+     },
+     {
+      "id": "5.11",
+      "title": "Solving Optimization Problems",
+      "page": 109,
+      "legacyTopics": [
+       "5.10"
+      ],
+      "knowledge": [
+       "FUN-4.C.1"
+      ]
+     },
+     {
+      "id": "5.12",
+      "title": "Exploring Behaviors of Implicit Relations",
+      "page": 110,
+      "legacyTopics": [
+       "5.11"
+      ],
+      "knowledge": [
+       "FUN-4.D.1",
+       "FUN-4.E.1",
+       "FUN-4.E.2"
+      ]
+     }
+    ],
+    "weight": "15–20%"
+   },
+   {
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "topics": [
+     {
+      "id": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "page": 118,
+      "legacyTopics": [
+       "6.1"
+      ],
+      "knowledge": [
+       "CHA-4.A.1",
+       "CHA-4.A.2",
+       "CHA-4.A.3",
+       "CHA-4.A.4"
+      ]
+     },
+     {
+      "id": "6.2",
+      "title": "Approximating Areas with Riemann Sums",
+      "page": 119,
+      "legacyTopics": [
+       "6.2"
+      ],
+      "knowledge": [
+       "LIM-5.A.1",
+       "LIM-5.A.2",
+       "LIM-5.A.3",
+       "LIM-5.A.4"
+      ]
+     },
+     {
+      "id": "6.3",
+      "title": "Riemann Sums, Summation Notation, and Definite Integral Notation",
+      "page": 120,
+      "legacyTopics": [
+       "6.3"
+      ],
+      "knowledge": [
+       "LIM-5.B.1",
+       "LIM-5.B.2",
+       "LIM-5.C.1",
+       "LIM-5.C.2"
+      ]
+     },
+     {
+      "id": "6.4",
+      "title": "The Fundamental Theorem of Calculus and Accumulation Functions",
+      "page": 121,
+      "legacyTopics": [
+       "6.4"
+      ],
+      "knowledge": [
+       "FUN-5.A.1",
+       "FUN-5.A.2"
+      ]
+     },
+     {
+      "id": "6.5",
+      "title": "Interpreting the Behavior of Accumulation Functions Involving Area",
+      "page": 122,
+      "legacyTopics": [
+       "6.5"
+      ],
+      "knowledge": [
+       "FUN-5.A.3"
+      ]
+     },
+     {
+      "id": "6.6",
+      "title": "Applying Properties of Definite Integrals",
+      "page": 123,
+      "legacyTopics": [
+       "6.6"
+      ],
+      "knowledge": [
+       "FUN-6.A.1",
+       "FUN-6.A.2",
+       "FUN-6.A.3"
+      ]
+     },
+     {
+      "id": "6.7",
+      "title": "The Fundamental Theorem of Calculus and Definite Integrals",
+      "page": 124,
+      "legacyTopics": [
+       "6.7"
+      ],
+      "knowledge": [
+       "FUN-6.B.1",
+       "FUN-6.B.2",
+       "FUN-6.B.3"
+      ]
+     },
+     {
+      "id": "6.8",
+      "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation",
+      "page": 125,
+      "legacyTopics": [
+       "6.8"
+      ],
+      "knowledge": [
+       "FUN-6.C.1",
+       "FUN-6.C.2",
+       "FUN-6.C.3"
+      ]
+     },
+     {
+      "id": "6.9",
+      "title": "Integrating Using Substitution",
+      "page": 126,
+      "legacyTopics": [
+       "6.9"
+      ],
+      "knowledge": [
+       "FUN-6.D.1",
+       "FUN-6.D.2"
+      ]
+     },
+     {
+      "id": "6.10",
+      "title": "Integrating Functions Using Long Division and Completing the Square",
+      "page": 127,
+      "legacyTopics": [
+       "6.10"
+      ],
+      "knowledge": [
+       "FUN-6.D.3"
+      ]
+     },
+     {
+      "id": "6.14",
+      "title": "Selecting Techniques for Antidifferentiation",
+      "page": 131,
+      "legacyTopics": [
+       "6.9"
+      ],
+      "knowledge": [
+       "Skill 1.C"
+      ]
+     }
+    ],
+    "weight": "15–20%"
+   },
+   {
+    "number": 7,
+    "title": "Differential Equations",
+    "topics": [
+     {
+      "id": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "page": 137,
+      "legacyTopics": [
+       "7.1"
+      ],
+      "knowledge": [
+       "FUN-7.A.1"
+      ]
+     },
+     {
+      "id": "7.2",
+      "title": "Verifying Solutions for Differential Equations",
+      "page": 138,
+      "legacyTopics": [
+       "7.2"
+      ],
+      "knowledge": [
+       "FUN-7.B.1",
+       "FUN-7.B.2"
+      ]
+     },
+     {
+      "id": "7.3",
+      "title": "Sketching Slope Fields",
+      "page": 139,
+      "legacyTopics": [
+       "7.3"
+      ],
+      "knowledge": [
+       "FUN-7.C.1",
+       "FUN-7.C.2"
+      ]
+     },
+     {
+      "id": "7.4",
+      "title": "Reasoning Using Slope Fields",
+      "page": 140,
+      "legacyTopics": [
+       "7.4"
+      ],
+      "knowledge": [
+       "FUN-7.C.3"
+      ]
+     },
+     {
+      "id": "7.6",
+      "title": "Finding General Solutions Using Separation of Variables",
+      "page": 142,
+      "legacyTopics": [
+       "7.6"
+      ],
+      "knowledge": [
+       "FUN-7.D.1",
+       "FUN-7.D.2"
+      ]
+     },
+     {
+      "id": "7.7",
+      "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+      "page": 143,
+      "legacyTopics": [
+       "7.7"
+      ],
+      "knowledge": [
+       "FUN-7.E.1",
+       "FUN-7.E.2",
+       "FUN-7.E.3"
+      ]
+     },
+     {
+      "id": "7.8",
+      "title": "Exponential Models with Differential Equations",
+      "page": 144,
+      "legacyTopics": [
+       "7.8"
+      ],
+      "knowledge": [
+       "FUN-7.G.1",
+       "FUN-7.F.1",
+       "FUN-7.F.2"
+      ]
+     }
+    ],
+    "weight": "5–10%"
+   },
+   {
+    "number": 8,
+    "title": "Applications of Integration",
+    "topics": [
+     {
+      "id": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "page": 152,
+      "legacyTopics": [
+       "8.1"
+      ],
+      "knowledge": [
+       "CHA-4.B.1"
+      ]
+     },
+     {
+      "id": "8.2",
+      "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals",
+      "page": 153,
+      "legacyTopics": [
+       "8.2"
+      ],
+      "knowledge": [
+       "CHA-4.C.1"
+      ]
+     },
+     {
+      "id": "8.3",
+      "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
+      "page": 154,
+      "legacyTopics": [
+       "8.3"
+      ],
+      "knowledge": [
+       "CHA-4.D.1",
+       "CHA-4.D.2",
+       "CHA-4.E.1"
+      ]
+     },
+     {
+      "id": "8.4",
+      "title": "Area between curves expressed as functions of x",
+      "page": 155,
+      "legacyTopics": [
+       "8.4"
+      ],
+      "knowledge": [
+       "CHA-5.A.1"
+      ]
+     },
+     {
+      "id": "8.5",
+      "title": "Area between curves expressed as functions of y",
+      "page": 156,
+      "legacyTopics": [
+       "8.5"
+      ],
+      "knowledge": [
+       "CHA-5.A.2"
+      ]
+     },
+     {
+      "id": "8.6",
+      "title": "Finding the Area Between Curves That Intersect at More Than Two Points",
+      "page": 157,
+      "legacyTopics": [
+       "8.4"
+      ],
+      "knowledge": [
+       "CHA-5.A.3"
+      ]
+     },
+     {
+      "id": "8.7",
+      "title": "Volumes with Cross Sections: Squares and Rectangles",
+      "page": 158,
+      "legacyTopics": [
+       "8.6"
+      ],
+      "knowledge": [
+       "CHA-5.B.1"
+      ]
+     },
+     {
+      "id": "8.8",
+      "title": "Volumes with Cross Sections: Triangles and Semicircles",
+      "page": 159,
+      "legacyTopics": [
+       "8.6"
+      ],
+      "knowledge": [
+       "CHA-5.B.2",
+       "CHA-5.B.3"
+      ]
+     },
+     {
+      "id": "8.9",
+      "title": "Disc method about the x- or y-axis",
+      "page": 160,
+      "legacyTopics": [
+       "8.7"
+      ],
+      "knowledge": [
+       "CHA-5.C.1"
+      ]
+     },
+     {
+      "id": "8.10",
+      "title": "Volume with Disc Method: Revolving Around Other Axes",
+      "page": 161,
+      "legacyTopics": [
+       "8.7"
+      ],
+      "knowledge": [
+       "CHA-5.C.2"
+      ]
+     },
+     {
+      "id": "8.11",
+      "title": "Washer method about the x- or y-axis",
+      "page": 162,
+      "legacyTopics": [
+       "8.8"
+      ],
+      "knowledge": [
+       "CHA-5.C.3"
+      ]
+     },
+     {
+      "id": "8.12",
+      "title": "Volume with Washer Method: Revolving Around Other Axes",
+      "page": 163,
+      "legacyTopics": [
+       "8.8"
+      ],
+      "knowledge": [
+       "CHA-5.C.4"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   }
+  ]
+ },
+ "AP_CALC_BC": {
+  "code": "AP_CALC_BC",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-calculus-ab-and-bc-course-and-exam-description.pdf",
+   "effective": "Fall 2020, 2026–27 clarifications"
+  },
+  "units": [
+   {
+    "number": 1,
+    "title": "Limits and Continuity",
+    "topics": [
+     {
+      "id": "1.1",
+      "title": "Introducing Calculus: Can Change Occur at an Instant?",
+      "page": 38,
+      "legacyTopics": [
+       "1.1"
+      ],
+      "knowledge": [
+       "CHA-1.A.1",
+       "CHA-1.A.2",
+       "CHA-1.A.3"
+      ]
+     },
+     {
+      "id": "1.2",
+      "title": "Defining Limits and Using Limit Notation",
+      "page": 39,
+      "legacyTopics": [
+       "1.2"
+      ],
+      "knowledge": [
+       "LIM-1.A.1",
+       "LIM-1.B.1"
+      ]
+     },
+     {
+      "id": "1.3",
+      "title": "Estimating Limit Values from Graphs",
+      "page": 40,
+      "legacyTopics": [
+       "1.3"
+      ],
+      "knowledge": [
+       "LIM-1.C.1",
+       "LIM-1.C.2",
+       "LIM-1.C.3",
+       "LIM-1.C.4"
+      ]
+     },
+     {
+      "id": "1.4",
+      "title": "Estimating Limit Values from Tables",
+      "page": 41,
+      "legacyTopics": [
+       "1.4"
+      ],
+      "knowledge": [
+       "LIM-1.C.5"
+      ]
+     },
+     {
+      "id": "1.5",
+      "title": "Determining Limits Using Algebraic Properties of Limits",
+      "page": 42,
+      "legacyTopics": [
+       "1.5"
+      ],
+      "knowledge": [
+       "LIM-1.D.1",
+       "LIM-1.D.2"
+      ]
+     },
+     {
+      "id": "1.6",
+      "title": "Determining Limits Using Algebraic Manipulation",
+      "page": 43,
+      "legacyTopics": [
+       "1.6"
+      ],
+      "knowledge": [
+       "LIM-1.E.1"
+      ]
+     },
+     {
+      "id": "1.7",
+      "title": "Selecting Procedures for Determining Limits",
+      "page": 44,
+      "legacyTopics": [
+       "1.7"
+      ],
+      "knowledge": [
+       "Skill 1.C"
+      ]
+     },
+     {
+      "id": "1.8",
+      "title": "Determining Limits Using the Squeeze Theorem",
+      "page": 45,
+      "legacyTopics": [
+       "1.8"
+      ],
+      "knowledge": [
+       "LIM-1.E.2"
+      ]
+     },
+     {
+      "id": "1.9",
+      "title": "Connecting Multiple Representations of Limits",
+      "page": 46,
+      "legacyTopics": [
+       "1.9"
+      ],
+      "knowledge": [
+       "Skill 2.C"
+      ]
+     },
+     {
+      "id": "1.10",
+      "title": "Exploring Types of Discontinuities",
+      "page": 47,
+      "legacyTopics": [
+       "1.10"
+      ],
+      "knowledge": [
+       "LIM-2.A.1"
+      ]
+     },
+     {
+      "id": "1.11",
+      "title": "Defining Continuity at a Point",
+      "page": 48,
+      "legacyTopics": [
+       "1.11"
+      ],
+      "knowledge": [
+       "LIM-2.A.2"
+      ]
+     },
+     {
+      "id": "1.12",
+      "title": "Confirming Continuity over an Interval",
+      "page": 49,
+      "legacyTopics": [
+       "1.12"
+      ],
+      "knowledge": [
+       "LIM-2.B.1",
+       "LIM-2.B.2"
+      ]
+     },
+     {
+      "id": "1.13",
+      "title": "Removing Discontinuities",
+      "page": 50,
+      "legacyTopics": [
+       "1.13"
+      ],
+      "knowledge": [
+       "LIM-2.C.1",
+       "LIM-2.C.2"
+      ]
+     },
+     {
+      "id": "1.14",
+      "title": "Connecting Infinite Limits and Vertical Asymptotes",
+      "page": 51,
+      "legacyTopics": [
+       "1.14"
+      ],
+      "knowledge": [
+       "LIM-2.D.1",
+       "LIM-2.D.2"
+      ]
+     },
+     {
+      "id": "1.15",
+      "title": "Connecting Limits at Infinity and Horizontal Asymptotes",
+      "page": 52,
+      "legacyTopics": [
+       "1.15"
+      ],
+      "knowledge": [
+       "LIM-2.D.3",
+       "LIM-2.D.4",
+       "LIM-2.D.5"
+      ]
+     },
+     {
+      "id": "1.16",
+      "title": "Working with the Intermediate Value Theorem (IVT)",
+      "page": 53,
+      "legacyTopics": [
+       "1.16"
+      ],
+      "knowledge": [
+       "FUN-1.A.1"
+      ]
+     }
+    ],
+    "weight": "5–10%"
+   },
+   {
+    "number": 2,
+    "title": "Differentiation: Definition and Fundamental Properties",
+    "topics": [
+     {
+      "id": "2.1",
+      "title": "Defining Average and Instantaneous Rates of Change at a Point",
+      "page": 60,
+      "legacyTopics": [
+       "2.1"
+      ],
+      "knowledge": [
+       "CHA-2.A.1",
+       "CHA-2.B.1"
+      ]
+     },
+     {
+      "id": "2.2",
+      "title": "Defining the Derivative of a Function and Using Derivative Notation",
+      "page": 61,
+      "legacyTopics": [
+       "2.2"
+      ],
+      "knowledge": [
+       "CHA-2.B.2",
+       "CHA-2.B.3",
+       "CHA-2.B.4",
+       "CHA-2.C.1"
+      ]
+     },
+     {
+      "id": "2.3",
+      "title": "Estimating Derivatives of a Function at a Point",
+      "page": 62,
+      "legacyTopics": [
+       "2.3"
+      ],
+      "knowledge": [
+       "CHA-2.D.1",
+       "CHA-2.D.2"
+      ]
+     },
+     {
+      "id": "2.4",
+      "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist",
+      "page": 63,
+      "legacyTopics": [
+       "2.4"
+      ],
+      "knowledge": [
+       "FUN-2.A.1",
+       "FUN-2.A.2"
+      ]
+     },
+     {
+      "id": "2.5",
+      "title": "Applying the Power Rule",
+      "page": 64,
+      "legacyTopics": [
+       "2.5"
+      ],
+      "knowledge": [
+       "FUN-3.A.1"
+      ]
+     },
+     {
+      "id": "2.6",
+      "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple",
+      "page": 65,
+      "legacyTopics": [
+       "2.6"
+      ],
+      "knowledge": [
+       "FUN-3.A.2",
+       "FUN-3.A.3"
+      ]
+     },
+     {
+      "id": "2.7",
+      "title": "Derivatives of sine, cosine, the exponential and the natural logarithm",
+      "page": 66,
+      "legacyTopics": [
+       "2.7"
+      ],
+      "knowledge": [
+       "FUN-3.A.4",
+       "LIM-3.A.1"
+      ]
+     },
+     {
+      "id": "2.8",
+      "title": "The Product Rule",
+      "page": 67,
+      "legacyTopics": [
+       "2.8"
+      ],
+      "knowledge": [
+       "FUN-3.B.1"
+      ]
+     },
+     {
+      "id": "2.9",
+      "title": "The Quotient Rule",
+      "page": 68,
+      "legacyTopics": [
+       "2.9"
+      ],
+      "knowledge": [
+       "FUN-3.B.2"
+      ]
+     },
+     {
+      "id": "2.10",
+      "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions",
+      "page": 69,
+      "legacyTopics": [
+       "2.10"
+      ],
+      "knowledge": [
+       "FUN-3.B.3"
+      ]
+     }
+    ],
+    "weight": "5–10%"
+   },
+   {
+    "number": 3,
+    "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+    "topics": [
+     {
+      "id": "3.1",
+      "title": "The Chain Rule",
+      "page": 75,
+      "legacyTopics": [
+       "3.1"
+      ],
+      "knowledge": [
+       "FUN-3.C.1"
+      ]
+     },
+     {
+      "id": "3.2",
+      "title": "Implicit Differentiation",
+      "page": 76,
+      "legacyTopics": [
+       "3.2"
+      ],
+      "knowledge": [
+       "FUN-3.D.1"
+      ]
+     },
+     {
+      "id": "3.3",
+      "title": "Differentiating Inverse Functions",
+      "page": 77,
+      "legacyTopics": [
+       "3.3"
+      ],
+      "knowledge": [
+       "FUN-3.E.1"
+      ]
+     },
+     {
+      "id": "3.4",
+      "title": "Differentiating Inverse Trigonometric Functions",
+      "page": 78,
+      "legacyTopics": [
+       "3.4"
+      ],
+      "knowledge": [
+       "FUN-3.E.2"
+      ]
+     },
+     {
+      "id": "3.5",
+      "title": "Selecting Procedures for Calculating Derivatives",
+      "page": 79,
+      "legacyTopics": [
+       "3.5"
+      ],
+      "knowledge": [
+       "Skill 1.C"
+      ]
+     },
+     {
+      "id": "3.6",
+      "title": "Calculating Higher - Order Derivatives",
+      "page": 80,
+      "legacyTopics": [
+       "3.6"
+      ],
+      "knowledge": [
+       "FUN-3.F.1",
+       "FUN-3.F.2"
+      ]
+     }
+    ],
+    "weight": "5–10%"
+   },
+   {
+    "number": 4,
+    "title": "Contextual Applications of Differentiation",
+    "topics": [
+     {
+      "id": "4.1",
+      "title": "Interpreting the Meaning of the Derivative in Context",
+      "page": 87,
+      "legacyTopics": [
+       "4.1"
+      ],
+      "knowledge": [
+       "CHA-3.A.1",
+       "CHA-3.A.2",
+       "CHA-3.A.3"
+      ]
+     },
+     {
+      "id": "4.2",
+      "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration",
+      "page": 88,
+      "legacyTopics": [
+       "4.2"
+      ],
+      "knowledge": [
+       "CHA-3.B.1"
+      ]
+     },
+     {
+      "id": "4.3",
+      "title": "Rates of Change in Applied Contexts Other Than Motion",
+      "page": 89,
+      "legacyTopics": [
+       "4.3"
+      ],
+      "knowledge": [
+       "CHA-3.C.1"
+      ]
+     },
+     {
+      "id": "4.4",
+      "title": "Introduction to Related Rates",
+      "page": 90,
+      "legacyTopics": [
+       "4.4"
+      ],
+      "knowledge": [
+       "CHA-3.D.1",
+       "CHA-3.D.2"
+      ]
+     },
+     {
+      "id": "4.5",
+      "title": "Solving Related Rates Problems",
+      "page": 91,
+      "legacyTopics": [
+       "4.5"
+      ],
+      "knowledge": [
+       "CHA-3.E.1"
+      ]
+     },
+     {
+      "id": "4.6",
+      "title": "Approximating Values of a Function Using Local Linearity and Linearization",
+      "page": 92,
+      "legacyTopics": [
+       "4.6"
+      ],
+      "knowledge": [
+       "CHA-3.F.1",
+       "CHA-3.F.2"
+      ]
+     },
+     {
+      "id": "4.7",
+      "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms",
+      "page": 93,
+      "legacyTopics": [
+       "4.7"
+      ],
+      "knowledge": [
+       "LIM-4.A.1",
+       "LIM-4.A.2"
+      ]
+     }
+    ],
+    "weight": "5–10%"
+   },
+   {
+    "number": 5,
+    "title": "Analytical Applications of Differentiation",
+    "topics": [
+     {
+      "id": "5.1",
+      "title": "Using the Mean Value Theorem",
+      "page": 99,
+      "legacyTopics": [
+       "5.1"
+      ],
+      "knowledge": [
+       "FUN-1.B.1"
+      ]
+     },
+     {
+      "id": "5.2",
+      "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
+      "page": 100,
+      "legacyTopics": [
+       "5.2"
+      ],
+      "knowledge": [
+       "FUN-1.C.1",
+       "FUN-1.C.2",
+       "FUN-1.C.3"
+      ]
+     },
+     {
+      "id": "5.3",
+      "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
+      "page": 101,
+      "legacyTopics": [
+       "5.3"
+      ],
+      "knowledge": [
+       "FUN-4.A.1"
+      ]
+     },
+     {
+      "id": "5.4",
+      "title": "Using the First Derivative Test to Determine Relative (Local) Extrema",
+      "page": 102,
+      "legacyTopics": [
+       "5.4"
+      ],
+      "knowledge": [
+       "FUN-4.A.2"
+      ]
+     },
+     {
+      "id": "5.5",
+      "title": "Using the Candidates Test to Determine Absolute (Global) Extrema",
+      "page": 103,
+      "legacyTopics": [
+       "5.5"
+      ],
+      "knowledge": [
+       "FUN-4.A.3"
+      ]
+     },
+     {
+      "id": "5.6",
+      "title": "Determining Concavity of Functions over Their Domains",
+      "page": 104,
+      "legacyTopics": [
+       "5.6"
+      ],
+      "knowledge": [
+       "FUN-4.A.4",
+       "FUN-4.A.5",
+       "FUN-4.A.6"
+      ]
+     },
+     {
+      "id": "5.7",
+      "title": "Using the Second Derivative Test to Determine Extrema",
+      "page": 105,
+      "legacyTopics": [
+       "5.7"
+      ],
+      "knowledge": [
+       "FUN-4.A.7",
+       "FUN-4.A.8"
+      ]
+     },
+     {
+      "id": "5.8",
+      "title": "Sketching Graphs of Functions and Their Derivatives",
+      "page": 106,
+      "legacyTopics": [
+       "5.8"
+      ],
+      "knowledge": [
+       "FUN-4.A.9",
+       "FUN-4.A.10"
+      ]
+     },
+     {
+      "id": "5.9",
+      "title": "Connecting a Function, Its First Derivative, and Its Second Derivative",
+      "page": 107,
+      "legacyTopics": [
+       "5.9"
+      ],
+      "knowledge": [
+       "FUN-4.A.11"
+      ]
+     },
+     {
+      "id": "5.10",
+      "title": "Introduction to Optimization Problems",
+      "page": 108,
+      "legacyTopics": [
+       "5.10"
+      ],
+      "knowledge": [
+       "FUN-4.B.1"
+      ]
+     },
+     {
+      "id": "5.11",
+      "title": "Solving Optimization Problems",
+      "page": 109,
+      "legacyTopics": [
+       "5.10"
+      ],
+      "knowledge": [
+       "FUN-4.C.1"
+      ]
+     },
+     {
+      "id": "5.12",
+      "title": "Exploring Behaviors of Implicit Relations",
+      "page": 110,
+      "legacyTopics": [
+       "5.11"
+      ],
+      "knowledge": [
+       "FUN-4.D.1",
+       "FUN-4.E.1",
+       "FUN-4.E.2"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 6,
+    "title": "Integration and Accumulation of Change",
+    "topics": [
+     {
+      "id": "6.1",
+      "title": "Exploring Accumulations of Change",
+      "page": 118,
+      "legacyTopics": [
+       "6.1"
+      ],
+      "knowledge": [
+       "CHA-4.A.1",
+       "CHA-4.A.2",
+       "CHA-4.A.3",
+       "CHA-4.A.4"
+      ]
+     },
+     {
+      "id": "6.2",
+      "title": "Approximating Areas with Riemann Sums",
+      "page": 119,
+      "legacyTopics": [
+       "6.2"
+      ],
+      "knowledge": [
+       "LIM-5.A.1",
+       "LIM-5.A.2",
+       "LIM-5.A.3",
+       "LIM-5.A.4"
+      ]
+     },
+     {
+      "id": "6.3",
+      "title": "Riemann Sums, Summation Notation, and Definite Integral Notation",
+      "page": 120,
+      "legacyTopics": [
+       "6.3"
+      ],
+      "knowledge": [
+       "LIM-5.B.1",
+       "LIM-5.B.2",
+       "LIM-5.C.1",
+       "LIM-5.C.2"
+      ]
+     },
+     {
+      "id": "6.4",
+      "title": "The Fundamental Theorem of Calculus and Accumulation Functions",
+      "page": 121,
+      "legacyTopics": [
+       "6.4"
+      ],
+      "knowledge": [
+       "FUN-5.A.1",
+       "FUN-5.A.2"
+      ]
+     },
+     {
+      "id": "6.5",
+      "title": "Interpreting the Behavior of Accumulation Functions Involving Area",
+      "page": 122,
+      "legacyTopics": [
+       "6.5"
+      ],
+      "knowledge": [
+       "FUN-5.A.3"
+      ]
+     },
+     {
+      "id": "6.6",
+      "title": "Applying Properties of Definite Integrals",
+      "page": 123,
+      "legacyTopics": [
+       "6.6"
+      ],
+      "knowledge": [
+       "FUN-6.A.1",
+       "FUN-6.A.2",
+       "FUN-6.A.3"
+      ]
+     },
+     {
+      "id": "6.7",
+      "title": "The Fundamental Theorem of Calculus and Definite Integrals",
+      "page": 124,
+      "legacyTopics": [
+       "6.7"
+      ],
+      "knowledge": [
+       "FUN-6.B.1",
+       "FUN-6.B.2",
+       "FUN-6.B.3"
+      ]
+     },
+     {
+      "id": "6.8",
+      "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation",
+      "page": 125,
+      "legacyTopics": [
+       "6.8"
+      ],
+      "knowledge": [
+       "FUN-6.C.1",
+       "FUN-6.C.2",
+       "FUN-6.C.3"
+      ]
+     },
+     {
+      "id": "6.9",
+      "title": "Integrating Using Substitution",
+      "page": 126,
+      "legacyTopics": [
+       "6.9"
+      ],
+      "knowledge": [
+       "FUN-6.D.1",
+       "FUN-6.D.2"
+      ]
+     },
+     {
+      "id": "6.10",
+      "title": "Integrating Functions Using Long Division and Completing the Square",
+      "page": 127,
+      "legacyTopics": [
+       "6.10"
+      ],
+      "knowledge": [
+       "FUN-6.D.3"
+      ]
+     },
+     {
+      "id": "6.11",
+      "title": "Integrating Using Integration by Parts",
+      "page": 128,
+      "legacyTopics": [],
+      "knowledge": [
+       "FUN-6.E.1"
+      ]
+     },
+     {
+      "id": "6.12",
+      "title": "Integrating Using Linear Partial Fractions",
+      "page": 129,
+      "legacyTopics": [],
+      "knowledge": [
+       "FUN-6.F.1"
+      ]
+     },
+     {
+      "id": "6.13",
+      "title": "Evaluating Improper Integrals",
+      "page": 130,
+      "legacyTopics": [],
+      "knowledge": [
+       "LIM-6.A.1",
+       "LIM-6.A.2"
+      ]
+     },
+     {
+      "id": "6.14",
+      "title": "Selecting Techniques for Antidifferentiation",
+      "page": 131,
+      "legacyTopics": [
+       "6.9"
+      ],
+      "knowledge": [
+       "Skill 1.C"
+      ]
+     }
+    ],
+    "weight": "15–20%"
+   },
+   {
+    "number": 7,
+    "title": "Differential Equations",
+    "topics": [
+     {
+      "id": "7.1",
+      "title": "Modeling Situations with Differential Equations",
+      "page": 137,
+      "legacyTopics": [
+       "7.1"
+      ],
+      "knowledge": [
+       "FUN-7.A.1"
+      ]
+     },
+     {
+      "id": "7.2",
+      "title": "Verifying Solutions for Differential Equations",
+      "page": 138,
+      "legacyTopics": [
+       "7.2"
+      ],
+      "knowledge": [
+       "FUN-7.B.1",
+       "FUN-7.B.2"
+      ]
+     },
+     {
+      "id": "7.3",
+      "title": "Sketching Slope Fields",
+      "page": 139,
+      "legacyTopics": [
+       "7.3"
+      ],
+      "knowledge": [
+       "FUN-7.C.1",
+       "FUN-7.C.2"
+      ]
+     },
+     {
+      "id": "7.4",
+      "title": "Reasoning Using Slope Fields",
+      "page": 140,
+      "legacyTopics": [
+       "7.4"
+      ],
+      "knowledge": [
+       "FUN-7.C.3"
+      ]
+     },
+     {
+      "id": "7.5",
+      "title": "Approximating Solutions Using Euler’s Method",
+      "page": 141,
+      "legacyTopics": [
+       "7.5"
+      ],
+      "knowledge": [
+       "FUN-7.C.4"
+      ]
+     },
+     {
+      "id": "7.6",
+      "title": "Finding General Solutions Using Separation of Variables",
+      "page": 142,
+      "legacyTopics": [
+       "7.6"
+      ],
+      "knowledge": [
+       "FUN-7.D.1",
+       "FUN-7.D.2"
+      ]
+     },
+     {
+      "id": "7.7",
+      "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+      "page": 143,
+      "legacyTopics": [
+       "7.7"
+      ],
+      "knowledge": [
+       "FUN-7.E.1",
+       "FUN-7.E.2",
+       "FUN-7.E.3"
+      ]
+     },
+     {
+      "id": "7.8",
+      "title": "Exponential Models with Differential Equations",
+      "page": 144,
+      "legacyTopics": [
+       "7.8"
+      ],
+      "knowledge": [
+       "FUN-7.G.1",
+       "FUN-7.F.1",
+       "FUN-7.F.2"
+      ]
+     },
+     {
+      "id": "7.9",
+      "title": "Logistic Models with Differential Equations",
+      "page": 145,
+      "legacyTopics": [],
+      "knowledge": [
+       "FUN-7.H.1",
+       "FUN-7.H.2",
+       "FUN-7.H.3",
+       "FUN-7.H.4"
+      ]
+     }
+    ],
+    "weight": "5–10%"
+   },
+   {
+    "number": 8,
+    "title": "Applications of Integration",
+    "topics": [
+     {
+      "id": "8.1",
+      "title": "Finding the Average Value of a Function on an Interval",
+      "page": 152,
+      "legacyTopics": [
+       "8.1"
+      ],
+      "knowledge": [
+       "CHA-4.B.1"
+      ]
+     },
+     {
+      "id": "8.2",
+      "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals",
+      "page": 153,
+      "legacyTopics": [
+       "8.2"
+      ],
+      "knowledge": [
+       "CHA-4.C.1"
+      ]
+     },
+     {
+      "id": "8.3",
+      "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
+      "page": 154,
+      "legacyTopics": [
+       "8.3"
+      ],
+      "knowledge": [
+       "CHA-4.D.1",
+       "CHA-4.D.2",
+       "CHA-4.E.1"
+      ]
+     },
+     {
+      "id": "8.4",
+      "title": "Area between curves expressed as functions of x",
+      "page": 155,
+      "legacyTopics": [
+       "8.4"
+      ],
+      "knowledge": [
+       "CHA-5.A.1"
+      ]
+     },
+     {
+      "id": "8.5",
+      "title": "Area between curves expressed as functions of y",
+      "page": 156,
+      "legacyTopics": [
+       "8.5"
+      ],
+      "knowledge": [
+       "CHA-5.A.2"
+      ]
+     },
+     {
+      "id": "8.6",
+      "title": "Finding the Area Between Curves That Intersect at More Than Two Points",
+      "page": 157,
+      "legacyTopics": [
+       "8.4"
+      ],
+      "knowledge": [
+       "CHA-5.A.3"
+      ]
+     },
+     {
+      "id": "8.7",
+      "title": "Volumes with Cross Sections: Squares and Rectangles",
+      "page": 158,
+      "legacyTopics": [
+       "8.6"
+      ],
+      "knowledge": [
+       "CHA-5.B.1"
+      ]
+     },
+     {
+      "id": "8.8",
+      "title": "Volumes with Cross Sections: Triangles and Semicircles",
+      "page": 159,
+      "legacyTopics": [
+       "8.6"
+      ],
+      "knowledge": [
+       "CHA-5.B.2",
+       "CHA-5.B.3"
+      ]
+     },
+     {
+      "id": "8.9",
+      "title": "Disc method about the x- or y-axis",
+      "page": 160,
+      "legacyTopics": [
+       "8.7"
+      ],
+      "knowledge": [
+       "CHA-5.C.1"
+      ]
+     },
+     {
+      "id": "8.10",
+      "title": "Volume with Disc Method: Revolving Around Other Axes",
+      "page": 161,
+      "legacyTopics": [
+       "8.7"
+      ],
+      "knowledge": [
+       "CHA-5.C.2"
+      ]
+     },
+     {
+      "id": "8.11",
+      "title": "Washer method about the x- or y-axis",
+      "page": 162,
+      "legacyTopics": [
+       "8.8"
+      ],
+      "knowledge": [
+       "CHA-5.C.3"
+      ]
+     },
+     {
+      "id": "8.12",
+      "title": "Volume with Washer Method: Revolving Around Other Axes",
+      "page": 163,
+      "legacyTopics": [
+       "8.8"
+      ],
+      "knowledge": [
+       "CHA-5.C.4"
+      ]
+     },
+     {
+      "id": "8.13",
+      "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled",
+      "page": 164,
+      "legacyTopics": [],
+      "knowledge": [
+       "CHA-6.A.1"
+      ]
+     }
+    ],
+    "weight": "5–10%"
+   },
+   {
+    "number": 9,
+    "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
+    "topics": [
+     {
+      "id": "9.1",
+      "title": "Defining and Differentiating Parametric Equations",
+      "page": 171,
+      "legacyTopics": [
+       "9.1"
+      ],
+      "knowledge": [
+       "CHA-3.G.1",
+       "CHA-3.G.2"
+      ]
+     },
+     {
+      "id": "9.2",
+      "title": "Second Derivatives of Parametric Equations",
+      "page": 172,
+      "legacyTopics": [
+       "9.2"
+      ],
+      "knowledge": [
+       "CHA-3.G.3"
+      ]
+     },
+     {
+      "id": "9.3",
+      "title": "Finding Arc Lengths of Curves Given by Parametric Equations",
+      "page": 173,
+      "legacyTopics": [
+       "9.3"
+      ],
+      "knowledge": [
+       "CHA-6.B.1"
+      ]
+     },
+     {
+      "id": "9.4",
+      "title": "Defining and Differentiating Vector- Valued Functions",
+      "page": 174,
+      "legacyTopics": [
+       "9.4"
+      ],
+      "knowledge": [
+       "CHA-3.H.1"
+      ]
+     },
+     {
+      "id": "9.5",
+      "title": "Integrating Vector- Valued Functions",
+      "page": 175,
+      "legacyTopics": [
+       "9.5"
+      ],
+      "knowledge": [
+       "FUN-8.A.1"
+      ]
+     },
+     {
+      "id": "9.6",
+      "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions",
+      "page": 176,
+      "legacyTopics": [
+       "9.6"
+      ],
+      "knowledge": [
+       "FUN-8.B.1",
+       "FUN-8.B.2"
+      ]
+     },
+     {
+      "id": "9.7",
+      "title": "Defining Polar Coordinates and Differentiating in Polar Form",
+      "page": 177,
+      "legacyTopics": [
+       "9.7"
+      ],
+      "knowledge": [
+       "FUN-3.G.1",
+       "FUN-3.G.2"
+      ]
+     },
+     {
+      "id": "9.8",
+      "title": "Find the Area of a Polar Region or the Area Bounded by a Single Polar Curve",
+      "page": 178,
+      "legacyTopics": [
+       "9.8"
+      ],
+      "knowledge": [
+       "CHA-5.D.1"
+      ]
+     },
+     {
+      "id": "9.9",
+      "title": "Finding the Area of the Region Bounded by Two Polar Curves",
+      "page": 179,
+      "legacyTopics": [
+       "9.8"
+      ],
+      "knowledge": [
+       "CHA-5.D.2"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 10,
+    "title": "Infinite Sequences and Series",
+    "topics": [
+     {
+      "id": "10.1",
+      "title": "Defining Convergent and Divergent Infinite Series",
+      "page": 186,
+      "legacyTopics": [
+       "10.1"
+      ],
+      "knowledge": [
+       "LIM-7.A.1",
+       "LIM-7.A.2"
+      ]
+     },
+     {
+      "id": "10.2",
+      "title": "Working with Geometric Series",
+      "page": 187,
+      "legacyTopics": [
+       "10.2"
+      ],
+      "knowledge": [
+       "LIM-7.A.3",
+       "LIM-7.A.4"
+      ]
+     },
+     {
+      "id": "10.3",
+      "title": "The n th Term Test for Divergence",
+      "page": 188,
+      "legacyTopics": [
+       "10.3"
+      ],
+      "knowledge": [
+       "LIM-7.A.5"
+      ]
+     },
+     {
+      "id": "10.4",
+      "title": "Integral Test for Convergence",
+      "page": 189,
+      "legacyTopics": [
+       "10.4"
+      ],
+      "knowledge": [
+       "LIM-7.A.6"
+      ]
+     },
+     {
+      "id": "10.5",
+      "title": "Harmonic series and p-series",
+      "page": 190,
+      "legacyTopics": [
+       "10.5"
+      ],
+      "knowledge": [
+       "LIM-7.A.7"
+      ]
+     },
+     {
+      "id": "10.6",
+      "title": "Comparison Tests for Convergence",
+      "page": 191,
+      "legacyTopics": [
+       "10.6"
+      ],
+      "knowledge": [
+       "LIM-7.A.8",
+       "LIM-7.A.9"
+      ]
+     },
+     {
+      "id": "10.7",
+      "title": "Alternating Series Test for Convergence",
+      "page": 192,
+      "legacyTopics": [
+       "10.7"
+      ],
+      "knowledge": [
+       "LIM-7.A.10"
+      ]
+     },
+     {
+      "id": "10.8",
+      "title": "Ratio Test for Convergence",
+      "page": 193,
+      "legacyTopics": [
+       "10.8"
+      ],
+      "knowledge": [
+       "LIM-7.A.11"
+      ]
+     },
+     {
+      "id": "10.9",
+      "title": "Determining Absolute or Conditional Convergence",
+      "page": 194,
+      "legacyTopics": [
+       "10.9"
+      ],
+      "knowledge": [
+       "LIM-7.A.12",
+       "LIM-7.A.13",
+       "LIM-7.A.14"
+      ]
+     },
+     {
+      "id": "10.10",
+      "title": "Alternating Series Error Bound",
+      "page": 195,
+      "legacyTopics": [
+       "10.10"
+      ],
+      "knowledge": [
+       "LIM-7.B.1"
+      ]
+     },
+     {
+      "id": "10.11",
+      "title": "Finding Taylor Polynomial Approximations of Functions",
+      "page": 196,
+      "legacyTopics": [
+       "10.11"
+      ],
+      "knowledge": [
+       "LIM-8.B.1",
+       "LIM-8.A.1",
+       "LIM-8.A.2"
+      ]
+     },
+     {
+      "id": "10.12",
+      "title": "Lagrange Error Bound",
+      "page": 197,
+      "legacyTopics": [
+       "10.12"
+      ],
+      "knowledge": [
+       "LIM-8.C.1",
+       "LIM-8.C.2"
+      ]
+     },
+     {
+      "id": "10.13",
+      "title": "Radius and Interval of Convergence of Power Series",
+      "page": 198,
+      "legacyTopics": [
+       "10.13"
+      ],
+      "knowledge": [
+       "LIM-8.D.1",
+       "LIM-8.D.2",
+       "LIM-8.D.3",
+       "LIM-8.D.4",
+       "LIM-8.D.5",
+       "LIM-8.D.6"
+      ]
+     },
+     {
+      "id": "10.14",
+      "title": "Finding Taylor or Maclaurin Series for a Function",
+      "page": 199,
+      "legacyTopics": [
+       "10.15",
+       "10.16"
+      ],
+      "knowledge": [
+       "LIM-8.F.1",
+       "LIM-8.F.2",
+       "LIM-8.E.1"
+      ]
+     },
+     {
+      "id": "10.15",
+      "title": "Representing Functions as Power Series",
+      "page": 200,
+      "legacyTopics": [
+       "10.14"
+      ],
+      "knowledge": [
+       "LIM-8.G.1"
+      ]
+     }
+    ],
+    "weight": "15–20%"
+   }
+  ]
+ },
+ "AP_PRECALC": {
+  "code": "AP_PRECALC",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-precalculus-course-and-exam-description.pdf",
+   "effective": "Fall 2026"
+  },
+  "units": [
+   {
+    "number": 1,
+    "title": "Polynomial and Rational Functions",
+    "topics": [
+     {
+      "id": "1.1",
+      "title": "Change in Tandem",
+      "page": 36,
+      "legacyTopics": [
+       "1.1"
+      ],
+      "knowledge": [
+       "1.1.A.1",
+       "1.1.A.2",
+       "1.1.A.3",
+       "1.1.A.4",
+       "1.1.B.1",
+       "1.1.B.2",
+       "1.1.B.3",
+       "1.1.B.4",
+       "1.1.B.5"
+      ]
+     },
+     {
+      "id": "1.2",
+      "title": "Rates of Change",
+      "page": 38,
+      "legacyTopics": [
+       "1.2"
+      ],
+      "knowledge": [
+       "1.2.A.1",
+       "1.2.A.2",
+       "1.2.A.3",
+       "1.2.B.1",
+       "1.2.B.2",
+       "1.2.B.3"
+      ]
+     },
+     {
+      "id": "1.3",
+      "title": "Rates of Change in Linear and Quadratic Functions",
+      "page": 39,
+      "legacyTopics": [
+       "1.3"
+      ],
+      "knowledge": [
+       "1.3.A.1",
+       "1.3.A.2",
+       "1.3.A.3",
+       "1.3.B.1",
+       "1.3.B.2",
+       "1.3.B.3"
+      ]
+     },
+     {
+      "id": "1.4",
+      "title": "Polynomial Functions and Rates of Change",
+      "page": 40,
+      "legacyTopics": [
+       "1.4"
+      ],
+      "knowledge": [
+       "1.4.A.1",
+       "1.4.A.2",
+       "1.4.A.3",
+       "1.4.A.4",
+       "1.4.A.5"
+      ]
+     },
+     {
+      "id": "1.5",
+      "title": "Polynomial Functions and Complex Zeros",
+      "page": 42,
+      "legacyTopics": [
+       "1.5"
+      ],
+      "knowledge": [
+       "1.5.A.1",
+       "1.5.A.2",
+       "1.5.A.3",
+       "1.5.A.4",
+       "1.5.A.5",
+       "1.5.A.6",
+       "1.5.B.1",
+       "1.5.B.2"
+      ]
+     },
+     {
+      "id": "1.6",
+      "title": "Polynomial Functions and End Behavior",
+      "page": 44,
+      "legacyTopics": [
+       "1.6"
+      ],
+      "knowledge": [
+       "1.6.A.1",
+       "1.6.A.2",
+       "1.6.A.3"
+      ]
+     },
+     {
+      "id": "1.7",
+      "title": "Rational Functions and End Behavior",
+      "page": 45,
+      "legacyTopics": [
+       "1.7"
+      ],
+      "knowledge": [
+       "1.7.A.1",
+       "1.7.A.2",
+       "1.7.A.3",
+       "1.7.A.4",
+       "1.7.A.5",
+       "1.7.A.6"
+      ]
+     },
+     {
+      "id": "1.8",
+      "title": "Rational Functions and Zeros",
+      "page": 47,
+      "legacyTopics": [
+       "1.8"
+      ],
+      "knowledge": [
+       "1.8.A.1",
+       "1.8.A.2"
+      ]
+     },
+     {
+      "id": "1.9",
+      "title": "Rational Functions and Vertical Asymptotes",
+      "page": 48,
+      "legacyTopics": [
+       "1.9"
+      ],
+      "knowledge": [
+       "1.9.A.1",
+       "1.9.A.2"
+      ]
+     },
+     {
+      "id": "1.10",
+      "title": "Rational Functions and Holes",
+      "page": 49,
+      "legacyTopics": [
+       "1.10"
+      ],
+      "knowledge": [
+       "1.10.A.1",
+       "1.10.A.2"
+      ]
+     },
+     {
+      "id": "1.11",
+      "title": "Equivalent Representations of Polynomial and Rational Expressions",
+      "page": 50,
+      "legacyTopics": [
+       "1.11"
+      ],
+      "knowledge": [
+       "1.11.A.1",
+       "1.11.A.2",
+       "1.11.A.3",
+       "1.11.B.1",
+       "1.11.B.2",
+       "1.11.C.1"
+      ]
+     },
+     {
+      "id": "1.12",
+      "title": "Transformations of Functions",
+      "page": 52,
+      "legacyTopics": [
+       "1.12"
+      ],
+      "knowledge": [
+       "1.12.A.1",
+       "1.12.A.2",
+       "1.12.A.3",
+       "1.12.A.4",
+       "1.12.A.5",
+       "1.12.A.6"
+      ]
+     },
+     {
+      "id": "1.13",
+      "title": "Function Model Selection and Assumption Articulation",
+      "page": 53,
+      "legacyTopics": [
+       "1.13"
+      ],
+      "knowledge": [
+       "1.13.A.1",
+       "1.13.A.2",
+       "1.13.A.3",
+       "1.13.A.4",
+       "1.13.A.5",
+       "1.13.A.6",
+       "1.13.A.7",
+       "1.13.B.1",
+       "1.13.B.2",
+       "1.13.B.3",
+       "1.13.B.4"
+      ]
+     },
+     {
+      "id": "1.14",
+      "title": "Function Model Construction and Application",
+      "page": 55,
+      "legacyTopics": [],
+      "knowledge": [
+       "1.14.A.1",
+       "1.14.A.2",
+       "1.14.A.3",
+       "1.14.A.4",
+       "1.14.B.1",
+       "1.14.C.1"
+      ]
+     }
+    ],
+    "weight": "30–40%"
+   },
+   {
+    "number": 2,
+    "title": "Exponential and Logarithmic Functions",
+    "topics": [
+     {
+      "id": "2.1",
+      "title": "Change in Arithmetic and Geometric Sequences",
+      "page": 62,
+      "legacyTopics": [
+       "2.1"
+      ],
+      "knowledge": [
+       "2.1.A.1",
+       "2.1.A.2",
+       "2.1.A.3",
+       "2.1.B.1",
+       "2.1.B.2",
+       "2.1.B.3"
+      ]
+     },
+     {
+      "id": "2.2",
+      "title": "Change in Linear and Exponential Functions",
+      "page": 63,
+      "legacyTopics": [
+       "2.2"
+      ],
+      "knowledge": [
+       "2.2.A.1",
+       "2.2.A.2",
+       "2.2.A.3",
+       "2.2.A.4",
+       "2.2.A.5",
+       "2.2.B.1",
+       "2.2.B.2",
+       "2.2.B.3"
+      ]
+     },
+     {
+      "id": "2.3",
+      "title": "Exponential Functions",
+      "page": 65,
+      "legacyTopics": [
+       "2.3"
+      ],
+      "knowledge": [
+       "2.3.A.1",
+       "2.3.A.2",
+       "2.3.A.3",
+       "2.3.A.4",
+       "2.3.A.5"
+      ]
+     },
+     {
+      "id": "2.4",
+      "title": "Exponential Function Manipulation",
+      "page": 67,
+      "legacyTopics": [
+       "2.4"
+      ],
+      "knowledge": [
+       "2.4.A.1",
+       "2.4.A.2",
+       "2.4.A.3",
+       "2.4.A.4"
+      ]
+     },
+     {
+      "id": "2.5",
+      "title": "Exponential Function Context and Data Modeling",
+      "page": 68,
+      "legacyTopics": [
+       "2.5"
+      ],
+      "knowledge": [
+       "2.5.A.1",
+       "2.5.A.2",
+       "2.5.A.3",
+       "2.5.A.4",
+       "2.5.A.5",
+       "2.5.A.6",
+       "2.5.B.1",
+       "2.5.B.2",
+       "2.5.B.3"
+      ]
+     },
+     {
+      "id": "2.6",
+      "title": "Competing Function Model Validation",
+      "page": 70,
+      "legacyTopics": [
+       "2.6"
+      ],
+      "knowledge": [
+       "2.6.A.1",
+       "2.6.A.2",
+       "2.6.B.1",
+       "2.6.B.2"
+      ]
+     },
+     {
+      "id": "2.7",
+      "title": "Composition of Functions",
+      "page": 71,
+      "legacyTopics": [
+       "2.7"
+      ],
+      "knowledge": [
+       "2.7.A.1",
+       "2.7.A.2",
+       "2.7.A.3",
+       "2.7.A.4",
+       "2.7.B.1",
+       "2.7.B.2",
+       "2.7.B.3",
+       "2.7.C.1",
+       "2.7.C.2",
+       "2.7.C.3"
+      ]
+     },
+     {
+      "id": "2.8",
+      "title": "Inverse Functions",
+      "page": 73,
+      "legacyTopics": [
+       "2.8"
+      ],
+      "knowledge": [
+       "2.8.A.1",
+       "2.8.A.2",
+       "2.8.B.1",
+       "2.8.B.2",
+       "2.8.B.3",
+       "2.8.B.4",
+       "2.8.B.5"
+      ]
+     },
+     {
+      "id": "2.9",
+      "title": "Logarithmic Expressions",
+      "page": 75,
+      "legacyTopics": [
+       "2.9"
+      ],
+      "knowledge": [
+       "2.9.A.1",
+       "2.9.A.2",
+       "2.9.A.3"
+      ]
+     },
+     {
+      "id": "2.10",
+      "title": "Inverses of Exponential Functions",
+      "page": 76,
+      "legacyTopics": [
+       "2.10"
+      ],
+      "knowledge": [
+       "2.10.A.1",
+       "2.10.A.2",
+       "2.10.A.3",
+       "2.10.A.4",
+       "2.10.A.5"
+      ]
+     },
+     {
+      "id": "2.11",
+      "title": "Logarithmic Functions",
+      "page": 77,
+      "legacyTopics": [
+       "2.11"
+      ],
+      "knowledge": [
+       "2.11.A.1",
+       "2.11.A.2",
+       "2.11.A.3",
+       "2.11.A.4"
+      ]
+     },
+     {
+      "id": "2.12",
+      "title": "Logarithmic Function Manipulation",
+      "page": 78,
+      "legacyTopics": [
+       "2.12"
+      ],
+      "knowledge": [
+       "2.12.A.1",
+       "2.12.A.2",
+       "2.12.A.3",
+       "2.12.A.4"
+      ]
+     },
+     {
+      "id": "2.13",
+      "title": "Exponential and Logarithmic Equations and Inequalities",
+      "page": 79,
+      "legacyTopics": [
+       "2.13"
+      ],
+      "knowledge": [
+       "2.13.A.1",
+       "2.13.A.2",
+       "2.13.A.3",
+       "2.13.B.1",
+       "2.13.B.2"
+      ]
+     },
+     {
+      "id": "2.14",
+      "title": "Logarithmic Function Context and Data Modeling",
+      "page": 80,
+      "legacyTopics": [
+       "2.14"
+      ],
+      "knowledge": [
+       "2.14.A.1",
+       "2.14.A.2",
+       "2.14.A.3",
+       "2.14.A.4",
+       "2.14.A.5",
+       "2.14.A.6"
+      ]
+     },
+     {
+      "id": "2.15",
+      "title": "Semi-log Plots",
+      "page": 81,
+      "legacyTopics": [
+       "2.15"
+      ],
+      "knowledge": [
+       "2.15.A.1",
+       "2.15.A.2",
+       "2.15.B.1",
+       "2.15.B.2"
+      ]
+     }
+    ],
+    "weight": "25–40%"
+   },
+   {
+    "number": 3,
+    "title": "Trigonometric and Polar Functions",
+    "topics": [
+     {
+      "id": "3.1",
+      "title": "Periodic Phenomena",
+      "page": 89,
+      "legacyTopics": [
+       "3.1"
+      ],
+      "knowledge": [
+       "3.1.A.1",
+       "3.1.A.2",
+       "3.1.B.1",
+       "3.1.B.2",
+       "3.1.B.3"
+      ]
+     },
+     {
+      "id": "3.2",
+      "title": "Sine, Cosine, and Tangent",
+      "page": 90,
+      "legacyTopics": [
+       "3.2"
+      ],
+      "knowledge": [
+       "3.2.A.1",
+       "3.2.A.2",
+       "3.2.A.3",
+       "3.2.A.4",
+       "3.2.A.5"
+      ]
+     },
+     {
+      "id": "3.3",
+      "title": "Sine and Cosine Function Values",
+      "page": 92,
+      "legacyTopics": [
+       "3.3"
+      ],
+      "knowledge": [
+       "3.3.A.1",
+       "3.3.A.2"
+      ]
+     },
+     {
+      "id": "3.4",
+      "title": "Sine and Cosine Function Graphs",
+      "page": 93,
+      "legacyTopics": [
+       "3.4"
+      ],
+      "knowledge": [
+       "3.4.A.1",
+       "3.4.A.2",
+       "3.4.A.3",
+       "3.4.A.4"
+      ]
+     },
+     {
+      "id": "3.5",
+      "title": "Sinusoidal Functions",
+      "page": 94,
+      "legacyTopics": [
+       "3.6"
+      ],
+      "knowledge": [
+       "3.5.A.1",
+       "3.5.A.2",
+       "3.5.A.3",
+       "3.5.A.4",
+       "3.5.A.5",
+       "3.5.A.6"
+      ]
+     },
+     {
+      "id": "3.6",
+      "title": "Sinusoidal Function Transformations",
+      "page": 95,
+      "legacyTopics": [
+       "3.5"
+      ],
+      "knowledge": [
+       "3.6.A.1",
+       "3.6.A.2",
+       "3.6.A.3",
+       "3.6.A.4",
+       "3.6.A.5",
+       "3.6.A.6"
+      ]
+     },
+     {
+      "id": "3.7",
+      "title": "Sinusoidal Function Context and Data Modeling",
+      "page": 97,
+      "legacyTopics": [
+       "3.6"
+      ],
+      "knowledge": [
+       "3.7.A.1",
+       "3.7.A.2",
+       "3.7.A.3",
+       "3.7.A.4",
+       "3.7.A.5"
+      ]
+     },
+     {
+      "id": "3.8",
+      "title": "The Tangent Function",
+      "page": 98,
+      "legacyTopics": [
+       "3.8"
+      ],
+      "knowledge": [
+       "3.8.A.1",
+       "3.8.A.2",
+       "3.8.B.1",
+       "3.8.B.2",
+       "3.8.B.3",
+       "3.8.C.1",
+       "3.8.C.2",
+       "3.8.C.3",
+       "3.8.C.4",
+       "3.8.C.5"
+      ]
+     },
+     {
+      "id": "3.9",
+      "title": "Inverse Trigonometric Functions",
+      "page": 100,
+      "legacyTopics": [
+       "3.9"
+      ],
+      "knowledge": [
+       "3.9.A.1",
+       "3.9.A.2",
+       "3.9.A.3"
+      ]
+     },
+     {
+      "id": "3.10",
+      "title": "Trigonometric Equations and Inequalities",
+      "page": 101,
+      "legacyTopics": [
+       "3.10"
+      ],
+      "knowledge": [
+       "3.10.A.1",
+       "3.10.A.2",
+       "3.10.A.3"
+      ]
+     },
+     {
+      "id": "3.11",
+      "title": "The Secant, Cosecant, and Cotangent Functions",
+      "page": 102,
+      "legacyTopics": [
+       "3.11"
+      ],
+      "knowledge": [
+       "3.11.A.1",
+       "3.11.A.2",
+       "3.11.A.3",
+       "3.11.A.4",
+       "3.11.A.5"
+      ]
+     },
+     {
+      "id": "3.12",
+      "title": "Equivalent Representations of Trigonometric Functions",
+      "page": 103,
+      "legacyTopics": [
+       "3.12"
+      ],
+      "knowledge": [
+       "3.12.A.1",
+       "3.12.A.2",
+       "3.12.B.1",
+       "3.12.B.2",
+       "3.12.B.3",
+       "3.12.B.4",
+       "3.12.C.1",
+       "3.12.C.2"
+      ]
+     },
+     {
+      "id": "3.13",
+      "title": "Trigonometry and Polar Coordinates",
+      "page": 105,
+      "legacyTopics": [
+       "3.13"
+      ],
+      "knowledge": [
+       "3.13.A.1",
+       "3.13.A.2",
+       "3.13.A.3",
+       "3.13.A.4"
+      ]
+     },
+     {
+      "id": "3.14",
+      "title": "Polar Function Graphs",
+      "page": 107,
+      "legacyTopics": [
+       "3.14"
+      ],
+      "knowledge": [
+       "3.14.A.1",
+       "3.14.A.2",
+       "3.14.A.3"
+      ]
+     },
+     {
+      "id": "3.15",
+      "title": "Rates of Change in Polar Functions",
+      "page": 108,
+      "legacyTopics": [
+       "3.15"
+      ],
+      "knowledge": [
+       "3.15.A.1",
+       "3.15.A.2",
+       "3.15.A.3",
+       "3.15.A.4",
+       "3.15.A.5"
+      ]
+     }
+    ],
+    "weight": "30–35%"
+   },
+   {
+    "number": 4,
+    "title": "Functions Involving Parameters, Vectors, and Matrices",
+    "topics": [
+     {
+      "id": "4.1",
+      "title": "Parametric Functions",
+      "page": 116,
+      "legacyTopics": [
+       "4.1"
+      ],
+      "knowledge": [
+       "4.1.A.1",
+       "4.1.A.2",
+       "4.1.A.3",
+       "4.1.A.4",
+       "4.1.A.5"
+      ]
+     },
+     {
+      "id": "4.2",
+      "title": "Parametric Functions Modeling Planar Motion",
+      "page": 117,
+      "legacyTopics": [
+       "4.2"
+      ],
+      "knowledge": [
+       "4.2.A.1",
+       "4.2.A.2",
+       "4.2.A.3"
+      ]
+     },
+     {
+      "id": "4.3",
+      "title": "Parametric Functions and Rates of Change",
+      "page": 118,
+      "legacyTopics": [
+       "4.2"
+      ],
+      "knowledge": [
+       "4.3.A.1",
+       "4.3.A.2",
+       "4.3.A.3",
+       "4.3.A.4"
+      ]
+     },
+     {
+      "id": "4.4",
+      "title": "Parametrically Defined Circles and Lines",
+      "page": 119,
+      "legacyTopics": [],
+      "knowledge": [
+       "4.4.A.1",
+       "4.4.A.2",
+       "4.4.A.3"
+      ]
+     },
+     {
+      "id": "4.5",
+      "title": "Implicitly Defined Functions",
+      "page": 120,
+      "legacyTopics": [
+       "4.3"
+      ],
+      "knowledge": [
+       "4.5.A.1",
+       "4.5.A.2",
+       "4.5.A.3",
+       "4.5.B.1",
+       "4.5.B.2"
+      ]
+     },
+     {
+      "id": "4.6",
+      "title": "Conic Sections",
+      "page": 121,
+      "legacyTopics": [],
+      "knowledge": [
+       "4.6.A.1",
+       "4.6.A.2",
+       "4.6.A.3"
+      ]
+     },
+     {
+      "id": "4.7",
+      "title": "Parametrization of Implicitly Defined Functions",
+      "page": 122,
+      "legacyTopics": [
+       "4.3"
+      ],
+      "knowledge": [
+       "4.7.A.1",
+       "4.7.A.2",
+       "4.7.B.1",
+       "4.7.B.2",
+       "4.7.B.3"
+      ]
+     },
+     {
+      "id": "4.8",
+      "title": "Vectors",
+      "page": 123,
+      "legacyTopics": [
+       "4.4"
+      ],
+      "knowledge": [
+       "4.8.A.1",
+       "4.8.A.2",
+       "4.8.A.3",
+       "4.8.A.4",
+       "4.8.B.1",
+       "4.8.B.2",
+       "4.8.B.3",
+       "4.8.C.1",
+       "4.8.C.2",
+       "4.8.D.1",
+       "4.8.D.2"
+      ]
+     },
+     {
+      "id": "4.9",
+      "title": "Vector-Valued Functions",
+      "page": 125,
+      "legacyTopics": [
+       "4.5"
+      ],
+      "knowledge": [
+       "4.9.A.1",
+       "4.9.A.2"
+      ]
+     },
+     {
+      "id": "4.10",
+      "title": "Matrices",
+      "page": 126,
+      "legacyTopics": [
+       "4.6"
+      ],
+      "knowledge": [
+       "4.10.A.1",
+       "4.10.A.2"
+      ]
+     },
+     {
+      "id": "4.11",
+      "title": "The Inverse and Determinant of a Matrix",
+      "page": 127,
+      "legacyTopics": [],
+      "knowledge": [
+       "4.11.A.1",
+       "4.11.A.2",
+       "4.11.A.3",
+       "4.11.A.4",
+       "4.11.B.1",
+       "4.11.B.2",
+       "4.11.B.3"
+      ]
+     },
+     {
+      "id": "4.12",
+      "title": "Linear Transformations and Matrices",
+      "page": 128,
+      "legacyTopics": [
+       "4.8"
+      ],
+      "knowledge": [
+       "4.12.A.1",
+       "4.12.A.2",
+       "4.12.A.3",
+       "4.12.A.4",
+       "4.12.A.5"
+      ]
+     },
+     {
+      "id": "4.13",
+      "title": "Matrices as Functions",
+      "page": 129,
+      "legacyTopics": [
+       "4.7"
+      ],
+      "knowledge": [
+       "4.13.A.1",
+       "4.13.A.2",
+       "4.13.A.3",
+       "4.13.A.4",
+       "4.13.B.1",
+       "4.13.B.2",
+       "4.13.C.1",
+       "4.13.C.2"
+      ]
+     },
+     {
+      "id": "4.14",
+      "title": "Matrices Modeling Contexts",
+      "page": 131,
+      "legacyTopics": [
+       "4.7"
+      ],
+      "knowledge": [
+       "4.14.A.1",
+       "4.14.B.1",
+       "4.14.B.2",
+       "4.14.B.3"
+      ]
+     }
+    ],
+    "weight": "Course only"
+   }
+  ]
+ },
+ "AP_PHYSICS_1": {
+  "code": "AP_PHYSICS_1",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-physics-1-course-and-exam-description.pdf",
+   "effective": "Fall 2024, 2026–27 clarifications"
+  },
+  "units": [
+   {
+    "number": 1,
+    "title": "Kinematics",
+    "topics": [
+     {
+      "id": "1.1",
+      "title": "Scalars and Vectors in One Dimension",
+      "page": 34,
+      "legacyTopics": [],
+      "knowledge": [
+       "1.1.A.1",
+       "1.1.A.2",
+       "1.1.A.3",
+       "1.1.A.3.i",
+       "1.1.A.3.ii",
+       "1.1.B.1"
+      ]
+     },
+     {
+      "id": "1.2",
+      "title": "Displacement, Velocity, and Acceleration",
+      "page": 35,
+      "legacyTopics": [
+       "1.1"
+      ],
+      "knowledge": [
+       "1.2.A.1",
+       "1.2.A.2",
+       "1.2.B.1",
+       "1.2.B.2",
+       "1.2.B.3",
+       "1.2.B.4",
+       "1.2.B.5"
+      ]
+     },
+     {
+      "id": "1.3",
+      "title": "Representing Motion",
+      "page": 37,
+      "legacyTopics": [
+       "1.2"
+      ],
+      "knowledge": [
+       "1.3.A.1",
+       "1.3.A.2",
+       "1.3.A.3",
+       "1.3.A.4",
+       "1.3.A.4.i",
+       "1.3.A.4.ii",
+       "1.3.A.4.iii",
+       "1.3.A.4.iv"
+      ]
+     },
+     {
+      "id": "1.4",
+      "title": "Reference Frames and Relative Motion",
+      "page": 39,
+      "legacyTopics": [
+       "1.3"
+      ],
+      "knowledge": [
+       "1.4.B.1",
+       "1.4.B.2",
+       "1.4.B.2.i",
+       "1.4.B.2.ii",
+       "1.4.A.1"
+      ]
+     },
+     {
+      "id": "1.5",
+      "title": "Vectors and Motion in Two Dimensions",
+      "page": 40,
+      "legacyTopics": [
+       "1.4"
+      ],
+      "knowledge": [
+       "1.5.A.1",
+       "1.5.A.2",
+       "1.5.A.3",
+       "1.5.B.1",
+       "1.5.B.2"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 2,
+    "title": "Force and Translational Dynamics",
+    "topics": [
+     {
+      "id": "2.1",
+      "title": "Systems and Center of Mass",
+      "page": 49,
+      "legacyTopics": [
+       "2.1"
+      ],
+      "knowledge": [
+       "2.1.A.1",
+       "2.1.A.2",
+       "2.1.A.3",
+       "2.1.A.4",
+       "2.1.A.5",
+       "2.1.A.6",
+       "2.1.B.1",
+       "2.1.B.2",
+       "2.1.B.3"
+      ]
+     },
+     {
+      "id": "2.2",
+      "title": "Forces and Free-Body Diagrams",
+      "page": 51,
+      "legacyTopics": [
+       "2.2"
+      ],
+      "knowledge": [
+       "2.2.A.1",
+       "2.2.A.1.i",
+       "2.2.A.1.ii",
+       "2.2.A.2",
+       "2.2.B.1",
+       "2.2.B.2",
+       "2.2.B.3",
+       "2.2.B.4"
+      ]
+     },
+     {
+      "id": "2.3",
+      "title": "Newton’s Third Law",
+      "page": 53,
+      "legacyTopics": [
+       "2.3"
+      ],
+      "knowledge": [
+       "2.3.A.1",
+       "2.3.A.2",
+       "2.3.A.3",
+       "2.3.A.3.i",
+       "2.3.A.3.ii",
+       "2.3.A.3.iii",
+       "2.3.A.3.iv"
+      ]
+     },
+     {
+      "id": "2.4",
+      "title": "Newton’s First Law",
+      "page": 55,
+      "legacyTopics": [
+       "2.4"
+      ],
+      "knowledge": [
+       "2.4.A.1",
+       "2.4.A.2",
+       "2.4.A.3",
+       "2.4.A.4",
+       "2.4.A.5"
+      ]
+     },
+     {
+      "id": "2.5",
+      "title": "Newton’s Second Law",
+      "page": 56,
+      "legacyTopics": [
+       "2.5"
+      ],
+      "knowledge": [
+       "2.5.A.1",
+       "2.5.A.2",
+       "2.5.A.3"
+      ]
+     },
+     {
+      "id": "2.6",
+      "title": "Gravitational Force",
+      "page": 57,
+      "legacyTopics": [
+       "2.6"
+      ],
+      "knowledge": [
+       "2.6.A.1",
+       "2.6.A.1.i",
+       "2.6.A.1.ii",
+       "2.6.A.1.iii",
+       "2.6.A.2",
+       "2.6.A.2.i",
+       "2.6.A.2.ii",
+       "2.6.A.3",
+       "2.6.B.1",
+       "2.6.B.2",
+       "2.6.C.1",
+       "2.6.C.2",
+       "2.6.C.3",
+       "2.6.C.4",
+       "2.6.D.1",
+       "2.6.D.2",
+       "2.6.D.3"
+      ]
+     },
+     {
+      "id": "2.7",
+      "title": "Kinetic and Static Friction",
+      "page": 60,
+      "legacyTopics": [
+       "2.7"
+      ],
+      "knowledge": [
+       "2.7.A.1",
+       "2.7.A.1.i",
+       "2.7.A.1.ii",
+       "2.7.A.2",
+       "2.7.A.2.i",
+       "2.7.A.2.ii",
+       "2.7.B.1",
+       "2.7.B.2",
+       "2.7.B.2.i",
+       "2.7.B.2.ii",
+       "2.7.B.3"
+      ]
+     },
+     {
+      "id": "2.8",
+      "title": "Spring Forces",
+      "page": 62,
+      "legacyTopics": [
+       "2.8"
+      ],
+      "knowledge": [
+       "2.8.A.1",
+       "2.8.A.2",
+       "2.8.A.3"
+      ]
+     },
+     {
+      "id": "2.9",
+      "title": "Circular Motion",
+      "page": 63,
+      "legacyTopics": [
+       "2.9"
+      ],
+      "knowledge": [
+       "2.9.A.1",
+       "2.9.A.1.i",
+       "2.9.A.1.ii",
+       "2.9.A.2",
+       "2.9.A.2.i",
+       "2.9.A.2.ii",
+       "2.9.A.2.iii",
+       "2.9.A.3",
+       "2.9.A.4",
+       "2.9.A.5",
+       "2.9.A.5.i",
+       "2.9.A.5.ii",
+       "2.9.A.5.iii",
+       "2.9.B.1"
+      ]
+     }
+    ],
+    "weight": "18–23%"
+   },
+   {
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "topics": [
+     {
+      "id": "3.1",
+      "title": "Translational Kinetic Energy",
+      "page": 72,
+      "legacyTopics": [
+       "3.1"
+      ],
+      "knowledge": [
+       "3.1.A.1",
+       "3.1.A.2",
+       "3.1.A.3"
+      ]
+     },
+     {
+      "id": "3.2",
+      "title": "Work",
+      "page": 73,
+      "legacyTopics": [
+       "3.2"
+      ],
+      "knowledge": [
+       "3.2.A.1",
+       "3.2.A.1.i",
+       "3.2.A.1.ii",
+       "3.2.A.1.iii",
+       "3.2.A.1.iv",
+       "3.2.A.1.v",
+       "3.2.A.2",
+       "3.2.A.3",
+       "3.2.A.3.i",
+       "3.2.A.3.ii",
+       "3.2.A.4",
+       "3.2.A.4.i",
+       "3.2.A.4.ii",
+       "3.2.A.4.iii",
+       "3.2.A.5"
+      ]
+     },
+     {
+      "id": "3.3",
+      "title": "Potential Energy",
+      "page": 76,
+      "legacyTopics": [
+       "3.3"
+      ],
+      "knowledge": [
+       "3.3.A.1",
+       "3.3.A.2",
+       "3.3.A.3",
+       "3.3.A.4",
+       "3.3.A.4.i",
+       "3.3.A.4.ii",
+       "3.3.A.4.iii",
+       "3.3.A.5"
+      ]
+     },
+     {
+      "id": "3.4",
+      "title": "Conservation of Energy",
+      "page": 78,
+      "legacyTopics": [
+       "3.4"
+      ],
+      "knowledge": [
+       "3.4.A.1",
+       "3.4.A.2",
+       "3.4.B.1",
+       "3.4.B.2",
+       "3.4.B.3",
+       "3.4.B.4",
+       "3.4.C.1",
+       "3.4.C.2",
+       "3.4.C.3"
+      ]
+     },
+     {
+      "id": "3.5",
+      "title": "Power",
+      "page": 80,
+      "legacyTopics": [
+       "3.5"
+      ],
+      "knowledge": [
+       "3.5.A.1",
+       "3.5.A.2",
+       "3.5.A.3",
+       "3.5.A.4"
+      ]
+     }
+    ],
+    "weight": "18–23%"
+   },
+   {
+    "number": 4,
+    "title": "Linear Momentum",
+    "topics": [
+     {
+      "id": "4.1",
+      "title": "Linear Momentum",
+      "page": 87,
+      "legacyTopics": [
+       "4.1"
+      ],
+      "knowledge": [
+       "4.1.A.1",
+       "4.1.A.2",
+       "4.1.A.3",
+       "4.1.A.3.i",
+       "4.1.A.3.ii",
+       "4.1.A.3.iii"
+      ]
+     },
+     {
+      "id": "4.2",
+      "title": "Change in Momentum and Impulse",
+      "page": 88,
+      "legacyTopics": [
+       "4.2"
+      ],
+      "knowledge": [
+       "4.2.A.1",
+       "4.2.A.2",
+       "4.2.A.3",
+       "4.2.A.4",
+       "4.2.A.5",
+       "4.2.B.1",
+       "4.2.B.2",
+       "4.2.B.3"
+      ]
+     },
+     {
+      "id": "4.3",
+      "title": "Conservation of Linear Momentum",
+      "page": 90,
+      "legacyTopics": [
+       "4.3"
+      ],
+      "knowledge": [
+       "4.3.A.1",
+       "4.3.A.1.i",
+       "4.3.A.1.ii",
+       "4.3.A.2",
+       "4.3.A.3",
+       "4.3.A.3.i",
+       "4.3.A.3.ii",
+       "4.3.A.3.iii",
+       "4.3.A.4",
+       "4.3.B.1",
+       "4.3.B.2",
+       "4.3.B.3"
+      ]
+     },
+     {
+      "id": "4.4",
+      "title": "Elastic and Inelastic Collisions",
+      "page": 92,
+      "legacyTopics": [
+       "4.4"
+      ],
+      "knowledge": [
+       "4.4.A.1",
+       "4.4.A.2",
+       "4.4.A.3",
+       "4.4.A.4",
+       "4.4.A.5"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "topics": [
+     {
+      "id": "5.1",
+      "title": "Rotational Kinematics",
+      "page": 100,
+      "legacyTopics": [
+       "5.1"
+      ],
+      "knowledge": [
+       "5.1.A.1",
+       "5.1.A.1.i",
+       "5.1.A.1.ii",
+       "5.1.A.1.iii",
+       "5.1.A.2",
+       "5.1.A.3",
+       "5.1.A.4",
+       "5.1.A.4.i",
+       "5.1.A.4.ii"
+      ]
+     },
+     {
+      "id": "5.2",
+      "title": "Connecting Linear and Rotational Motion",
+      "page": 102,
+      "legacyTopics": [
+       "5.2"
+      ],
+      "knowledge": [
+       "5.2.A.1",
+       "5.2.A.2",
+       "5.2.A.3"
+      ]
+     },
+     {
+      "id": "5.3",
+      "title": "Torque",
+      "page": 103,
+      "legacyTopics": [
+       "5.3"
+      ],
+      "knowledge": [
+       "5.3.A.1",
+       "5.3.A.2",
+       "5.3.B.1",
+       "5.3.B.1.i",
+       "5.3.B.1.ii",
+       "5.3.B.2"
+      ]
+     },
+     {
+      "id": "5.4",
+      "title": "Rotational Inertia",
+      "page": 104,
+      "legacyTopics": [
+       "5.4"
+      ],
+      "knowledge": [
+       "5.4.A.1",
+       "5.4.A.2",
+       "5.4.A.3",
+       "5.4.B.1",
+       "5.4.B.2"
+      ]
+     },
+     {
+      "id": "5.5",
+      "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form",
+      "page": 106,
+      "legacyTopics": [
+       "5.5"
+      ],
+      "knowledge": [
+       "5.5.A.1",
+       "5.5.A.1.i",
+       "5.5.A.1.ii",
+       "5.5.A.1.iii",
+       "5.5.A.2"
+      ]
+     },
+     {
+      "id": "5.6",
+      "title": "Newton’s Second Law in Rotational Form",
+      "page": 107,
+      "legacyTopics": [
+       "5.6"
+      ],
+      "knowledge": [
+       "5.6.A.1",
+       "5.6.A.2",
+       "5.6.A.3"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "topics": [
+     {
+      "id": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "page": 114,
+      "legacyTopics": [
+       "6.1"
+      ],
+      "knowledge": [
+       "6.1.A.1",
+       "6.1.A.1.i",
+       "6.1.A.1.ii",
+       "6.1.A.2",
+       "6.1.A.3"
+      ]
+     },
+     {
+      "id": "6.2",
+      "title": "Torque and Work",
+      "page": 115,
+      "legacyTopics": [
+       "6.2"
+      ],
+      "knowledge": [
+       "6.2.A.1",
+       "6.2.A.2",
+       "6.2.A.3"
+      ]
+     },
+     {
+      "id": "6.3",
+      "title": "Angular Momentum and Angular Impulse",
+      "page": 116,
+      "legacyTopics": [
+       "6.3"
+      ],
+      "knowledge": [
+       "6.3.A.1",
+       "6.3.A.2",
+       "6.3.A.2.i",
+       "6.3.A.2.ii",
+       "6.3.B.1",
+       "6.3.B.2",
+       "6.3.B.3",
+       "6.3.C.1",
+       "6.3.C.2",
+       "6.3.C.2.i",
+       "6.3.C.2.ii",
+       "6.3.C.3",
+       "6.3.C.4"
+      ]
+     },
+     {
+      "id": "6.4",
+      "title": "Conservation of Angular Momentum",
+      "page": 119,
+      "legacyTopics": [
+       "6.4"
+      ],
+      "knowledge": [
+       "6.4.A.1",
+       "6.4.A.2",
+       "6.4.A.2.i",
+       "6.4.A.2.ii",
+       "6.4.A.2.iii",
+       "6.4.A.2.iv",
+       "6.4.B.1",
+       "6.4.B.2",
+       "6.4.B.3"
+      ]
+     },
+     {
+      "id": "6.5",
+      "title": "Rolling",
+      "page": 121,
+      "legacyTopics": [],
+      "knowledge": [
+       "6.5.A.1",
+       "6.5.B.1",
+       "6.5.B.2",
+       "6.5.C.1",
+       "6.5.C.2"
+      ]
+     },
+     {
+      "id": "6.6",
+      "title": "Motion of Orbiting Satellites",
+      "page": 123,
+      "legacyTopics": [],
+      "knowledge": [
+       "6.6.A.1",
+       "6.6.A.2",
+       "6.6.A.2.i",
+       "6.6.A.2.ii",
+       "6.6.A.2.iii",
+       "6.6.A.3",
+       "6.6.A.3.i",
+       "6.6.A.3.ii"
+      ]
+     }
+    ],
+    "weight": "5–8%"
+   },
+   {
+    "number": 7,
+    "title": "Oscillations",
+    "topics": [
+     {
+      "id": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "page": 131,
+      "legacyTopics": [
+       "7.1"
+      ],
+      "knowledge": [
+       "7.1.A.1",
+       "7.1.A.2",
+       "7.1.A.2.i",
+       "7.1.A.2.ii",
+       "7.1.A.2.iii"
+      ]
+     },
+     {
+      "id": "7.2",
+      "title": "Frequency and Period of SHM",
+      "page": 132,
+      "legacyTopics": [
+       "7.2"
+      ],
+      "knowledge": [
+       "7.2.A.1",
+       "7.2.A.1.i",
+       "7.2.A.1.ii"
+      ]
+     },
+     {
+      "id": "7.3",
+      "title": "Representing and Analyzing SHM",
+      "page": 133,
+      "legacyTopics": [
+       "7.3"
+      ],
+      "knowledge": [
+       "7.3.A.1",
+       "7.3.A.1.i",
+       "7.3.A.1.ii",
+       "7.3.A.2",
+       "7.3.A.3"
+      ]
+     },
+     {
+      "id": "7.4",
+      "title": "Energy of Simple Harmonic Oscillators",
+      "page": 134,
+      "legacyTopics": [
+       "7.4"
+      ],
+      "knowledge": [
+       "7.4.A.1",
+       "7.4.A.2",
+       "7.4.A.3",
+       "7.4.A.4",
+       "7.4.A.4.i",
+       "7.4.A.4.ii"
+      ]
+     }
+    ],
+    "weight": "5–8%"
+   },
+   {
+    "number": 8,
+    "title": "Fluids",
+    "topics": [
+     {
+      "id": "8.1",
+      "title": "Internal Structure and Density",
+      "page": 141,
+      "legacyTopics": [
+       "8.1"
+      ],
+      "knowledge": [
+       "8.1.A.1",
+       "8.1.A.2",
+       "8.1.A.3",
+       "8.1.A.4"
+      ]
+     },
+     {
+      "id": "8.2",
+      "title": "Pressure",
+      "page": 142,
+      "legacyTopics": [
+       "8.2"
+      ],
+      "knowledge": [
+       "8.2.A.1",
+       "8.2.A.2",
+       "8.2.A.3",
+       "8.2.B.1",
+       "8.2.B.2",
+       "8.2.B.3"
+      ]
+     },
+     {
+      "id": "8.3",
+      "title": "Fluids and Newton’s Laws",
+      "page": 143,
+      "legacyTopics": [
+       "8.3"
+      ],
+      "knowledge": [
+       "8.3.A.1",
+       "8.3.A.2",
+       "8.3.B.1",
+       "8.3.B.2",
+       "8.3.B.3"
+      ]
+     },
+     {
+      "id": "8.4",
+      "title": "Fluids and Conservation Laws",
+      "page": 144,
+      "legacyTopics": [
+       "8.4"
+      ],
+      "knowledge": [
+       "8.4.A.1",
+       "8.4.A.1.i",
+       "8.4.A.1.ii",
+       "8.4.A.2",
+       "8.4.B.1",
+       "8.4.B.2",
+       "8.4.B.3"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   }
+  ]
+ },
+ "AP_PHYSICS_2": {
+  "code": "AP_PHYSICS_2",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-physics-2-course-and-exam-description.pdf",
+   "effective": "Fall 2024, 2026–27 clarifications"
+  },
+  "units": [
+   {
+    "number": 9,
+    "title": "Thermodynamics",
+    "topics": [
+     {
+      "id": "9.1",
+      "title": "Kinetic Theory of Temperature and Pressure",
+      "page": 34,
+      "legacyTopics": [
+       "9.4"
+      ],
+      "knowledge": [
+       "9.1.A.1",
+       "9.1.A.1.i",
+       "9.1.A.1.ii",
+       "9.1.A.1.iii",
+       "9.1.B.1",
+       "9.1.B.1.i",
+       "9.1.B.1.ii"
+      ]
+     },
+     {
+      "id": "9.2",
+      "title": "The Ideal Gas Law",
+      "page": 36,
+      "legacyTopics": [
+       "9.3"
+      ],
+      "knowledge": [
+       "9.2.A.1",
+       "9.2.A.2",
+       "9.2.A.3",
+       "9.2.A.4"
+      ]
+     },
+     {
+      "id": "9.3",
+      "title": "Thermal Energy Transfer and Equilibrium",
+      "page": 37,
+      "legacyTopics": [
+       "9.6"
+      ],
+      "knowledge": [
+       "9.3.A.1",
+       "9.3.A.1.i",
+       "9.3.A.1.ii",
+       "9.3.A.2",
+       "9.3.A.3",
+       "9.3.A.3.i",
+       "9.3.A.3.ii",
+       "9.3.A.4"
+      ]
+     },
+     {
+      "id": "9.4",
+      "title": "The First Law of Thermodynamics",
+      "page": 38,
+      "legacyTopics": [
+       "9.7"
+      ],
+      "knowledge": [
+       "9.4.A.1",
+       "9.4.A.1.i",
+       "9.4.A.1.ii",
+       "9.4.A.2",
+       "9.4.B.1",
+       "9.4.B.1.i",
+       "9.4.B.1.ii",
+       "9.4.B.1.iii",
+       "9.4.B.2",
+       "9.4.B.2.i",
+       "9.4.B.2.ii",
+       "9.4.B.3"
+      ]
+     },
+     {
+      "id": "9.5",
+      "title": "Specific Heat and Thermal Conductivity",
+      "page": 40,
+      "legacyTopics": [],
+      "knowledge": [
+       "9.5.A.1",
+       "9.5.A.2",
+       "9.5.B.1",
+       "9.5.B.2"
+      ]
+     },
+     {
+      "id": "9.6",
+      "title": "Entropy and the Second Law of Thermodynamics",
+      "page": 41,
+      "legacyTopics": [
+       "9.8"
+      ],
+      "knowledge": [
+       "9.6.A.1",
+       "9.6.A.2",
+       "9.6.A.2.i",
+       "9.6.A.2.ii",
+       "9.6.A.2.iii",
+       "9.6.A.3",
+       "9.6.A.3.i",
+       "9.6.A.3.ii"
+      ]
+     }
+    ],
+    "weight": "15–18%"
+   },
+   {
+    "number": 10,
+    "title": "Electric Force, Field, and Potential",
+    "topics": [
+     {
+      "id": "10.1",
+      "title": "Electric Charge and Electric Force",
+      "page": 50,
+      "legacyTopics": [
+       "10.1"
+      ],
+      "knowledge": [
+       "10.1.A.1",
+       "10.1.A.1.i",
+       "10.1.A.1.ii",
+       "10.1.A.1.iii",
+       "10.1.A.1.iv",
+       "10.1.A.2",
+       "10.1.A.3",
+       "10.1.A.3.i",
+       "10.1.A.3.ii",
+       "10.1.A.4",
+       "10.1.B.1",
+       "10.1.B.2",
+       "10.1.B.3",
+       "10.1.C.1",
+       "10.1.C.2",
+       "10.1.C.3",
+       "10.1.C.4",
+       "10.1.C.4.i",
+       "10.1.C.4.ii"
+      ]
+     },
+     {
+      "id": "10.2",
+      "title": "Conservation of Electric Charge and the Process of Charging",
+      "page": 53,
+      "legacyTopics": [],
+      "knowledge": [
+       "10.2.A.1",
+       "10.2.A.1.i",
+       "10.2.A.1.ii",
+       "10.2.A.1.iii",
+       "10.2.A.2",
+       "10.2.A.2.i",
+       "10.2.A.2.ii",
+       "10.2.A.3"
+      ]
+     },
+     {
+      "id": "10.3",
+      "title": "Electric Fields",
+      "page": 54,
+      "legacyTopics": [
+       "10.2"
+      ],
+      "knowledge": [
+       "10.3.A.1",
+       "10.3.A.2",
+       "10.3.A.2.i",
+       "10.3.A.2.ii",
+       "10.3.A.2.iii",
+       "10.3.A.3",
+       "10.3.A.3.i",
+       "10.3.A.3.ii",
+       "10.3.A.3.iii",
+       "10.3.B.1",
+       "10.3.B.1.i",
+       "10.3.B.1.ii",
+       "10.3.B.2"
+      ]
+     },
+     {
+      "id": "10.4",
+      "title": "Electric Potential Energy",
+      "page": 56,
+      "legacyTopics": [
+       "10.4"
+      ],
+      "knowledge": [
+       "10.4.A.1",
+       "10.4.A.2",
+       "10.4.A.3"
+      ]
+     },
+     {
+      "id": "10.5",
+      "title": "Electric Potential",
+      "page": 57,
+      "legacyTopics": [
+       "10.5"
+      ],
+      "knowledge": [
+       "10.5.A.1",
+       "10.5.A.2",
+       "10.5.A.3",
+       "10.5.A.3.i",
+       "10.5.A.4",
+       "10.5.B.1",
+       "10.5.B.2",
+       "10.5.B.2.i",
+       "10.5.B.2.ii",
+       "10.5.B.2.iii",
+       "10.5.B.2.iv"
+      ]
+     },
+     {
+      "id": "10.6",
+      "title": "Capacitors",
+      "page": 59,
+      "legacyTopics": [
+       "11.5"
+      ],
+      "knowledge": [
+       "10.6.A.1",
+       "10.6.A.2",
+       "10.6.A.2.i",
+       "10.6.A.2.ii",
+       "10.6.A.3",
+       "10.6.A.3.i",
+       "10.6.A.3.ii",
+       "10.6.A.4",
+       "10.6.A.5",
+       "10.6.A.6"
+      ]
+     },
+     {
+      "id": "10.7",
+      "title": "Conservation of Electric Energy",
+      "page": 61,
+      "legacyTopics": [
+       "10.4"
+      ],
+      "knowledge": [
+       "10.7.A.1",
+       "10.7.A.2"
+      ]
+     }
+    ],
+    "weight": "15–18%"
+   },
+   {
+    "number": 11,
+    "title": "Electric Circuits",
+    "topics": [
+     {
+      "id": "11.1",
+      "title": "Electric Current",
+      "page": 68,
+      "legacyTopics": [
+       "11.1"
+      ],
+      "knowledge": [
+       "11.1.A.1",
+       "11.1.A.1.i",
+       "11.1.A.1.ii",
+       "11.1.A.2",
+       "11.1.A.2.i",
+       "11.1.A.2.ii"
+      ]
+     },
+     {
+      "id": "11.2",
+      "title": "Simple Circuits",
+      "page": 69,
+      "legacyTopics": [
+       "11.3"
+      ],
+      "knowledge": [
+       "11.2.A.1",
+       "11.2.A.2",
+       "11.2.A.2.i",
+       "11.2.A.2.ii",
+       "11.2.A.2.iii",
+       "11.2.A.3",
+       "11.2.A.4",
+       "11.2.A.4.i",
+       "11.2.A.4.ii"
+      ]
+     },
+     {
+      "id": "11.3",
+      "title": "Resistance, Resistivity, and Ohm’s Law",
+      "page": 71,
+      "legacyTopics": [
+       "11.1"
+      ],
+      "knowledge": [
+       "11.3.A.1",
+       "11.3.A.2",
+       "11.3.A.2.i",
+       "11.3.A.2.ii",
+       "11.3.B.1",
+       "11.3.B.1.i",
+       "11.3.B.1.ii",
+       "11.3.B.1.iii",
+       "11.3.B.1.iv"
+      ]
+     },
+     {
+      "id": "11.4",
+      "title": "Electric Power",
+      "page": 73,
+      "legacyTopics": [
+       "11.2"
+      ],
+      "knowledge": [
+       "11.4.A.1",
+       "11.4.A.2"
+      ]
+     },
+     {
+      "id": "11.5",
+      "title": "Compound Direct Current (DC) Circuits",
+      "page": 74,
+      "legacyTopics": [
+       "11.3"
+      ],
+      "knowledge": [
+       "11.5.A.1",
+       "11.5.A.1.i",
+       "11.5.A.1.ii",
+       "11.5.A.2",
+       "11.5.A.2.i",
+       "11.5.A.2.ii",
+       "11.5.A.2.iii",
+       "11.5.B.1",
+       "11.5.B.1.i",
+       "11.5.B.1.ii",
+       "11.5.B.1.iii",
+       "11.5.B.2",
+       "11.5.B.3",
+       "11.5.C.1",
+       "11.5.C.1.i",
+       "11.5.C.1.ii",
+       "11.5.C.2",
+       "11.5.C.2.i",
+       "11.5.C.2.ii",
+       "11.5.C.3"
+      ]
+     },
+     {
+      "id": "11.6",
+      "title": "Kirchhoff’s Loop Rule",
+      "page": 77,
+      "legacyTopics": [
+       "11.4"
+      ],
+      "knowledge": [
+       "11.6.A.1",
+       "11.6.A.2",
+       "11.6.A.3",
+       "11.6.A.4"
+      ]
+     },
+     {
+      "id": "11.7",
+      "title": "Kirchhoff’s Junction Rule",
+      "page": 78,
+      "legacyTopics": [
+       "11.4"
+      ],
+      "knowledge": [
+       "11.7.A.1",
+       "11.7.A.2"
+      ]
+     },
+     {
+      "id": "11.8",
+      "title": "Resistor-Capacitor (RC) Circuits",
+      "page": 79,
+      "legacyTopics": [
+       "11.6"
+      ],
+      "knowledge": [
+       "11.8.A.1",
+       "11.8.A.1.i",
+       "11.8.A.1.ii",
+       "11.8.A.1.iii",
+       "11.8.A.2",
+       "11.8.B.1",
+       "11.8.B.1.i",
+       "11.8.B.1.ii",
+       "11.8.B.1.iii",
+       "11.8.B.2",
+       "11.8.B.2.i",
+       "11.8.B.2.ii",
+       "11.8.B.2.iii",
+       "11.8.B.2.iv",
+       "11.8.B.2.v",
+       "11.8.B.2.vi",
+       "11.8.B.2.vii"
+      ]
+     }
+    ],
+    "weight": "15–18%"
+   },
+   {
+    "number": 12,
+    "title": "Magnetism and Electromagnetism",
+    "topics": [
+     {
+      "id": "12.1",
+      "title": "Magnetic Fields",
+      "page": 87,
+      "legacyTopics": [
+       "12.1"
+      ],
+      "knowledge": [
+       "12.1.A.1",
+       "12.1.A.1.i",
+       "12.1.A.1.ii",
+       "12.1.A.2",
+       "12.1.A.2.i",
+       "12.1.A.2.ii",
+       "12.1.B.1",
+       "12.1.B.1.i",
+       "12.1.B.1.ii",
+       "12.1.B.1.iii",
+       "12.1.B.1.iv",
+       "12.1.B.2",
+       "12.1.B.3",
+       "12.1.B.3.i",
+       "12.1.B.3.ii",
+       "12.1.B.3.iii",
+       "12.1.C.1",
+       "12.1.C.2",
+       "12.1.C.3"
+      ]
+     },
+     {
+      "id": "12.2",
+      "title": "Magnetism and Moving Charges",
+      "page": 90,
+      "legacyTopics": [
+       "12.2"
+      ],
+      "knowledge": [
+       "12.2.B.1",
+       "12.2.B.2",
+       "12.2.A.1",
+       "12.2.A.1.i",
+       "12.2.A.1.ii",
+       "12.2.A.1.iii",
+       "12.2.B.2.i",
+       "12.2.B.2.ii",
+       "12.2.B.3",
+       "12.2.B.4"
+      ]
+     },
+     {
+      "id": "12.3",
+      "title": "Magnetism and Current-Carrying Wires",
+      "page": 92,
+      "legacyTopics": [
+       "12.3",
+       "12.4"
+      ],
+      "knowledge": [
+       "12.3.A.1",
+       "12.3.A.1.i",
+       "12.3.A.1.ii",
+       "12.3.A.1.iii",
+       "12.3.A.1.iv",
+       "12.3.A.1.v",
+       "12.3.B.1",
+       "12.3.B.1.i",
+       "12.3.B.1.ii"
+      ]
+     },
+     {
+      "id": "12.4",
+      "title": "Electromagnetic Induction and Faraday’s Law",
+      "page": 94,
+      "legacyTopics": [
+       "12.5",
+       "12.6"
+      ],
+      "knowledge": [
+       "12.4.A.1",
+       "12.4.A.2",
+       "12.4.A.2.i",
+       "12.4.A.2.ii",
+       "12.4.A.3",
+       "12.4.A.4",
+       "12.4.A.4.i",
+       "12.4.A.4.ii",
+       "12.4.A.5"
+      ]
+     }
+    ],
+    "weight": "12–15%"
+   },
+   {
+    "number": 13,
+    "title": "Geometric Optics",
+    "topics": [
+     {
+      "id": "13.1",
+      "title": "Reflection",
+      "page": 101,
+      "legacyTopics": [
+       "13.1"
+      ],
+      "knowledge": [
+       "13.1.B.1",
+       "13.1.A.1",
+       "13.1.A.1.i",
+       "13.1.A.1.ii",
+       "13.1.A.1.iii",
+       "13.1.A.2",
+       "13.1.B.2",
+       "13.1.B.3",
+       "13.1.B.4"
+      ]
+     },
+     {
+      "id": "13.2",
+      "title": "Images Formed by Mirrors",
+      "page": 103,
+      "legacyTopics": [
+       "13.3"
+      ],
+      "knowledge": [
+       "13.2.A.1",
+       "13.2.A.2",
+       "13.2.A.3",
+       "13.2.A.4",
+       "13.2.A.5",
+       "13.2.A.6",
+       "13.2.A.7",
+       "13.2.A.7.i",
+       "13.2.A.7.ii",
+       "13.2.A.8",
+       "13.2.A.9",
+       "13.2.A.9.i",
+       "13.2.A.9.ii"
+      ]
+     },
+     {
+      "id": "13.3",
+      "title": "Refraction",
+      "page": 105,
+      "legacyTopics": [
+       "13.2"
+      ],
+      "knowledge": [
+       "13.3.A.1",
+       "13.3.A.2",
+       "13.3.A.3",
+       "13.3.A.4",
+       "13.3.A.4.i",
+       "13.3.A.4.ii",
+       "13.3.A.4.iii",
+       "13.3.A.5",
+       "13.3.A.5.i",
+       "13.3.A.5.ii",
+       "13.3.A.5.iii"
+      ]
+     },
+     {
+      "id": "13.4",
+      "title": "Images Formed by Lenses",
+      "page": 107,
+      "legacyTopics": [
+       "13.4"
+      ],
+      "knowledge": [
+       "13.4.A.1",
+       "13.4.A.2",
+       "13.4.A.3",
+       "13.4.A.4",
+       "13.4.A.5",
+       "13.4.A.5.i",
+       "13.4.A.5.ii",
+       "13.4.A.6",
+       "13.4.A.7",
+       "13.4.A.7.i",
+       "13.4.A.7.ii"
+      ]
+     }
+    ],
+    "weight": "12–15%"
+   },
+   {
+    "number": 14,
+    "title": "Waves, Sound, and Physical Optics",
+    "topics": [
+     {
+      "id": "14.1",
+      "title": "Properties of Wave Pulses and Waves",
+      "page": 117,
+      "legacyTopics": [
+       "14.1"
+      ],
+      "knowledge": [
+       "14.1.A.1",
+       "14.1.A.1.i",
+       "14.1.A.1.ii",
+       "14.1.A.2",
+       "14.1.A.3",
+       "14.1.A.3.i",
+       "14.1.A.3.ii",
+       "14.1.A.3.iii",
+       "14.1.A.4",
+       "14.1.A.5",
+       "14.1.A.5.i",
+       "14.1.A.5.ii",
+       "14.1.A.6",
+       "14.1.A.6.i",
+       "14.1.A.6.ii",
+       "14.1.A.6.iii"
+      ]
+     },
+     {
+      "id": "14.2",
+      "title": "Periodic Waves",
+      "page": 119,
+      "legacyTopics": [
+       "14.1"
+      ],
+      "knowledge": [
+       "14.2.A.1",
+       "14.2.A.1.i",
+       "14.2.A.1.ii",
+       "14.2.A.1.iii",
+       "14.2.A.1.iv",
+       "14.2.A.1.v",
+       "14.2.A.1.vi",
+       "14.2.A.2",
+       "14.2.A.3"
+      ]
+     },
+     {
+      "id": "14.3",
+      "title": "Boundary Behavior of Waves and Polarization",
+      "page": 121,
+      "legacyTopics": [],
+      "knowledge": [
+       "14.3.A.1",
+       "14.3.A.1.i",
+       "14.3.A.1.ii",
+       "14.3.A.1.iii",
+       "14.3.A.1.iv",
+       "14.3.A.2",
+       "14.3.A.2.i",
+       "14.3.A.2.ii",
+       "14.3.A.3",
+       "14.3.A.3.i",
+       "14.3.A.3.ii"
+      ]
+     },
+     {
+      "id": "14.4",
+      "title": "Electromagnetic Waves",
+      "page": 123,
+      "legacyTopics": [],
+      "knowledge": [
+       "14.4.A.1",
+       "14.4.A.1.i",
+       "14.4.A.1.ii",
+       "14.4.A.2",
+       "14.4.A.3",
+       "14.4.A.3.i",
+       "14.4.A.3.ii",
+       "14.4.A.3.iii"
+      ]
+     },
+     {
+      "id": "14.5",
+      "title": "The Doppler Effect",
+      "page": 125,
+      "legacyTopics": [
+       "14.4"
+      ],
+      "knowledge": [
+       "14.5.A.1",
+       "14.5.A.2",
+       "14.5.A.2.i",
+       "14.5.A.2.ii",
+       "14.5.A.2.iii"
+      ]
+     },
+     {
+      "id": "14.6",
+      "title": "Wave Interference and Standing Waves",
+      "page": 126,
+      "legacyTopics": [
+       "14.5",
+       "14.2"
+      ],
+      "knowledge": [
+       "14.6.A.1",
+       "14.6.A.2",
+       "14.6.A.3",
+       "14.6.A.4",
+       "14.6.A.4.i",
+       "14.6.A.4.ii",
+       "14.6.A.4.iii",
+       "14.6.A.5",
+       "14.6.A.6",
+       "14.6.A.6.i",
+       "14.6.A.6.ii",
+       "14.6.A.6.iii",
+       "14.6.B.1",
+       "14.6.B.1.i",
+       "14.6.B.1.ii",
+       "14.6.B.1.iii",
+       "14.6.B.2",
+       "14.6.B.3"
+      ]
+     },
+     {
+      "id": "14.7",
+      "title": "Diffraction",
+      "page": 129,
+      "legacyTopics": [
+       "14.6"
+      ],
+      "knowledge": [
+       "14.7.A.1",
+       "14.7.A.2",
+       "14.7.A.3",
+       "14.7.A.4",
+       "14.7.A.4.i",
+       "14.7.A.4.ii",
+       "14.7.A.4.iii",
+       "14.7.A.4.iv",
+       "14.7.A.6",
+       "14.7.A.5"
+      ]
+     },
+     {
+      "id": "14.8",
+      "title": "Double-Slit Interference and Diffraction Gratings",
+      "page": 131,
+      "legacyTopics": [],
+      "knowledge": [
+       "14.8.A.1",
+       "14.8.A.1.i",
+       "14.8.A.1.ii",
+       "14.8.A.1.iii",
+       "14.8.A.1.iv",
+       "14.8.A.1.v",
+       "14.8.A.1.vi",
+       "14.8.A.2",
+       "14.8.A.3",
+       "14.8.A.4",
+       "14.8.A.5"
+      ]
+     },
+     {
+      "id": "14.9",
+      "title": "Thin-Film Interference",
+      "page": 133,
+      "legacyTopics": [
+       "14.7"
+      ],
+      "knowledge": [
+       "14.9.A.1",
+       "14.9.A.2",
+       "14.9.A.2.i",
+       "14.9.A.2.ii",
+       "14.9.A.3",
+       "14.9.A.4",
+       "14.9.A.4.i",
+       "14.9.A.4.ii",
+       "14.9.A.5",
+       "14.9.A.5.i",
+       "14.9.A.5.ii",
+       "14.9.A.5.iii"
+      ]
+     }
+    ],
+    "weight": "12–15%"
+   },
+   {
+    "number": 15,
+    "title": "Modern Physics",
+    "topics": [
+     {
+      "id": "15.1",
+      "title": "Quantum Theory and Wave-Particle Duality",
+      "page": 143,
+      "legacyTopics": [
+       "15.2"
+      ],
+      "knowledge": [
+       "15.1.A.1",
+       "15.1.A.1.i",
+       "15.1.A.1.ii",
+       "15.1.A.2",
+       "15.1.A.2.i",
+       "15.1.A.2.ii",
+       "15.1.A.3",
+       "15.1.A.3.i",
+       "15.1.A.3.ii",
+       "15.1.A.4",
+       "15.1.A.4.i",
+       "15.1.A.4.ii",
+       "15.1.A.5"
+      ]
+     },
+     {
+      "id": "15.2",
+      "title": "The Bohr Model of Atomic Structure",
+      "page": 145,
+      "legacyTopics": [
+       "15.3"
+      ],
+      "knowledge": [
+       "15.2.A.1",
+       "15.2.A.1.i",
+       "15.2.A.1.ii",
+       "15.2.A.1.iii",
+       "15.2.A.1.iv",
+       "15.2.A.2",
+       "15.2.A.2.i",
+       "15.2.A.2.ii",
+       "15.2.A.2.iii",
+       "15.2.A.3",
+       "15.2.A.3.i",
+       "15.2.A.3.ii"
+      ]
+     },
+     {
+      "id": "15.3",
+      "title": "Emission and Absorption Spectra",
+      "page": 147,
+      "legacyTopics": [
+       "15.4"
+      ],
+      "knowledge": [
+       "15.3.A.1",
+       "15.3.A.2",
+       "15.3.A.2.i",
+       "15.3.A.2.ii",
+       "15.3.A.2.iii",
+       "15.3.A.3",
+       "15.3.A.4",
+       "15.3.A.4.i",
+       "15.3.A.4.ii",
+       "15.3.A.4.iii",
+       "15.3.A.5"
+      ]
+     },
+     {
+      "id": "15.4",
+      "title": "Blackbody Radiation",
+      "page": 149,
+      "legacyTopics": [],
+      "knowledge": [
+       "15.4.A.1",
+       "15.4.A.2",
+       "15.4.A.3",
+       "15.4.A.3.i",
+       "15.4.A.3.ii",
+       "15.4.A.3.iii"
+      ]
+     },
+     {
+      "id": "15.5",
+      "title": "The Photoelectric Effect",
+      "page": 151,
+      "legacyTopics": [
+       "15.1"
+      ],
+      "knowledge": [
+       "15.5.A.1",
+       "15.5.A.2",
+       "15.5.A.2.i",
+       "15.5.A.2.ii",
+       "15.5.A.3",
+       "15.5.A.3.i",
+       "15.5.A.3.ii",
+       "15.5.A.3.iii"
+      ]
+     },
+     {
+      "id": "15.6",
+      "title": "Compton Scattering",
+      "page": 153,
+      "legacyTopics": [],
+      "knowledge": [
+       "15.6.A.1",
+       "15.6.A.2",
+       "15.6.A.2.i",
+       "15.6.A.2.ii",
+       "15.6.A.3"
+      ]
+     },
+     {
+      "id": "15.7",
+      "title": "Fission, Fusion, and Nuclear Decay",
+      "page": 155,
+      "legacyTopics": [
+       "15.7"
+      ],
+      "knowledge": [
+       "15.7.A.1",
+       "15.7.A.2",
+       "15.7.A.3",
+       "15.7.A.4",
+       "15.7.A.5",
+       "15.7.A.6",
+       "15.7.A.7",
+       "15.7.A.8",
+       "15.7.B.1",
+       "15.7.B.1.i",
+       "15.7.B.1.ii",
+       "15.7.B.1.iii",
+       "15.7.B.2",
+       "15.7.B.3"
+      ]
+     },
+     {
+      "id": "15.8",
+      "title": "Types of Radioactive Decay",
+      "page": 157,
+      "legacyTopics": [
+       "15.6"
+      ],
+      "knowledge": [
+       "15.8.A.1",
+       "15.8.A.1.i",
+       "15.8.A.1.ii",
+       "15.8.A.1.iii",
+       "15.8.A.1.iv",
+       "15.8.A.2",
+       "15.8.A.2.i",
+       "15.8.A.2.ii",
+       "15.8.A.2.iii",
+       "15.8.A.2.iv",
+       "15.8.A.2.v",
+       "15.8.A.3"
+      ]
+     }
+    ],
+    "weight": "12–15%"
+   }
+  ]
+ },
+ "AP_PHYSICS_CM": {
+  "code": "AP_PHYSICS_CM",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-physics-c-mechanics-course-and-exam-description.pdf",
+   "effective": "Fall 2024, 2026–27 clarifications"
+  },
+  "units": [
+   {
+    "number": 1,
+    "title": "Kinematics",
+    "topics": [
+     {
+      "id": "1.1",
+      "title": "Scalars and Vectors",
+      "page": 34,
+      "legacyTopics": [
+       "1.1"
+      ],
+      "knowledge": [
+       "1.1.A.1",
+       "1.1.A.2",
+       "1.1.A.3",
+       "1.1.A.4",
+       "1.1.A.4.i",
+       "1.1.A.4.ii",
+       "1.1.A.4.iii",
+       "1.1.A.5"
+      ]
+     },
+     {
+      "id": "1.2",
+      "title": "Displacement, Velocity, and Acceleration",
+      "page": 36,
+      "legacyTopics": [
+       "1.2"
+      ],
+      "knowledge": [
+       "1.2.A.1",
+       "1.2.A.2",
+       "1.2.B.1",
+       "1.2.B.2",
+       "1.2.B.3",
+       "1.2.B.4",
+       "1.2.B.5",
+       "1.2.C.1",
+       "1.2.C.1.i",
+       "1.2.C.1.ii",
+       "1.2.C.2"
+      ]
+     },
+     {
+      "id": "1.3",
+      "title": "Representing Motion",
+      "page": 38,
+      "legacyTopics": [
+       "1.3"
+      ],
+      "knowledge": [
+       "1.3.A.1",
+       "1.3.A.2",
+       "1.3.A.3",
+       "1.3.A.4",
+       "1.3.A.4.i",
+       "1.3.A.4.ii",
+       "1.3.A.4.iii",
+       "1.3.A.4.iv"
+      ]
+     },
+     {
+      "id": "1.4",
+      "title": "Reference Frames and Relative Motion",
+      "page": 40,
+      "legacyTopics": [
+       "1.4"
+      ],
+      "knowledge": [
+       "1.4.A.1",
+       "1.4.B.1",
+       "1.4.B.2",
+       "1.4.B.2.i",
+       "1.4.B.2.ii"
+      ]
+     },
+     {
+      "id": "1.5",
+      "title": "Motion in Two or Three Dimensions",
+      "page": 41,
+      "legacyTopics": [
+       "1.5"
+      ],
+      "knowledge": [
+       "1.5.A.1",
+       "1.5.A.2",
+       "1.5.A.3",
+       "1.5.A.4"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 2,
+    "title": "Force and Translational Dynamics",
+    "topics": [
+     {
+      "id": "2.1",
+      "title": "Systems and Center of Mass",
+      "page": 49,
+      "legacyTopics": [
+       "2.1"
+      ],
+      "knowledge": [
+       "2.1.A.1",
+       "2.1.A.2",
+       "2.1.A.3",
+       "2.1.A.4",
+       "2.1.A.5",
+       "2.1.A.6",
+       "2.1.B.1",
+       "2.1.B.2",
+       "2.1.B.3",
+       "2.1.B.3.i",
+       "2.1.B.3.ii",
+       "2.1.B.4"
+      ]
+     },
+     {
+      "id": "2.2",
+      "title": "Forces and Free-Body Diagrams",
+      "page": 51,
+      "legacyTopics": [
+       "2.2"
+      ],
+      "knowledge": [
+       "2.2.A.1",
+       "2.2.A.1.i",
+       "2.2.A.1.ii",
+       "2.2.A.2",
+       "2.2.B.1",
+       "2.2.B.2",
+       "2.2.B.3",
+       "2.2.B.4"
+      ]
+     },
+     {
+      "id": "2.3",
+      "title": "Newton’s Third Law",
+      "page": 53,
+      "legacyTopics": [
+       "2.3"
+      ],
+      "knowledge": [
+       "2.3.A.1",
+       "2.3.A.2",
+       "2.3.A.3",
+       "2.3.A.3.i",
+       "2.3.A.3.ii",
+       "2.3.A.3.iii",
+       "2.3.A.3.iv"
+      ]
+     },
+     {
+      "id": "2.4",
+      "title": "Newton’s First Law",
+      "page": 54,
+      "legacyTopics": [
+       "2.3"
+      ],
+      "knowledge": [
+       "2.4.A.1",
+       "2.4.A.2",
+       "2.4.A.3",
+       "2.4.A.4",
+       "2.4.A.5"
+      ]
+     },
+     {
+      "id": "2.5",
+      "title": "Newton’s Second Law",
+      "page": 55,
+      "legacyTopics": [
+       "2.3"
+      ],
+      "knowledge": [
+       "2.5.A.1",
+       "2.5.A.2",
+       "2.5.A.3"
+      ]
+     },
+     {
+      "id": "2.6",
+      "title": "Gravitational Force",
+      "page": 56,
+      "legacyTopics": [
+       "2.4"
+      ],
+      "knowledge": [
+       "2.6.A.1",
+       "2.6.A.1.i",
+       "2.6.A.1.ii",
+       "2.6.A.1.iii",
+       "2.6.A.2",
+       "2.6.A.2.i",
+       "2.6.A.2.ii",
+       "2.6.A.3",
+       "2.6.B.1",
+       "2.6.B.2",
+       "2.6.C.1",
+       "2.6.C.2",
+       "2.6.D.1",
+       "2.6.D.2",
+       "2.6.D.3",
+       "2.6.C.3",
+       "2.6.C.4",
+       "2.6.E.1",
+       "2.6.E.2",
+       "2.6.E.2.i",
+       "2.6.E.2.ii",
+       "2.6.E.2.iii",
+       "2.6.E.2.iv",
+       "2.6.E.3"
+      ]
+     },
+     {
+      "id": "2.7",
+      "title": "Kinetic and Static Friction",
+      "page": 60,
+      "legacyTopics": [
+       "2.5"
+      ],
+      "knowledge": [
+       "2.7.A.1",
+       "2.7.A.1.i",
+       "2.7.A.1.ii",
+       "2.7.A.2",
+       "2.7.A.2.i",
+       "2.7.A.2.ii",
+       "2.7.B.1",
+       "2.7.B.2",
+       "2.7.B.2.i",
+       "2.7.B.2.ii",
+       "2.7.B.3"
+      ]
+     },
+     {
+      "id": "2.8",
+      "title": "Spring Forces",
+      "page": 62,
+      "legacyTopics": [
+       "2.6"
+      ],
+      "knowledge": [
+       "2.8.A.1",
+       "2.8.A.2",
+       "2.8.A.3",
+       "2.8.B.1",
+       "2.8.B.1.i",
+       "2.8.B.1.ii",
+       "2.8.B.1.iii"
+      ]
+     },
+     {
+      "id": "2.9",
+      "title": "Resistive Forces",
+      "page": 64,
+      "legacyTopics": [],
+      "knowledge": [
+       "2.9.A.1",
+       "2.9.A.2",
+       "2.9.A.2.i",
+       "2.9.A.2.ii",
+       "2.9.A.2.iii",
+       "2.9.A.3"
+      ]
+     },
+     {
+      "id": "2.10",
+      "title": "Circular Motion",
+      "page": 65,
+      "legacyTopics": [
+       "2.7"
+      ],
+      "knowledge": [
+       "2.10.A.1",
+       "2.10.A.1.i",
+       "2.10.A.1.ii",
+       "2.10.A.2",
+       "2.10.A.2.i",
+       "2.10.A.2.ii",
+       "2.10.A.2.iii",
+       "2.10.A.3",
+       "2.10.A.4",
+       "2.10.A.5",
+       "2.10.A.5.i",
+       "2.10.A.5.ii",
+       "2.10.A.5.iii"
+      ]
+     }
+    ],
+    "weight": "20–25%"
+   },
+   {
+    "number": 3,
+    "title": "Work, Energy, and Power",
+    "topics": [
+     {
+      "id": "3.1",
+      "title": "Translational Kinetic Energy",
+      "page": 74,
+      "legacyTopics": [
+       "3.1"
+      ],
+      "knowledge": [
+       "3.1.A.1",
+       "3.1.A.2",
+       "3.1.A.3"
+      ]
+     },
+     {
+      "id": "3.2",
+      "title": "Work",
+      "page": 75,
+      "legacyTopics": [
+       "3.1"
+      ],
+      "knowledge": [
+       "3.2.A.1",
+       "3.2.A.1.i",
+       "3.2.A.1.ii",
+       "3.2.A.1.iii",
+       "3.2.A.1.iv",
+       "3.2.A.1.v",
+       "3.2.A.2",
+       "3.2.A.3",
+       "3.2.A.3.i",
+       "3.2.A.3.ii",
+       "3.2.A.3.iii",
+       "3.2.A.3.iv",
+       "3.2.A.4",
+       "3.2.A.4.i",
+       "3.2.A.4.ii",
+       "3.2.A.4.iii",
+       "3.2.A.5"
+      ]
+     },
+     {
+      "id": "3.3",
+      "title": "Potential Energy",
+      "page": 78,
+      "legacyTopics": [
+       "3.3"
+      ],
+      "knowledge": [
+       "3.3.A.1",
+       "3.3.A.2",
+       "3.3.A.3",
+       "3.3.A.4",
+       "3.3.A.5",
+       "3.3.A.6",
+       "3.3.A.6.i",
+       "3.3.A.6.ii",
+       "3.3.A.6.iii",
+       "3.3.A.6.iv",
+       "3.3.A.7",
+       "3.3.A.7.i",
+       "3.3.A.7.ii",
+       "3.3.A.7.iii",
+       "3.3.A.8"
+      ]
+     },
+     {
+      "id": "3.4",
+      "title": "Conservation of Energy",
+      "page": 81,
+      "legacyTopics": [
+       "3.4"
+      ],
+      "knowledge": [
+       "3.4.A.1",
+       "3.4.A.2",
+       "3.4.B.1",
+       "3.4.B.2",
+       "3.4.B.3",
+       "3.4.B.4",
+       "3.4.C.1",
+       "3.4.C.2",
+       "3.4.C.3"
+      ]
+     },
+     {
+      "id": "3.5",
+      "title": "Power",
+      "page": 83,
+      "legacyTopics": [
+       "3.5"
+      ],
+      "knowledge": [
+       "3.5.A.4",
+       "3.5.A.1",
+       "3.5.A.2",
+       "3.5.A.3",
+       "3.5.A.5"
+      ]
+     }
+    ],
+    "weight": "15–25%"
+   },
+   {
+    "number": 4,
+    "title": "Linear Momentum",
+    "topics": [
+     {
+      "id": "4.1",
+      "title": "Linear Momentum",
+      "page": 89,
+      "legacyTopics": [
+       "4.1"
+      ],
+      "knowledge": [
+       "4.1.A.1",
+       "4.1.A.2",
+       "4.1.A.3",
+       "4.1.A.3.i",
+       "4.1.A.3.ii",
+       "4.1.A.3.iii"
+      ]
+     },
+     {
+      "id": "4.2",
+      "title": "Change in Momentum and Impulse",
+      "page": 90,
+      "legacyTopics": [
+       "4.2"
+      ],
+      "knowledge": [
+       "4.2.A.1",
+       "4.2.A.2",
+       "4.2.A.3",
+       "4.2.A.4",
+       "4.2.A.5",
+       "4.2.B.1",
+       "4.2.B.2",
+       "4.2.B.2.i",
+       "4.2.B.2.ii",
+       "4.2.B.2.iii"
+      ]
+     },
+     {
+      "id": "4.3",
+      "title": "Conservation of Linear Momentum",
+      "page": 92,
+      "legacyTopics": [
+       "4.3"
+      ],
+      "knowledge": [
+       "4.3.A.1",
+       "4.3.A.1.i",
+       "4.3.A.1.ii",
+       "4.3.A.2",
+       "4.3.A.3",
+       "4.3.A.3.i",
+       "4.3.A.3.ii",
+       "4.3.A.3.iii",
+       "4.3.A.4",
+       "4.3.B.1",
+       "4.3.B.2",
+       "4.3.B.3"
+      ]
+     },
+     {
+      "id": "4.4",
+      "title": "Elastic and Inelastic Collisions",
+      "page": 94,
+      "legacyTopics": [
+       "4.4"
+      ],
+      "knowledge": [
+       "4.4.A.1",
+       "4.4.A.2",
+       "4.4.A.3",
+       "4.4.A.4",
+       "4.4.A.5"
+      ]
+     }
+    ],
+    "weight": "10–20%"
+   },
+   {
+    "number": 5,
+    "title": "Torque and Rotational Dynamics",
+    "topics": [
+     {
+      "id": "5.1",
+      "title": "Rotational Kinematics",
+      "page": 102,
+      "legacyTopics": [
+       "5.1"
+      ],
+      "knowledge": [
+       "5.1.A.1",
+       "5.1.A.1.i",
+       "5.1.A.1.ii",
+       "5.1.A.1.iii",
+       "5.1.A.2",
+       "5.1.A.3",
+       "5.1.A.4",
+       "5.1.A.4.i",
+       "5.1.A.4.ii"
+      ]
+     },
+     {
+      "id": "5.2",
+      "title": "Connecting Linear and Rotational Motion",
+      "page": 104,
+      "legacyTopics": [
+       "5.1"
+      ],
+      "knowledge": [
+       "5.2.A.1",
+       "5.2.A.2",
+       "5.2.A.3"
+      ]
+     },
+     {
+      "id": "5.3",
+      "title": "Torque",
+      "page": 105,
+      "legacyTopics": [
+       "5.2"
+      ],
+      "knowledge": [
+       "5.3.A.1",
+       "5.3.A.2",
+       "5.3.B.1",
+       "5.3.B.1.i",
+       "5.3.B.1.ii",
+       "5.3.B.2",
+       "5.3.B.2.i",
+       "5.3.B.2.ii",
+       "5.3.B.2.iii"
+      ]
+     },
+     {
+      "id": "5.4",
+      "title": "Rotational Inertia",
+      "page": 107,
+      "legacyTopics": [
+       "5.3"
+      ],
+      "knowledge": [
+       "5.4.B.1",
+       "5.4.A.1",
+       "5.4.A.2",
+       "5.4.A.3",
+       "5.4.A.4",
+       "5.4.B.2"
+      ]
+     },
+     {
+      "id": "5.5",
+      "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form",
+      "page": 109,
+      "legacyTopics": [
+       "5.4"
+      ],
+      "knowledge": [
+       "5.5.A.1",
+       "5.5.A.1.i",
+       "5.5.A.1.ii",
+       "5.5.A.1.iii",
+       "5.5.A.2"
+      ]
+     },
+     {
+      "id": "5.6",
+      "title": "Newton’s Second Law in Rotational Form",
+      "page": 110,
+      "legacyTopics": [
+       "5.5"
+      ],
+      "knowledge": [
+       "5.6.A.1",
+       "5.6.A.2",
+       "5.6.A.3"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 6,
+    "title": "Energy and Momentum of Rotating Systems",
+    "topics": [
+     {
+      "id": "6.1",
+      "title": "Rotational Kinetic Energy",
+      "page": 118,
+      "legacyTopics": [
+       "6.1"
+      ],
+      "knowledge": [
+       "6.1.A.1",
+       "6.1.A.1.i",
+       "6.1.A.1.ii",
+       "6.1.A.2",
+       "6.1.A.3"
+      ]
+     },
+     {
+      "id": "6.2",
+      "title": "Torque and Work",
+      "page": 119,
+      "legacyTopics": [
+       "6.2"
+      ],
+      "knowledge": [
+       "6.2.A.1",
+       "6.2.A.2",
+       "6.2.A.3"
+      ]
+     },
+     {
+      "id": "6.3",
+      "title": "Angular Momentum and Angular Impulse",
+      "page": 120,
+      "legacyTopics": [
+       "6.3",
+       "6.4"
+      ],
+      "knowledge": [
+       "6.3.A.1",
+       "6.3.A.2",
+       "6.3.A.2.i",
+       "6.3.A.2.ii",
+       "6.3.B.1",
+       "6.3.B.2",
+       "6.3.B.3",
+       "6.3.C.1",
+       "6.3.C.2",
+       "6.3.C.2.i",
+       "6.3.C.2.ii",
+       "6.3.C.3",
+       "6.3.C.4"
+      ]
+     },
+     {
+      "id": "6.4",
+      "title": "Conservation of Angular Momentum",
+      "page": 122,
+      "legacyTopics": [
+       "6.5"
+      ],
+      "knowledge": [
+       "6.4.A.1",
+       "6.4.A.2",
+       "6.4.A.2.i",
+       "6.4.A.2.ii",
+       "6.4.A.2.iii",
+       "6.4.A.2.iv",
+       "6.4.B.1",
+       "6.4.B.2",
+       "6.4.B.3"
+      ]
+     },
+     {
+      "id": "6.5",
+      "title": "Rolling",
+      "page": 124,
+      "legacyTopics": [],
+      "knowledge": [
+       "6.5.A.1",
+       "6.5.B.1",
+       "6.5.B.2",
+       "6.5.C.1",
+       "6.5.C.2"
+      ]
+     },
+     {
+      "id": "6.6",
+      "title": "Motion of Orbiting Satellites",
+      "page": 125,
+      "legacyTopics": [],
+      "knowledge": [
+       "6.6.A.1",
+       "6.6.A.2",
+       "6.6.A.2.i",
+       "6.6.A.2.ii",
+       "6.6.A.2.iii",
+       "6.6.A.3",
+       "6.6.A.4",
+       "6.6.A.4.i",
+       "6.6.A.4.ii"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 7,
+    "title": "Oscillations",
+    "topics": [
+     {
+      "id": "7.1",
+      "title": "Defining Simple Harmonic Motion (SHM)",
+      "page": 134,
+      "legacyTopics": [
+       "7.1"
+      ],
+      "knowledge": [
+       "7.1.A.1",
+       "7.1.A.2",
+       "7.1.A.2.i",
+       "7.1.A.2.ii"
+      ]
+     },
+     {
+      "id": "7.2",
+      "title": "Frequency and Period of SHM",
+      "page": 135,
+      "legacyTopics": [
+       "7.2"
+      ],
+      "knowledge": [
+       "7.2.A.1",
+       "7.2.A.1.i",
+       "7.2.A.1.ii"
+      ]
+     },
+     {
+      "id": "7.3",
+      "title": "Representing and Analyzing SHM",
+      "page": 136,
+      "legacyTopics": [
+       "7.4"
+      ],
+      "knowledge": [
+       "7.3.A.1",
+       "7.3.A.1.i",
+       "7.3.A.1.ii",
+       "7.3.A.2",
+       "7.3.A.3",
+       "7.3.A.3.i",
+       "7.3.A.3.ii",
+       "7.3.A.4",
+       "7.3.A.4.i",
+       "7.3.A.4.ii",
+       "7.3.A.4.iii",
+       "7.3.A.5",
+       "7.3.A.6"
+      ]
+     },
+     {
+      "id": "7.4",
+      "title": "Energy of Simple Harmonic Oscillators",
+      "page": 138,
+      "legacyTopics": [
+       "7.3"
+      ],
+      "knowledge": [
+       "7.4.A.1",
+       "7.4.A.2",
+       "7.4.A.3",
+       "7.4.A.4",
+       "7.4.A.4.i",
+       "7.4.A.4.ii"
+      ]
+     },
+     {
+      "id": "7.5",
+      "title": "Simple and Physical Pendulums",
+      "page": 139,
+      "legacyTopics": [
+       "7.2"
+      ],
+      "knowledge": [
+       "7.5.A.1",
+       "7.5.A.2",
+       "7.5.A.2.i",
+       "7.5.A.2.ii",
+       "7.5.A.2.iii",
+       "7.5.A.3",
+       "7.5.A.4"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   }
+  ]
+ },
+ "AP_PHYSICS_CE": {
+  "code": "AP_PHYSICS_CE",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-physics-c-electricity-and-magnetism-course-and-exam-description.pdf",
+   "effective": "Fall 2024, 2026–27 clarifications"
+  },
+  "units": [
+   {
+    "number": 8,
+    "title": "Electric Charges, Fields, and Gauss's Law",
+    "topics": [
+     {
+      "id": "8.1",
+      "title": "Electric Charge and Electric Force",
+      "page": 34,
+      "legacyTopics": [
+       "8.1"
+      ],
+      "knowledge": [
+       "8.1.A.1",
+       "8.1.A.1.i",
+       "8.1.A.1.ii",
+       "8.1.A.1.iii",
+       "8.1.A.1.iv",
+       "8.1.A.2",
+       "8.1.A.3",
+       "8.1.A.3.i",
+       "8.1.A.3.ii",
+       "8.1.A.4",
+       "8.1.B.1",
+       "8.1.B.2",
+       "8.1.B.3",
+       "8.1.C.1",
+       "8.1.C.2",
+       "8.1.C.3",
+       "8.1.C.4",
+       "8.1.C.4.i",
+       "8.1.C.4.ii"
+      ]
+     },
+     {
+      "id": "8.2",
+      "title": "Conservation of Electric Charge and the Process of Charging",
+      "page": 37,
+      "legacyTopics": [],
+      "knowledge": [
+       "8.2.A.1",
+       "8.2.A.1.i",
+       "8.2.A.1.ii",
+       "8.2.A.1.iii",
+       "8.2.A.2",
+       "8.2.A.2.i",
+       "8.2.A.2.ii",
+       "8.2.A.3"
+      ]
+     },
+     {
+      "id": "8.3",
+      "title": "Electric Fields",
+      "page": 38,
+      "legacyTopics": [
+       "8.2"
+      ],
+      "knowledge": [
+       "8.3.A.1",
+       "8.3.A.2",
+       "8.3.A.2.i",
+       "8.3.A.2.ii",
+       "8.3.A.2.iii",
+       "8.3.A.3",
+       "8.3.A.3.i",
+       "8.3.A.3.ii",
+       "8.3.A.3.iii",
+       "8.3.B.1",
+       "8.3.B.1.i",
+       "8.3.B.1.ii",
+       "8.3.B.2"
+      ]
+     },
+     {
+      "id": "8.4",
+      "title": "Electric Fields of Charge Distributions",
+      "page": 40,
+      "legacyTopics": [
+       "8.5"
+      ],
+      "knowledge": [
+       "8.4.A.1",
+       "8.4.A.2"
+      ]
+     },
+     {
+      "id": "8.5",
+      "title": "Electric Flux",
+      "page": 41,
+      "legacyTopics": [
+       "8.3"
+      ],
+      "knowledge": [
+       "8.5.A.1",
+       "8.5.A.2",
+       "8.5.A.2.i",
+       "8.5.A.2.ii",
+       "8.5.A.3"
+      ]
+     },
+     {
+      "id": "8.6",
+      "title": "Gauss’s Law",
+      "page": 42,
+      "legacyTopics": [
+       "8.4"
+      ],
+      "knowledge": [
+       "8.6.A.1",
+       "8.6.A.2",
+       "8.6.A.3",
+       "8.6.A.4",
+       "8.6.A.5",
+       "8.6.A.6"
+      ]
+     }
+    ],
+    "weight": "15–25%"
+   },
+   {
+    "number": 9,
+    "title": "Electric Potential",
+    "topics": [
+     {
+      "id": "9.1",
+      "title": "Electric Potential Energy",
+      "page": 49,
+      "legacyTopics": [
+       "9.1"
+      ],
+      "knowledge": [
+       "9.1.A.1",
+       "9.1.A.2",
+       "9.1.A.3"
+      ]
+     },
+     {
+      "id": "9.2",
+      "title": "Electric Potential",
+      "page": 50,
+      "legacyTopics": [
+       "9.2",
+       "9.3",
+       "9.4",
+       "9.5"
+      ],
+      "knowledge": [
+       "9.2.A.1",
+       "9.2.A.2",
+       "9.2.A.2.i",
+       "9.2.A.2.ii",
+       "9.2.A.3",
+       "9.2.A.4",
+       "9.2.B.1",
+       "9.2.B.2",
+       "9.2.B.3",
+       "9.2.B.3.i",
+       "9.2.B.3.ii",
+       "9.2.B.3.iii",
+       "9.2.B.3.iv"
+      ]
+     },
+     {
+      "id": "9.3",
+      "title": "Conservation of Electric Energy",
+      "page": 53,
+      "legacyTopics": [
+       "9.1"
+      ],
+      "knowledge": [
+       "9.3.A.1",
+       "9.3.A.2"
+      ]
+     }
+    ],
+    "weight": "10–20%"
+   },
+   {
+    "number": 10,
+    "title": "Conductors and Capacitors",
+    "topics": [
+     {
+      "id": "10.1",
+      "title": "Electrostatics with Conductors",
+      "page": 60,
+      "legacyTopics": [
+       "10.1",
+       "8.6"
+      ],
+      "knowledge": [
+       "10.1.A.1",
+       "10.1.A.2",
+       "10.1.A.2.i",
+       "10.1.A.2.ii",
+       "10.1.A.3",
+       "10.1.A.3.i",
+       "10.1.A.3.ii",
+       "10.1.A.3.iii",
+       "10.1.A.4",
+       "10.1.A.5",
+       "10.1.A.6",
+       "10.1.A.7"
+      ]
+     },
+     {
+      "id": "10.2",
+      "title": "Redistribution of Charge Between Conductors",
+      "page": 62,
+      "legacyTopics": [],
+      "knowledge": [
+       "10.2.A.1",
+       "10.2.A.2",
+       "10.2.A.3"
+      ]
+     },
+     {
+      "id": "10.3",
+      "title": "Capacitors",
+      "page": 63,
+      "legacyTopics": [
+       "10.2",
+       "10.3",
+       "10.5"
+      ],
+      "knowledge": [
+       "10.3.A.1",
+       "10.3.A.2",
+       "10.3.A.2.i",
+       "10.3.A.2.ii",
+       "10.3.A.3",
+       "10.3.A.3.i",
+       "10.3.A.3.ii",
+       "10.3.A.3.iii",
+       "10.3.A.4",
+       "10.3.A.5"
+      ]
+     },
+     {
+      "id": "10.4",
+      "title": "Dielectrics",
+      "page": 65,
+      "legacyTopics": [
+       "10.4"
+      ],
+      "knowledge": [
+       "10.4.A.1",
+       "10.4.A.2",
+       "10.4.A.3",
+       "10.4.A.4",
+       "10.4.A.5"
+      ]
+     }
+    ],
+    "weight": "10–15%"
+   },
+   {
+    "number": 11,
+    "title": "Electric Circuits",
+    "topics": [
+     {
+      "id": "11.1",
+      "title": "Electric Current",
+      "page": 72,
+      "legacyTopics": [
+       "11.1"
+      ],
+      "knowledge": [
+       "11.1.A.1",
+       "11.1.A.1.i",
+       "11.1.A.1.ii",
+       "11.1.A.1.iii",
+       "11.1.A.2",
+       "11.1.A.2.i",
+       "11.1.A.2.ii",
+       "11.1.A.2.iii",
+       "11.1.A.3",
+       "11.1.A.4",
+       "11.1.A.4.i",
+       "11.1.A.4.ii"
+      ]
+     },
+     {
+      "id": "11.2",
+      "title": "Simple Circuits",
+      "page": 74,
+      "legacyTopics": [
+       "11.3"
+      ],
+      "knowledge": [
+       "11.2.A.1",
+       "11.2.A.2",
+       "11.2.A.2.i",
+       "11.2.A.2.ii",
+       "11.2.A.2.iii",
+       "11.2.A.3",
+       "11.2.A.4",
+       "11.2.A.4.i",
+       "11.2.A.4.ii"
+      ]
+     },
+     {
+      "id": "11.3",
+      "title": "Resistance, Resistivity, and Ohm’s Law",
+      "page": 76,
+      "legacyTopics": [
+       "11.1"
+      ],
+      "knowledge": [
+       "11.3.A.1",
+       "11.3.A.2",
+       "11.3.A.2.i",
+       "11.3.A.2.ii",
+       "11.3.A.2.iii",
+       "11.3.B.1",
+       "11.3.B.1.i",
+       "11.3.B.1.ii",
+       "11.3.B.1.iii",
+       "11.3.B.1.iv"
+      ]
+     },
+     {
+      "id": "11.4",
+      "title": "Electric Power",
+      "page": 78,
+      "legacyTopics": [
+       "11.2"
+      ],
+      "knowledge": [
+       "11.4.A.1",
+       "11.4.A.2"
+      ]
+     },
+     {
+      "id": "11.5",
+      "title": "Compound Direct Current Circuits",
+      "page": 79,
+      "legacyTopics": [
+       "11.3"
+      ],
+      "knowledge": [
+       "11.5.A.1",
+       "11.5.A.1.i",
+       "11.5.A.1.ii",
+       "11.5.A.2",
+       "11.5.A.2.i",
+       "11.5.A.2.ii",
+       "11.5.A.2.iii",
+       "11.5.B.1",
+       "11.5.B.1.i",
+       "11.5.B.1.ii",
+       "11.5.B.1.iii",
+       "11.5.B.2",
+       "11.5.B.3",
+       "11.5.C.1",
+       "11.5.C.1.i",
+       "11.5.C.1.ii",
+       "11.5.C.2",
+       "11.5.C.2.i",
+       "11.5.C.2.ii",
+       "11.5.C.3"
+      ]
+     },
+     {
+      "id": "11.6",
+      "title": "Kirchhoff’s Loop Rule",
+      "page": 82,
+      "legacyTopics": [
+       "11.4"
+      ],
+      "knowledge": [
+       "11.6.A.1",
+       "11.6.A.2",
+       "11.6.A.2.i",
+       "11.6.A.2.ii"
+      ]
+     },
+     {
+      "id": "11.7",
+      "title": "Kirchhoff’s Junction Rule",
+      "page": 83,
+      "legacyTopics": [
+       "11.4"
+      ],
+      "knowledge": [
+       "11.7.A.1",
+       "11.7.A.2"
+      ]
+     },
+     {
+      "id": "11.8",
+      "title": "Resistor-Capacitor (RC) Circuits",
+      "page": 84,
+      "legacyTopics": [
+       "11.5"
+      ],
+      "knowledge": [
+       "11.8.A.1",
+       "11.8.A.1.i",
+       "11.8.A.1.ii",
+       "11.8.A.1.iii",
+       "11.8.A.2",
+       "11.8.B.1",
+       "11.8.B.2",
+       "11.8.B.2.i",
+       "11.8.B.2.ii",
+       "11.8.B.2.iii",
+       "11.8.B.3",
+       "11.8.B.3.i",
+       "11.8.B.3.ii",
+       "11.8.B.3.iii",
+       "11.8.B.3.iv",
+       "11.8.B.3.v",
+       "11.8.B.3.vi",
+       "11.8.B.3.vii"
+      ]
+     }
+    ],
+    "weight": "15–25%"
+   },
+   {
+    "number": 12,
+    "title": "Magnetic Fields and Electromagnetism",
+    "topics": [
+     {
+      "id": "12.1",
+      "title": "Magnetic Fields",
+      "page": 93,
+      "legacyTopics": [
+       "12.1"
+      ],
+      "knowledge": [
+       "12.1.A.1",
+       "12.1.A.1.i",
+       "12.1.A.1.ii",
+       "12.1.A.2",
+       "12.1.A.3",
+       "12.1.A.3.i",
+       "12.1.A.3.ii",
+       "12.1.B.1",
+       "12.1.B.1.i",
+       "12.1.B.1.ii",
+       "12.1.B.1.iii",
+       "12.1.B.1.iv",
+       "12.1.B.2",
+       "12.1.B.3",
+       "12.1.B.3.i",
+       "12.1.B.3.ii",
+       "12.1.B.3.iii",
+       "12.1.B.4",
+       "12.1.C.1",
+       "12.1.C.2",
+       "12.1.C.3"
+      ]
+     },
+     {
+      "id": "12.2",
+      "title": "Magnetism and Moving Charges",
+      "page": 96,
+      "legacyTopics": [
+       "12.2"
+      ],
+      "knowledge": [
+       "12.2.A.1",
+       "12.2.A.1.i",
+       "12.2.A.1.ii",
+       "12.2.A.1.iii",
+       "12.2.B.1",
+       "12.2.B.2",
+       "12.2.B.3"
+      ]
+     },
+     {
+      "id": "12.3",
+      "title": "Magnetic Fields of Current-Carrying Wires and the Biot-Savart Law",
+      "page": 98,
+      "legacyTopics": [
+       "12.4",
+       "12.3"
+      ],
+      "knowledge": [
+       "12.3.A.1",
+       "12.3.A.2",
+       "12.3.A.3",
+       "12.3.B.1"
+      ]
+     },
+     {
+      "id": "12.4",
+      "title": "Ampère’s Law",
+      "page": 100,
+      "legacyTopics": [
+       "12.5"
+      ],
+      "knowledge": [
+       "12.4.A.1",
+       "12.4.A.1.i",
+       "12.4.A.1.ii",
+       "12.4.A.1.iii",
+       "12.4.A.2",
+       "12.4.A.3",
+       "12.4.A.4"
+      ]
+     }
+    ],
+    "weight": "10–20%"
+   },
+   {
+    "number": 13,
+    "title": "Electromagnetic Induction",
+    "topics": [
+     {
+      "id": "13.1",
+      "title": "Magnetic Flux",
+      "page": 108,
+      "legacyTopics": [
+       "13.1"
+      ],
+      "knowledge": [
+       "13.1.A.1",
+       "13.1.A.1.i",
+       "13.1.A.1.ii",
+       "13.1.A.2"
+      ]
+     },
+     {
+      "id": "13.2",
+      "title": "Electromagnetic Induction",
+      "page": 109,
+      "legacyTopics": [
+       "13.2"
+      ],
+      "knowledge": [
+       "13.2.A.1",
+       "13.2.A.1.i",
+       "13.2.A.1.ii",
+       "13.2.A.1.iii",
+       "13.2.A.2",
+       "13.2.A.2.i",
+       "13.2.A.2.ii",
+       "13.2.A.3",
+       "13.2.A.4"
+      ]
+     },
+     {
+      "id": "13.3",
+      "title": "Induced Currents and Magnetic Forces",
+      "page": 111,
+      "legacyTopics": [
+       "13.3",
+       "13.4"
+      ],
+      "knowledge": [
+       "13.3.A.1",
+       "13.3.A.2",
+       "13.3.A.3",
+       "13.3.A.4"
+      ]
+     },
+     {
+      "id": "13.4",
+      "title": "Inductance",
+      "page": 112,
+      "legacyTopics": [
+       "13.5"
+      ],
+      "knowledge": [
+       "13.4.A.1",
+       "13.4.A.1.i",
+       "13.4.A.1.ii",
+       "13.4.A.1.iii",
+       "13.4.A.2",
+       "13.4.A.2.i",
+       "13.4.A.2.ii",
+       "13.4.A.3"
+      ]
+     },
+     {
+      "id": "13.5",
+      "title": "Circuits with Resistors and Inductors (LR Circuits)",
+      "page": 114,
+      "legacyTopics": [
+       "13.5"
+      ],
+      "knowledge": [
+       "13.5.A.1",
+       "13.5.A.2",
+       "13.5.A.3",
+       "13.5.A.3.i",
+       "13.5.A.3.ii",
+       "13.5.A.3.iii",
+       "13.5.A.3.iv",
+       "13.5.A.4",
+       "13.5.A.4.i",
+       "13.5.A.4.ii",
+       "13.5.A.4.iii"
+      ]
+     },
+     {
+      "id": "13.6",
+      "title": "Circuits with Capacitors and Inductors (LC Circuits)",
+      "page": 116,
+      "legacyTopics": [],
+      "knowledge": [
+       "13.6.A.1",
+       "13.6.A.2",
+       "13.6.A.3"
+      ]
+     }
+    ],
+    "weight": "10–20%"
+   }
+  ]
+ },
+ "AP_CSA": {
+  "code": "AP_CSA",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-course-and-exam-description.pdf",
+   "effective": "Fall 2025"
+  },
+  "units": [
+   {
+    "number": 1,
+    "title": "Using Objects and Methods",
+    "topics": [
+     {
+      "id": "1.1",
+      "title": "Introduction to Algorithms, Programming, and Compilers",
+      "page": 37,
+      "legacyTopics": [],
+      "knowledge": [
+       "1.1.A.1",
+       "1.1.A.2",
+       "1.1.B.1",
+       "1.1.B.2",
+       "1.1.C.1",
+       "1.1.C.2",
+       "1.1.C.3",
+       "1.1.C.4"
+      ]
+     },
+     {
+      "id": "1.2",
+      "title": "Variables and Data Types",
+      "page": 39,
+      "legacyTopics": [
+       "1.5"
+      ],
+      "knowledge": [
+       "1.2.A.1",
+       "1.2.A.2",
+       "1.2.A.3",
+       "1.2.B.1",
+       "1.2.B.2"
+      ]
+     },
+     {
+      "id": "1.3",
+      "title": "Expressions and Output",
+      "page": 40,
+      "legacyTopics": [
+       "1.5"
+      ],
+      "knowledge": [
+       "1.3.A.1",
+       "1.3.B.1",
+       "1.3.B.2",
+       "1.3.B.3",
+       "1.3.C.1",
+       "1.3.C.2",
+       "1.3.C.3",
+       "1.3.C.4",
+       "1.3.C.5",
+       "1.3.C.6"
+      ]
+     },
+     {
+      "id": "1.4",
+      "title": "Assignment Statements and Input",
+      "page": 42,
+      "legacyTopics": [],
+      "knowledge": [
+       "1.4.A.1",
+       "1.4.A.2",
+       "1.4.A.3",
+       "1.4.B.1"
+      ]
+     },
+     {
+      "id": "1.5",
+      "title": "Casting and Range of Variables",
+      "page": 43,
+      "legacyTopics": [
+       "1.5"
+      ],
+      "knowledge": [
+       "1.5.A.1",
+       "1.5.A.2",
+       "1.5.A.3",
+       "1.5.A.4",
+       "1.5.B.1",
+       "1.5.B.2",
+       "1.5.B.3",
+       "1.5.C.1"
+      ]
+     },
+     {
+      "id": "1.6",
+      "title": "Compound Assignment Operators",
+      "page": 45,
+      "legacyTopics": [],
+      "knowledge": [
+       "1.6.A.1",
+       "1.6.A.2"
+      ]
+     },
+     {
+      "id": "1.7",
+      "title": "Application Program Interface (API) and Libraries",
+      "page": 46,
+      "legacyTopics": [
+       "1.7"
+      ],
+      "knowledge": [
+       "1.7.A.1",
+       "1.7.A.2"
+      ]
+     },
+     {
+      "id": "1.8",
+      "title": "Documentation with Comments",
+      "page": 47,
+      "legacyTopics": [
+       "1.9"
+      ],
+      "knowledge": [
+       "1.8.A.1",
+       "1.8.A.2",
+       "1.8.A.3"
+      ]
+     },
+     {
+      "id": "1.9",
+      "title": "Method Signatures",
+      "page": 48,
+      "legacyTopics": [
+       "1.4"
+      ],
+      "knowledge": [
+       "1.9.A.1",
+       "1.9.A.2",
+       "1.9.B.1",
+       "1.9.B.2",
+       "1.9.B.3",
+       "1.9.B.4",
+       "1.9.B.5"
+      ]
+     },
+     {
+      "id": "1.10",
+      "title": "Calling Class Methods",
+      "page": 50,
+      "legacyTopics": [
+       "1.3"
+      ],
+      "knowledge": [
+       "1.10.A.1",
+       "1.10.A.2"
+      ]
+     },
+     {
+      "id": "1.11",
+      "title": "Math Class",
+      "page": 51,
+      "legacyTopics": [
+       "1.7"
+      ],
+      "knowledge": [
+       "1.11.A.1",
+       "1.11.A.2",
+       "1.11.A.3"
+      ]
+     },
+     {
+      "id": "1.12",
+      "title": "Objects: Instances of Classes",
+      "page": 52,
+      "legacyTopics": [
+       "1.1"
+      ],
+      "knowledge": [
+       "1.12.A.1",
+       "1.12.A.2",
+       "1.12.A.3",
+       "1.12.B.1"
+      ]
+     },
+     {
+      "id": "1.13",
+      "title": "Object Creation and Storage (Instantiation)",
+      "page": 53,
+      "legacyTopics": [
+       "1.2"
+      ],
+      "knowledge": [
+       "1.13.A.1",
+       "1.13.A.2",
+       "1.13.A.3",
+       "1.13.B.1",
+       "1.13.C.1",
+       "1.13.C.2",
+       "1.13.C.3",
+       "1.13.C.4"
+      ]
+     },
+     {
+      "id": "1.14",
+      "title": "Calling Instance Methods",
+      "page": 55,
+      "legacyTopics": [
+       "1.3"
+      ],
+      "knowledge": [
+       "1.14.A.1",
+       "1.14.A.2"
+      ]
+     },
+     {
+      "id": "1.15",
+      "title": "String Manipulation",
+      "page": 56,
+      "legacyTopics": [
+       "1.6"
+      ],
+      "knowledge": [
+       "1.15.A.1",
+       "1.15.A.2",
+       "1.15.A.3",
+       "1.15.A.4",
+       "1.15.A.5",
+       "1.15.B.1",
+       "1.15.B.2",
+       "1.15.B.3"
+      ]
+     }
+    ],
+    "weight": "15–25%"
+   },
+   {
+    "number": 2,
+    "title": "Selection and Iteration",
+    "topics": [
+     {
+      "id": "2.1",
+      "title": "Algorithms with Selection and Repetition",
+      "page": 68,
+      "legacyTopics": [
+       "2.8"
+      ],
+      "knowledge": [
+       "2.1.A.1",
+       "2.1.A.2",
+       "2.1.A.3",
+       "2.1.A.4",
+       "2.1.A.5"
+      ]
+     },
+     {
+      "id": "2.2",
+      "title": "Boolean Expressions",
+      "page": 69,
+      "legacyTopics": [
+       "2.1"
+      ],
+      "knowledge": [
+       "2.2.A.1",
+       "2.2.A.2",
+       "2.2.A.3"
+      ]
+     },
+     {
+      "id": "2.3",
+      "title": "if Statements",
+      "page": 70,
+      "legacyTopics": [
+       "2.2"
+      ],
+      "knowledge": [
+       "2.3.A.1",
+       "2.3.A.2",
+       "2.3.A.3",
+       "2.3.A.4"
+      ]
+     },
+     {
+      "id": "2.4",
+      "title": "Nested if Statements",
+      "page": 71,
+      "legacyTopics": [
+       "2.3"
+      ],
+      "knowledge": [
+       "2.4.A.1",
+       "2.4.A.2",
+       "2.4.A.3"
+      ]
+     },
+     {
+      "id": "2.5",
+      "title": "Compound Boolean Expressions",
+      "page": 72,
+      "legacyTopics": [
+       "2.4"
+      ],
+      "knowledge": [
+       "2.5.A.1",
+       "2.5.A.2"
+      ]
+     },
+     {
+      "id": "2.6",
+      "title": "Comparing Boolean Expressions",
+      "page": 73,
+      "legacyTopics": [
+       "2.4"
+      ],
+      "knowledge": [
+       "2.6.A.1",
+       "2.6.A.2",
+       "2.6.B.1",
+       "2.6.B.2",
+       "2.6.B.3"
+      ]
+     },
+     {
+      "id": "2.7",
+      "title": "while Loops",
+      "page": 74,
+      "legacyTopics": [
+       "2.5"
+      ],
+      "knowledge": [
+       "2.7.A.1",
+       "2.7.A.2",
+       "2.7.A.3",
+       "2.7.A.4",
+       "2.7.B.1"
+      ]
+     },
+     {
+      "id": "2.8",
+      "title": "for Loops",
+      "page": 75,
+      "legacyTopics": [
+       "2.6"
+      ],
+      "knowledge": [
+       "2.8.A.1",
+       "2.8.A.2",
+       "2.8.A.3"
+      ]
+     },
+     {
+      "id": "2.9",
+      "title": "Implementing Selection and Iteration Algorithms",
+      "page": 76,
+      "legacyTopics": [
+       "2.8"
+      ],
+      "knowledge": [
+       "2.9.A.1"
+      ]
+     },
+     {
+      "id": "2.10",
+      "title": "Implementing String Algorithms",
+      "page": 77,
+      "legacyTopics": [
+       "1.6"
+      ],
+      "knowledge": [
+       "2.10.A.1"
+      ]
+     },
+     {
+      "id": "2.11",
+      "title": "Nested Iteration",
+      "page": 78,
+      "legacyTopics": [
+       "2.7"
+      ],
+      "knowledge": [
+       "2.11.A.1"
+      ]
+     },
+     {
+      "id": "2.12",
+      "title": "Informal Run-Time Analysis",
+      "page": 79,
+      "legacyTopics": [],
+      "knowledge": [
+       "2.12.A.1"
+      ]
+     }
+    ],
+    "weight": "25–35%"
+   },
+   {
+    "number": 3,
+    "title": "Class Creation",
+    "topics": [
+     {
+      "id": "3.1",
+      "title": "Abstraction and Program Design",
+      "page": 87,
+      "legacyTopics": [
+       "3.6"
+      ],
+      "knowledge": [
+       "3.1.A.1",
+       "3.1.A.2",
+       "3.1.A.3",
+       "3.1.A.4",
+       "3.1.A.5",
+       "3.1.A.6",
+       "3.1.A.7"
+      ]
+     },
+     {
+      "id": "3.2",
+      "title": "Impact of Program Design",
+      "page": 89,
+      "legacyTopics": [],
+      "knowledge": [
+       "3.2.A.1",
+       "3.2.A.2",
+       "3.2.A.3"
+      ]
+     },
+     {
+      "id": "3.3",
+      "title": "Anatomy of a Class",
+      "page": 90,
+      "legacyTopics": [
+       "3.1",
+       "3.2"
+      ],
+      "knowledge": [
+       "3.3.A.1",
+       "3.3.A.2",
+       "3.3.A.3",
+       "3.3.A.4",
+       "3.3.A.5",
+       "3.3.A.6"
+      ]
+     },
+     {
+      "id": "3.4",
+      "title": "Constructors",
+      "page": 91,
+      "legacyTopics": [
+       "3.3"
+      ],
+      "knowledge": [
+       "3.4.A.1",
+       "3.4.A.2",
+       "3.4.A.3",
+       "3.4.A.4",
+       "3.4.A.5"
+      ]
+     },
+     {
+      "id": "3.5",
+      "title": "Methods: How to Write Them",
+      "page": 92,
+      "legacyTopics": [
+       "3.5",
+       "3.4"
+      ],
+      "knowledge": [
+       "3.5.A.1",
+       "3.5.A.2",
+       "3.5.A.3",
+       "3.5.A.4",
+       "3.5.A.5",
+       "3.5.A.6",
+       "3.5.A.7",
+       "3.5.A.8"
+      ]
+     },
+     {
+      "id": "3.6",
+      "title": "Methods: Passing and Returning References of an Object",
+      "page": 94,
+      "legacyTopics": [
+       "3.5"
+      ],
+      "knowledge": [
+       "3.6.A.1",
+       "3.6.A.2",
+       "3.6.A.3"
+      ]
+     },
+     {
+      "id": "3.7",
+      "title": "Class Variables and Methods",
+      "page": 95,
+      "legacyTopics": [
+       "3.7"
+      ],
+      "knowledge": [
+       "3.7.A.1",
+       "3.7.A.2",
+       "3.7.B.1",
+       "3.7.B.2",
+       "3.7.B.3"
+      ]
+     },
+     {
+      "id": "3.8",
+      "title": "Scope and Access",
+      "page": 96,
+      "legacyTopics": [
+       "3.6"
+      ],
+      "knowledge": [
+       "3.8.A.1",
+       "3.8.A.2"
+      ]
+     },
+     {
+      "id": "3.9",
+      "title": "this Keyword",
+      "page": 97,
+      "legacyTopics": [],
+      "knowledge": [
+       "3.9.A.1",
+       "3.9.A.2",
+       "3.9.A.3"
+      ]
+     }
+    ],
+    "weight": "10–18%"
+   },
+   {
+    "number": 4,
+    "title": "Data Collections",
+    "topics": [
+     {
+      "id": "4.1",
+      "title": "Ethical and Social Issues Around Data Collection",
+      "page": 107,
+      "legacyTopics": [],
+      "knowledge": [
+       "4.1.A.1",
+       "4.1.B.1",
+       "4.1.B.2",
+       "4.1.B.3",
+       "4.1.C.1"
+      ]
+     },
+     {
+      "id": "4.2",
+      "title": "Introduction to Using Data Sets",
+      "page": 108,
+      "legacyTopics": [],
+      "knowledge": [
+       "4.2.A.1",
+       "4.2.A.2",
+       "4.2.A.3"
+      ]
+     },
+     {
+      "id": "4.3",
+      "title": "Array Creation and Access",
+      "page": 109,
+      "legacyTopics": [
+       "4.1"
+      ],
+      "knowledge": [
+       "4.3.A.1",
+       "4.3.A.2",
+       "4.3.A.3",
+       "4.3.A.4",
+       "4.3.A.5",
+       "4.3.A.6"
+      ]
+     },
+     {
+      "id": "4.4",
+      "title": "Array Traversals",
+      "page": 110,
+      "legacyTopics": [
+       "4.2"
+      ],
+      "knowledge": [
+       "4.4.A.1",
+       "4.4.A.2",
+       "4.4.A.3",
+       "4.4.A.4",
+       "4.4.A.5",
+       "4.4.A.6"
+      ]
+     },
+     {
+      "id": "4.5",
+      "title": "Implementing Array Algorithms",
+      "page": 111,
+      "legacyTopics": [
+       "4.3"
+      ],
+      "knowledge": [
+       "4.5.A.1"
+      ]
+     },
+     {
+      "id": "4.6",
+      "title": "Using Text Files",
+      "page": 112,
+      "legacyTopics": [],
+      "knowledge": [
+       "4.6.A.1",
+       "4.6.A.2",
+       "4.6.A.3",
+       "4.6.A.4",
+       "4.6.A.5",
+       "4.6.A.6",
+       "4.6.A.7",
+       "4.6.A.8",
+       "4.6.A.9",
+       "4.6.A.10"
+      ]
+     },
+     {
+      "id": "4.7",
+      "title": "Wrapper Classes",
+      "page": 115,
+      "legacyTopics": [
+       "1.8"
+      ],
+      "knowledge": [
+       "4.7.A.1",
+       "4.7.A.2",
+       "4.7.A.3",
+       "4.7.A.4",
+       "4.7.A.5"
+      ]
+     },
+     {
+      "id": "4.8",
+      "title": "ArrayList Methods",
+      "page": 117,
+      "legacyTopics": [
+       "4.4"
+      ],
+      "knowledge": [
+       "4.8.A.1",
+       "4.8.A.2",
+       "4.8.A.3",
+       "4.8.A.4",
+       "4.8.A.5",
+       "4.8.A.6"
+      ]
+     },
+     {
+      "id": "4.9",
+      "title": "ArrayList Traversals",
+      "page": 119,
+      "legacyTopics": [
+       "4.5"
+      ],
+      "knowledge": [
+       "4.9.A.1",
+       "4.9.A.2",
+       "4.9.A.3",
+       "4.9.A.4"
+      ]
+     },
+     {
+      "id": "4.10",
+      "title": "Implementing ArrayList Algorithms",
+      "page": 120,
+      "legacyTopics": [
+       "4.5"
+      ],
+      "knowledge": [
+       "4.10.A.1",
+       "4.10.A.2"
+      ]
+     },
+     {
+      "id": "4.11",
+      "title": "2D Array Creation and Access",
+      "page": 121,
+      "legacyTopics": [
+       "4.6"
+      ],
+      "knowledge": [
+       "4.11.A.1",
+       "4.11.A.2",
+       "4.11.A.3",
+       "4.11.A.4",
+       "4.11.A.5",
+       "4.11.A.6"
+      ]
+     },
+     {
+      "id": "4.12",
+      "title": "2D Array Traversals",
+      "page": 123,
+      "legacyTopics": [
+       "4.7"
+      ],
+      "knowledge": [
+       "4.12.A.1",
+       "4.12.A.2"
+      ]
+     },
+     {
+      "id": "4.13",
+      "title": "Implementing 2D Array Algorithms",
+      "page": 124,
+      "legacyTopics": [
+       "4.7"
+      ],
+      "knowledge": [
+       "4.13.A.1"
+      ]
+     },
+     {
+      "id": "4.14",
+      "title": "Searching Algorithms",
+      "page": 125,
+      "legacyTopics": [
+       "4.8"
+      ],
+      "knowledge": [
+       "4.14.A.1",
+       "4.14.A.2"
+      ]
+     },
+     {
+      "id": "4.15",
+      "title": "Sorting Algorithms",
+      "page": 126,
+      "legacyTopics": [
+       "4.8"
+      ],
+      "knowledge": [
+       "4.15.A.1",
+       "4.15.A.2",
+       "4.15.A.3"
+      ]
+     },
+     {
+      "id": "4.16",
+      "title": "Recursion",
+      "page": 127,
+      "legacyTopics": [
+       "4.9"
+      ],
+      "knowledge": [
+       "4.16.A.1",
+       "4.16.A.2",
+       "4.16.A.3"
+      ]
+     },
+     {
+      "id": "4.17",
+      "title": "Recursive Searching and Sorting",
+      "page": 128,
+      "legacyTopics": [
+       "4.9"
+      ],
+      "knowledge": [
+       "4.17.A.1",
+       "4.17.B.1",
+       "4.17.B.2",
+       "4.17.B.3",
+       "4.17.C.1",
+       "4.17.C.2"
+      ]
+     }
+    ],
+    "weight": "30–40%"
+   }
+  ]
+ },
+ "AP_CSP": {
+  "code": "AP_CSP",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-and-exam-description.pdf",
+   "effective": "Fall 2023"
+  },
+  "units": [
+   {
+    "number": 1,
+    "title": "Creative Development",
+    "topics": [
+     {
+      "id": "1.1",
+      "title": "Collaboration",
+      "page": 39,
+      "legacyTopics": [
+       "1.2"
+      ],
+      "knowledge": [
+       "CRD-1.A.1",
+       "CRD-1.A.2",
+       "CRD-1.A.3",
+       "CRD-1.A.4",
+       "CRD-1.A.5",
+       "CRD-1.A.6",
+       "CRD-1.B.1",
+       "CRD-1.B.2",
+       "CRD-1.C.1"
+      ]
+     },
+     {
+      "id": "1.2",
+      "title": "Program Function and Purpose",
+      "page": 41,
+      "legacyTopics": [
+       "1.3"
+      ],
+      "knowledge": [
+       "CRD-2.A.1",
+       "CRD-2.A.2",
+       "CRD-2.B.1",
+       "CRD-2.B.2",
+       "CRD-2.B.3",
+       "CRD-2.B.4",
+       "CRD-2.B.5",
+       "CRD-2.C.1",
+       "CRD-2.C.2",
+       "CRD-2.C.3",
+       "CRD-2.C.4",
+       "CRD-2.C.5",
+       "CRD-2.C.6",
+       "CRD-2.D.1",
+       "CRD-2.D.2"
+      ]
+     },
+     {
+      "id": "1.3",
+      "title": "Program Design and Development",
+      "page": 43,
+      "legacyTopics": [
+       "1.1"
+      ],
+      "knowledge": [
+       "CRD-2.E.1",
+       "CRD-2.E.2",
+       "CRD-2.E.3",
+       "CRD-2.E.4",
+       "CRD-2.F.1",
+       "CRD-2.F.2",
+       "CRD-2.F.3",
+       "CRD-2.F.4",
+       "CRD-2.F.5",
+       "CRD-2.F.6",
+       "CRD-2.F.7",
+       "CRD-2.G.1",
+       "CRD-2.G.2",
+       "CRD-2.G.3",
+       "CRD-2.G.4",
+       "CRD-2.G.5",
+       "CRD-2.H.1",
+       "CRD-2.H.2"
+      ]
+     },
+     {
+      "id": "1.4",
+      "title": "Identifying and Correcting Errors",
+      "page": 46,
+      "legacyTopics": [
+       "1.4"
+      ],
+      "knowledge": [
+       "CRD-2.I.1",
+       "CRD-2.I.2",
+       "CRD-2.I.3",
+       "CRD-2.I.4",
+       "CRD-2.I.5",
+       "CRD-2.J.1",
+       "CRD-2.J.2",
+       "CRD-2.J.3"
+      ]
+     }
+    ],
+    "weight": "10–13%"
+   },
+   {
+    "number": 2,
+    "title": "Data",
+    "topics": [
+     {
+      "id": "2.1",
+      "title": "Binary Numbers",
+      "page": 53,
+      "legacyTopics": [
+       "2.1"
+      ],
+      "knowledge": [
+       "DAT-1.A.1",
+       "DAT-1.A.2",
+       "DAT-1.A.3",
+       "DAT-1.A.4",
+       "DAT-1.A.5",
+       "DAT-1.A.6",
+       "DAT-1.A.7",
+       "DAT-1.A.8",
+       "DAT-1.A.9",
+       "DAT-1.A.10",
+       "DAT-1.B.1",
+       "DAT-1.B.2",
+       "DAT-1.B.3",
+       "DAT-1.C.1",
+       "DAT-1.C.2",
+       "DAT-1.C.3",
+       "DAT-1.C.4",
+       "DAT-1.C.5"
+      ]
+     },
+     {
+      "id": "2.2",
+      "title": "Data Compression",
+      "page": 56,
+      "legacyTopics": [
+       "2.2"
+      ],
+      "knowledge": [
+       "DAT-1.D.1",
+       "DAT-1.D.2",
+       "DAT-1.D.3",
+       "DAT-1.D.4",
+       "DAT-1.D.5",
+       "DAT-1.D.6",
+       "DAT-1.D.7",
+       "DAT-1.D.8"
+      ]
+     },
+     {
+      "id": "2.3",
+      "title": "Extracting Information from Data",
+      "page": 58,
+      "legacyTopics": [
+       "2.3"
+      ],
+      "knowledge": [
+       "DAT-2.A.1",
+       "DAT-2.A.2",
+       "DAT-2.A.3",
+       "DAT-2.A.4",
+       "DAT-2.B.1",
+       "DAT-2.B.2",
+       "DAT-2.B.3",
+       "DAT-2.B.4",
+       "DAT-2.B.5",
+       "DAT-2.C.1",
+       "DAT-2.C.2",
+       "DAT-2.C.3",
+       "DAT-2.C.4",
+       "DAT-2.C.5",
+       "DAT-2.C.6",
+       "DAT-2.C.7",
+       "DAT-2.C.8"
+      ]
+     },
+     {
+      "id": "2.4",
+      "title": "Using Programs with Data",
+      "page": 61,
+      "legacyTopics": [
+       "2.4"
+      ],
+      "knowledge": [
+       "DAT-2.D.1",
+       "DAT-2.D.2",
+       "DAT-2.D.3",
+       "DAT-2.D.4",
+       "DAT-2.D.5",
+       "DAT-2.D.6",
+       "DAT-2.E.1",
+       "DAT-2.E.2",
+       "DAT-2.E.3",
+       "DAT-2.E.4",
+       "DAT-2.E.5"
+      ]
+     }
+    ],
+    "weight": "17–22%"
+   },
+   {
+    "number": 3,
+    "title": "Algorithms and Programming",
+    "topics": [
+     {
+      "id": "3.1",
+      "title": "Variables and Assignments",
+      "page": 70,
+      "legacyTopics": [
+       "3.1"
+      ],
+      "knowledge": [
+       "AAP-1.A.1",
+       "AAP-1.A.2",
+       "AAP-1.A.3",
+       "AAP-1.A.4",
+       "AAP-1.B.1",
+       "AAP-1.B.2",
+       "AAP-1.B.3"
+      ]
+     },
+     {
+      "id": "3.2",
+      "title": "Data Abstraction",
+      "page": 72,
+      "legacyTopics": [
+       "3.2"
+      ],
+      "knowledge": [
+       "AAP-1.C.1",
+       "AAP-1.C.2",
+       "AAP-1.C.3",
+       "AAP-1.C.4",
+       "AAP-1.D.1",
+       "AAP-1.D.2",
+       "AAP-1.D.3",
+       "AAP-1.D.4",
+       "AAP-1.D.5",
+       "AAP-1.D.6",
+       "AAP-1.D.7",
+       "AAP-1.D.8"
+      ]
+     },
+     {
+      "id": "3.3",
+      "title": "Mathematical Expressions",
+      "page": 75,
+      "legacyTopics": [
+       "3.3"
+      ],
+      "knowledge": [
+       "AAP-2.A.1",
+       "AAP-2.A.2",
+       "AAP-2.A.3",
+       "AAP-2.A.4",
+       "AAP-2.B.1",
+       "AAP-2.B.2",
+       "AAP-2.B.3",
+       "AAP-2.B.4",
+       "AAP-2.B.5",
+       "AAP-2.B.6",
+       "AAP-2.B.7",
+       "AAP-2.C.1",
+       "AAP-2.C.2",
+       "AAP-2.C.3",
+       "AAP-2.C.4"
+      ]
+     },
+     {
+      "id": "3.4",
+      "title": "Strings",
+      "page": 77,
+      "legacyTopics": [
+       "3.4"
+      ],
+      "knowledge": [
+       "AAP-2.D.1",
+       "AAP-2.D.2"
+      ]
+     },
+     {
+      "id": "3.5",
+      "title": "Boolean Expressions",
+      "page": 78,
+      "legacyTopics": [
+       "3.5"
+      ],
+      "knowledge": [
+       "AAP-2.E.1",
+       "AAP-2.E.2",
+       "AAP-2.F.1",
+       "AAP-2.F.2",
+       "AAP-2.F.3",
+       "AAP-2.F.4",
+       "AAP-2.F.5"
+      ]
+     },
+     {
+      "id": "3.6",
+      "title": "Conditionals",
+      "page": 80,
+      "legacyTopics": [
+       "3.6"
+      ],
+      "knowledge": [
+       "AAP-2.G.1",
+       "AAP-2.H.1",
+       "AAP-2.H.2",
+       "AAP-2.H.3"
+      ]
+     },
+     {
+      "id": "3.7",
+      "title": "Nested Conditionals",
+      "page": 82,
+      "legacyTopics": [
+       "3.6"
+      ],
+      "knowledge": [
+       "AAP-2.I.1"
+      ]
+     },
+     {
+      "id": "3.8",
+      "title": "Iteration",
+      "page": 83,
+      "legacyTopics": [
+       "3.7"
+      ],
+      "knowledge": [
+       "AAP-2.J.1",
+       "AAP-2.K.1",
+       "AAP-2.K.2",
+       "AAP-2.K.3",
+       "AAP-2.K.4",
+       "AAP-2.K.5"
+      ]
+     },
+     {
+      "id": "3.9",
+      "title": "Developing Algorithms",
+      "page": 85,
+      "legacyTopics": [],
+      "knowledge": [
+       "AAP-2.L.1",
+       "AAP-2.L.2",
+       "AAP-2.L.3",
+       "AAP-2.L.4",
+       "AAP-2.L.5",
+       "AAP-2.M.1",
+       "AAP-2.M.2",
+       "AAP-2.M.3"
+      ]
+     },
+     {
+      "id": "3.10",
+      "title": "Lists",
+      "page": 87,
+      "legacyTopics": [
+       "3.8"
+      ],
+      "knowledge": [
+       "AAP-2.N.1",
+       "AAP-2.N.2",
+       "AAP-2.O.1",
+       "AAP-2.O.2",
+       "AAP-2.O.3",
+       "AAP-2.O.4",
+       "AAP-2.O.5"
+      ]
+     },
+     {
+      "id": "3.11",
+      "title": "Binary Search",
+      "page": 90,
+      "legacyTopics": [],
+      "knowledge": [
+       "AAP-2.P.1",
+       "AAP-2.P.2",
+       "AAP-2.P.3"
+      ]
+     },
+     {
+      "id": "3.12",
+      "title": "Calling Procedures",
+      "page": 91,
+      "legacyTopics": [
+       "3.9"
+      ],
+      "knowledge": [
+       "AAP-3.A.1",
+       "AAP-3.A.2",
+       "AAP-3.A.3",
+       "AAP-3.A.4",
+       "AAP-3.A.5",
+       "AAP-3.A.6",
+       "AAP-3.A.7",
+       "AAP-3.A.8",
+       "AAP-3.A.9"
+      ]
+     },
+     {
+      "id": "3.13",
+      "title": "Developing Procedures",
+      "page": 94,
+      "legacyTopics": [
+       "3.9"
+      ],
+      "knowledge": [
+       "AAP-3.B.1",
+       "AAP-3.B.2",
+       "AAP-3.B.3",
+       "AAP-3.B.4",
+       "AAP-3.B.5",
+       "AAP-3.B.6",
+       "AAP-3.B.7",
+       "AAP-3.C.1",
+       "AAP-3.C.2"
+      ]
+     },
+     {
+      "id": "3.14",
+      "title": "Libraries",
+      "page": 97,
+      "legacyTopics": [],
+      "knowledge": [
+       "AAP-3.D.1",
+       "AAP-3.D.2",
+       "AAP-3.D.3",
+       "AAP-3.D.4",
+       "AAP-3.D.5"
+      ]
+     },
+     {
+      "id": "3.15",
+      "title": "Random Values",
+      "page": 98,
+      "legacyTopics": [],
+      "knowledge": [
+       "AAP-3.E.1",
+       "AAP-3.E.2"
+      ]
+     },
+     {
+      "id": "3.16",
+      "title": "Simulations",
+      "page": 99,
+      "legacyTopics": [
+       "3.11"
+      ],
+      "knowledge": [
+       "AAP-3.F.1",
+       "AAP-3.F.2",
+       "AAP-3.F.3",
+       "AAP-3.F.4",
+       "AAP-3.F.5",
+       "AAP-3.F.6",
+       "AAP-3.F.7",
+       "AAP-3.F.8"
+      ]
+     },
+     {
+      "id": "3.17",
+      "title": "Algorithmic Efficiency",
+      "page": 101,
+      "legacyTopics": [
+       "3.10"
+      ],
+      "knowledge": [
+       "AAP-4.A.1",
+       "AAP-4.A.2",
+       "AAP-4.A.3",
+       "AAP-4.A.4",
+       "AAP-4.A.5",
+       "AAP-4.A.6",
+       "AAP-4.A.7",
+       "AAP-4.A.8",
+       "AAP-4.A.9"
+      ]
+     },
+     {
+      "id": "3.18",
+      "title": "Undecidable Problems",
+      "page": 103,
+      "legacyTopics": [],
+      "knowledge": [
+       "AAP-4.B.1",
+       "AAP-4.B.2",
+       "AAP-4.B.3"
+      ]
+     }
+    ],
+    "weight": "30–35%"
+   },
+   {
+    "number": 4,
+    "title": "Computer Systems and Networks",
+    "topics": [
+     {
+      "id": "4.1",
+      "title": "The Internet",
+      "page": 109,
+      "legacyTopics": [
+       "4.1"
+      ],
+      "knowledge": [
+       "CSN-1.A.1",
+       "CSN-1.A.2",
+       "CSN-1.A.3",
+       "CSN-1.A.4",
+       "CSN-1.A.5",
+       "CSN-1.A.6",
+       "CSN-1.A.7",
+       "CSN-1.A.8",
+       "CSN-1.B.1",
+       "CSN-1.B.2",
+       "CSN-1.B.3",
+       "CSN-1.B.4",
+       "CSN-1.B.5",
+       "CSN-1.B.6",
+       "CSN-1.B.7",
+       "CSN-1.C.1",
+       "CSN-1.C.2",
+       "CSN-1.C.3",
+       "CSN-1.C.4",
+       "CSN-1.D.1",
+       "CSN-1.D.2",
+       "CSN-1.D.3"
+      ]
+     },
+     {
+      "id": "4.2",
+      "title": "Fault Tolerance",
+      "page": 112,
+      "legacyTopics": [
+       "4.2"
+      ],
+      "knowledge": [
+       "CSN-1.E.1",
+       "CSN-1.E.2",
+       "CSN-1.E.3",
+       "CSN-1.E.4",
+       "CSN-1.E.5",
+       "CSN-1.E.6",
+       "CSN-1.E.7"
+      ]
+     },
+     {
+      "id": "4.3",
+      "title": "Parallel and Distributed Computing",
+      "page": 114,
+      "legacyTopics": [
+       "4.3"
+      ],
+      "knowledge": [
+       "CSN-2.A.1",
+       "CSN-2.A.2",
+       "CSN-2.A.3",
+       "CSN-2.A.4",
+       "CSN-2.A.5",
+       "CSN-2.A.6",
+       "CSN-2.A.7",
+       "CSN-2.B.1",
+       "CSN-2.B.2",
+       "CSN-2.B.3",
+       "CSN-2.B.4",
+       "CSN-2.B.5"
+      ]
+     }
+    ],
+    "weight": "11–15%"
+   },
+   {
+    "number": 5,
+    "title": "Impact of Computing",
+    "topics": [
+     {
+      "id": "5.1",
+      "title": "Beneficial and Harmful Effects",
+      "page": 121,
+      "legacyTopics": [
+       "5.1"
+      ],
+      "knowledge": [
+       "IOC-1.A.1",
+       "IOC-1.A.2",
+       "IOC-1.A.3",
+       "IOC-1.A.4",
+       "IOC-1.A.5",
+       "IOC-1.B.1",
+       "IOC-1.B.2",
+       "IOC-1.B.3",
+       "IOC-1.B.4",
+       "IOC-1.B.5",
+       "IOC-1.B.6"
+      ]
+     },
+     {
+      "id": "5.2",
+      "title": "Digital Divide",
+      "page": 123,
+      "legacyTopics": [
+       "5.2"
+      ],
+      "knowledge": [
+       "IOC-1.C.1",
+       "IOC-1.C.2",
+       "IOC-1.C.3",
+       "IOC-1.C.4",
+       "IOC-1.C.5"
+      ]
+     },
+     {
+      "id": "5.3",
+      "title": "Computing Bias",
+      "page": 124,
+      "legacyTopics": [
+       "5.3"
+      ],
+      "knowledge": [
+       "IOC-1.D.1",
+       "IOC-1.D.2",
+       "IOC-1.D.3"
+      ]
+     },
+     {
+      "id": "5.4",
+      "title": "Crowdsourcing",
+      "page": 125,
+      "legacyTopics": [
+       "5.4"
+      ],
+      "knowledge": [
+       "IOC-1.E.1",
+       "IOC-1.E.2",
+       "IOC-1.E.3",
+       "IOC-1.E.4",
+       "IOC-1.E.5",
+       "IOC-1.E.6"
+      ]
+     },
+     {
+      "id": "5.5",
+      "title": "Legal and Ethical Concerns",
+      "page": 126,
+      "legacyTopics": [
+       "5.5"
+      ],
+      "knowledge": [
+       "IOC-1.F.1",
+       "IOC-1.F.2",
+       "IOC-1.F.3",
+       "IOC-1.F.4",
+       "IOC-1.F.5",
+       "IOC-1.F.6",
+       "IOC-1.F.7",
+       "IOC-1.F.8",
+       "IOC-1.F.9",
+       "IOC-1.F.10",
+       "IOC-1.F.11"
+      ]
+     },
+     {
+      "id": "5.6",
+      "title": "Safe Computing",
+      "page": 128,
+      "legacyTopics": [
+       "5.6"
+      ],
+      "knowledge": [
+       "IOC-2.A.1",
+       "IOC-2.A.2",
+       "IOC-2.A.3",
+       "IOC-2.A.4",
+       "IOC-2.A.5",
+       "IOC-2.A.6",
+       "IOC-2.A.7",
+       "IOC-2.A.8",
+       "IOC-2.A.9",
+       "IOC-2.A.10",
+       "IOC-2.A.11",
+       "IOC-2.A.12",
+       "IOC-2.A.13",
+       "IOC-2.A.14",
+       "IOC-2.A.15",
+       "IOC-2.B.1",
+       "IOC-2.B.2",
+       "IOC-2.B.3",
+       "IOC-2.B.4",
+       "IOC-2.B.5",
+       "IOC-2.B.6",
+       "IOC-2.B.7",
+       "IOC-2.B.8",
+       "IOC-2.B.9",
+       "IOC-2.B.10",
+       "IOC-2.B.11",
+       "IOC-2.C.1",
+       "IOC-2.C.2",
+       "IOC-2.C.3",
+       "IOC-2.C.4",
+       "IOC-2.C.5",
+       "IOC-2.C.6",
+       "IOC-2.C.7"
+      ]
+     }
+    ],
+    "weight": "21–26%"
+   }
+  ]
+ }
+}

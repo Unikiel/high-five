@@ -3,8 +3,8 @@ import { useNavigate, useSearchParams } from "react-router-dom";
 import { base44 } from "@/api/base44Client";
 import { useAuth } from "@/lib/AuthContext";
 import { COURSES } from "@/lib/courseData";
-import { byCourseCodeAndUnit, byStudent, courseCodeOf } from "@/lib/legacyFields";
-import { Target, Zap, BookOpen, Brain, ChevronRight, Play } from "lucide-react";
+import { byStudent, courseCodeOf } from "@/lib/legacyFields";
+import { Target, Zap, BookOpen, Brain, Play } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -12,6 +12,9 @@ import {
   Select, SelectContent, SelectItem, SelectTrigger, SelectValue
 } from "@/components/ui/select";
 import { Switch } from "@/components/ui/switch";
+import { loadQuestionBank, loadCurriculum } from '@/lib/cedRepository';
+import { CED_VERSION } from '@/content/curriculum';
+import { selectExamQuestions } from '@/lib/cedExam';
 import BackLink from "@/components/BackLink";
 import { REAL_EXAM_CONFIG, DEFAULT_FULL_EXAM } from "@/lib/examConfig";
 
@@ -19,7 +22,7 @@ import { REAL_EXAM_CONFIG, DEFAULT_FULL_EXAM } from "@/lib/examConfig";
 const EXAM_TYPES = [
   { id: "quick", label: "Quick Quiz", description: "10 questions, 15 min", questions: 10, minutes: 15, written: 1, icon: Zap },
   { id: "unit", label: "Unit Test", description: "20 questions, 30 min", questions: 20, minutes: 30, written: 2, icon: BookOpen },
-  { id: "full", label: "Full AP Exam (MCQ)", description: "Real exam length & timing", questions: 45, minutes: 90, written: 4, icon: Target },
+  { id: "full", label: "Full-length mock exam", description: "Real exam length & timing", questions: 45, minutes: 90, written: 4, icon: Target },
   { id: "adaptive", label: "Adaptive", description: "AI-adjusted difficulty", questions: 20, minutes: 30, written: 2, icon: Brain },
 ];
 const WRITTEN_MINUTES = 10;
@@ -37,7 +40,10 @@ export default function Practice() {
   const [recentExams, setRecentExams] = useState([]);
   const [starting, setStarting] = useState(false);
   const [includeWritten, setIncludeWritten] = useState(true);
-  const writtenCount = EXAM_TYPES.find(t => t.id === selectedType).written;
+  const fullConfig = selectedType === 'full' && REAL_EXAM_CONFIG[selectedCourse];
+  const writtenCount = fullConfig?.written || EXAM_TYPES.find(t=>t.id===selectedType).written;
+  const writtenMinutes = fullConfig?.writtenMinutes || writtenCount*WRITTEN_MINUTES;
+  const [error,setError]=useState('');
 
   useEffect(() => {
     loadData();
@@ -60,17 +66,19 @@ export default function Practice() {
   const startExam = async () => {
     if (!selectedCourse) return;
     setStarting(true);
+    setError('');
     try {
       const examType = EXAM_TYPES.find(t => t.id === selectedType);
       const realExam = REAL_EXAM_CONFIG[selectedCourse] || DEFAULT_FULL_EXAM;
       const totalQuestions = selectedType === "full" ? realExam.questions : examType?.questions;
       const timeLimit = selectedType === "full" ? realExam.minutes : examType?.minutes;
       let unitId;
-      if (selectedUnit !== "all") {
-        const matchingUnits = await base44.entities.Unit.filter(byCourseCodeAndUnit(selectedCourse, Number(selectedUnit)));
-        unitId = matchingUnits[0]?.id;
+      if (selectedUnit !== "all" && selectedType !== "full") {
+        const {units}=await loadCurriculum(selectedCourse);
+        unitId=units.find(u=>u.unit_number===Number(selectedUnit))?.id;
+        if (!unitId) throw new Error('This unit could not be loaded.');
       }
-      const exam = await base44.entities.Exam.create({
+      const settings = {
         student_id: user?.id || user?.email,
         student_email: user?.email,
         course_id: selectedCourse,
@@ -80,15 +88,18 @@ export default function Practice() {
         type: selectedType === "full" ? "full" : selectedType === "unit" ? "unit" : "practice",
         status: "in_progress",
         total_questions: totalQuestions,
-        time_limit_minutes: timeLimit + (includeWritten ? writtenCount * WRITTEN_MINUTES : 0),
+        time_limit_minutes: timeLimit + (includeWritten ? writtenMinutes : 0),
         free_response_count: includeWritten ? writtenCount : 0,
         adaptive_difficulty: selectedType === "adaptive" ? "adaptive" : "medium",
         started_at: new Date().toISOString(),
+        ced_revision:CED_VERSION,
         answers: {}
-      });
+      };
+      const assigned=selectExamQuestions(settings, await loadQuestionBank(selectedCourse));
+      const exam=await base44.entities.Exam.create({...settings,questions:assigned.map(q=>q.id)});
       navigate(`/practice/exam/${exam.id}`);
     } catch (e) {
-      console.error(e);
+      setError(e.message || 'The exam could not be started.');
     }
     setStarting(false);
   };
@@ -120,7 +131,7 @@ export default function Practice() {
                   {enrolledCourses.map(c => (
                     <button
                       key={c.code}
-                      onClick={() => setSelectedCourse(c.code)}
+                      onClick={() => {setSelectedCourse(c.code);setSelectedUnit("all");}}
                       className={`flex items-center gap-3 p-3 rounded-xl border-2 transition-all text-left ${
                         selectedCourse === c.code ? "border-primary bg-primary/5" : "border-border hover:border-border/80 hover:bg-muted/30"
                       }`}
@@ -136,7 +147,7 @@ export default function Practice() {
           </Card>
 
           {/* Unit Select */}
-          {course && (
+          {course && selectedType !== "full" && (
             <Card className="border-border/50">
               <CardHeader className="pb-3">
                 <CardTitle className="text-base">Focus Area</CardTitle>
@@ -168,7 +179,7 @@ export default function Practice() {
               <div className="grid sm:grid-cols-2 gap-3">
                 {EXAM_TYPES.map(({ id, label, description, icon: Icon }) => {
                   const cfg = REAL_EXAM_CONFIG[selectedCourse];
-                  const desc = id === "full" && cfg ? `${cfg.questions} questions, ${cfg.minutes} min — real AP format` : description;
+                  const desc = id === "full" && cfg ? `${cfg.questions} questions, ${cfg.minutes} min` : description;
                   return (
                   <button
                     key={id}
@@ -198,13 +209,14 @@ export default function Practice() {
               <div>
                 <p className="text-sm font-semibold text-foreground">Written section</p>
                 <p className="text-xs text-muted-foreground mt-0.5">
-                  Adds {writtenCount} free-response question{writtenCount === 1 ? "" : "s"}, graded by AI when you submit (+{writtenCount * WRITTEN_MINUTES} min)
+                  Adds {writtenCount} free-response question{writtenCount === 1 ? "" : "s"}, graded by AI when you submit (+{writtenMinutes} min)
                 </p>
               </div>
               <Switch checked={includeWritten} onCheckedChange={setIncludeWritten} />
             </CardContent>
           </Card>
 
+          {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
           <Button
             size="lg"
             className="w-full gap-2 text-base"

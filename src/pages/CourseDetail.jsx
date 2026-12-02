@@ -3,13 +3,15 @@ import { useParams, Link } from "react-router-dom";
 import { base44 } from "@/api/base44Client";
 import { useAuth } from "@/lib/AuthContext";
 import { getCourseByCode } from "@/lib/courseData";
-import { byCourseCode, byStudentAndCourse } from "@/lib/legacyFields";
-import { ChevronRight, BookOpen, Target, TrendingUp, ChevronDown, ChevronUp, CheckCircle, Circle, Play, FileText } from "lucide-react";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { byStudentAndCourse } from "@/lib/legacyFields";
+import { fetchFiltered } from '@/lib/fetchAll';
+import { ChevronRight, Target, ChevronDown, ChevronUp, CheckCircle, Circle, Play } from "lucide-react";
+import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
 import BackLink from "@/components/BackLink";
+import { loadCurriculum } from '@/lib/cedRepository';
 
 export default function CourseDetail() {
   const { courseCode } = useParams();
@@ -34,15 +36,14 @@ export default function CourseDetail() {
 
   const loadData = async () => {
     try {
-      const [u, t, prog] = await Promise.all([
-        base44.entities.Unit.filter(byCourseCode(courseCode)),
-        base44.entities.Topic.filter(byCourseCode(courseCode)),
-        base44.entities.Progress.filter(byStudentAndCourse(user, courseCode))
+      const [{ units: u, topics: t }, prog] = await Promise.all([
+        loadCurriculum(courseCode),
+        fetchFiltered(base44.entities.Progress, byStudentAndCourse(user, courseCode))
       ]);
       setUnits(u.sort((a, b) => a.unit_number - b.unit_number));
       setTopics(t);
       setProgress(prog);
-      if (u.length > 0) setExpandedUnit(u[0].id);
+      if (u.length > 0) setExpandedUnit((previous) => previous || u[0].id);
     } catch (e) {}
     setLoading(false);
   };
@@ -54,16 +55,18 @@ export default function CourseDetail() {
     </div>
   );
 
-  const getTopicProgress = (topicId) => progress.find(p => p.topic_id === topicId);
+  const getTopicProgress = (topic) => progress.find(p => p.topic_id === topic.id) ||
+    progress.find(p => topic.progress_ids?.includes(p.topic_id));
   const unitTopics = (unitId) => topics.filter(t => t.unit_id === unitId).sort((a, b) => a.order - b.order);
   const unitCompletion = (unitId) => {
     const ut = unitTopics(unitId);
     if (ut.length === 0) return 0;
-    return Math.round((ut.filter(t => getTopicProgress(t.id)?.status === "completed").length / ut.length) * 100);
+    return Math.round((ut.filter(t => getTopicProgress(t)?.status === "completed").length / ut.length) * 100);
   };
 
+  const unitDefs=[...course.units,...units.filter(u=>!course.units.some(x=>x.number===u.unit_number)).map(u=>({number:u.unit_number,title:u.title,additional:u.additional}))];
   const totalTopics = topics.length;
-  const completedTopics = topics.filter(t => getTopicProgress(t.id)?.status === "completed").length;
+  const completedTopics = topics.filter(t => getTopicProgress(t)?.status === "completed").length;
   const overallProgress = totalTopics > 0 ? Math.round((completedTopics / totalTopics) * 100) : 0;
 
   return (
@@ -111,7 +114,7 @@ export default function CourseDetail() {
             {course.units.map((_, i) => <div key={i} className="h-16 bg-muted animate-pulse rounded-xl" />)}
           </div>
         ) : (
-          course.units.map((unitDef, idx) => {
+          unitDefs.map((unitDef) => {
             const unit = units.find(u => u.unit_number === unitDef.number);
             const ut = unit ? unitTopics(unit.id) : [];
             const pct = unit ? unitCompletion(unit.id) : 0;
@@ -129,11 +132,11 @@ export default function CourseDetail() {
                       {unitDef.number}
                     </div>
                     <div className="flex-1 min-w-0">
-                      <h3 className="font-semibold text-foreground text-sm">Unit {unitDef.number}: {unitDef.title}</h3>
+                      <h3 className="font-semibold text-foreground text-sm">{unitDef.additional ? unitDef.title : `Unit ${unitDef.number}: ${unitDef.title}`}</h3>
                       <div className="flex items-center gap-3 mt-1.5">
                         <Progress value={pct} className="h-1 flex-1 max-w-[120px]" />
                         <span className="text-xs text-muted-foreground">{pct}%</span>
-                        <Badge variant="outline" className="text-xs">{unitDef.weight}</Badge>
+                        {unitDef.weight && <Badge variant="outline" className="text-xs">{unitDef.weight}</Badge>}
                       </div>
                     </div>
                     {isExpanded ? <ChevronUp className="w-4 h-4 text-muted-foreground" /> : <ChevronDown className="w-4 h-4 text-muted-foreground" />}
@@ -148,7 +151,7 @@ export default function CourseDetail() {
                       </div>
                     ) : (
                       ut.map(topic => {
-                        const tp = getTopicProgress(topic.id);
+                        const tp = getTopicProgress(topic);
                         return (
                           <Link to={`/courses/${courseCode}/topic/${topic.id}`} key={topic.id}>
                             <div className="flex items-center gap-3 px-4 py-3 hover:bg-muted/20 transition-colors ml-14">

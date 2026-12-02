@@ -243,7 +243,7 @@ describe('planUnitUpserts against the real catalog', () => {
 
   it('never emits a create payload holding an undefined value', () => {
     const plan = planUnitUpserts(CATALOG, [], courseIdByCode);
-    expect(plan.create).toHaveLength(68);
+    expect(plan.create).toHaveLength(94);
     for (const row of plan.create) {
       for (const [field, value] of Object.entries(row)) {
         expect(value, `${String(row.course_code)} unit ${String(row.unit_number)}: ${field}`)
@@ -257,7 +257,7 @@ describe('planUnitUpserts against the real catalog', () => {
     const second = planUnitUpserts(CATALOG, stored(first.create), courseIdByCode);
     expect(second.create).toHaveLength(0);
     expect(second.update).toHaveLength(0);
-    expect(second.unchanged).toBe(68);
+    expect(second.unchanged).toBe(94);
     expect(second.duplicateUnits).toEqual([]);
     expect(second.staleWeights).toEqual([]);
   });
@@ -271,7 +271,7 @@ describe('planUnitUpserts against the real catalog', () => {
     );
     const first = planUnitUpserts(CATALOG, legacy, courseIdByCode);
     expect(first.create).toHaveLength(0);
-    expect(first.update).toHaveLength(68);
+    expect(first.update).toHaveLength(94);
     expect(first.duplicateUnits).toEqual([]);
 
     const migrated = legacy.map((row) => ({
@@ -280,6 +280,6 @@ describe('planUnitUpserts against the real catalog', () => {
     }));
     const second = planUnitUpserts(CATALOG, migrated, courseIdByCode);
     expect(second.update).toHaveLength(0);
-    expect(second.unchanged).toBe(68);
+    expect(second.unchanged).toBe(94);
   });
 });

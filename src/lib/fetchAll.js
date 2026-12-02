@@ -18,3 +18,23 @@ export async function fetchAll(entity, sort = "-created_date") {
   }
   return rows;
 }
+
+/** Filtered reads must paginate too; a large course can exceed the default 50. */
+export async function fetchFiltered(entity, filter) {
+  const rows = [];
+  const seen = new Set();
+  let skip = 0;
+  for (let requests = 0; requests < MAX_REQUESTS; requests++) {
+    const page = await entity.filter(filter, 'id', PAGE_SIZE, skip);
+    if (!page.length) return rows;
+    const previousSize = seen.size;
+    for (const row of page) {
+      if (seen.has(row.id)) continue;
+      seen.add(row.id);
+      rows.push(row);
+    }
+    if (seen.size === previousSize) throw new Error('The content service repeated a page. Please retry.');
+    skip += page.length;
+  }
+  throw new Error('The content service exceeded the pagination limit.');
+}

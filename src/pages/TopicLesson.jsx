@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { useParams, Link } from "react-router-dom";
 import { base44 } from "@/api/base44Client";
 import { useAuth } from "@/lib/AuthContext";
@@ -7,13 +7,14 @@ import { ChevronLeft, CheckCircle, BookOpen, Lightbulb, Pencil } from "lucide-re
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import BackLink from "@/components/BackLink";
 import WorkedExampleCard from "@/components/lesson/WorkedExampleCard";
 import RichTextRenderer from "@/components/lesson/RichTextRenderer";
 import FormulaList from "@/components/lesson/FormulaList";
 import QuickReference from "@/components/lesson/QuickReference";
 import InlineLessonEditor from "@/components/lesson/InlineLessonEditor";
+import { CED_VERSION } from '@/content/curriculum';
+import { loadCurriculum } from '@/lib/cedRepository';
 import TopicPractice from "@/components/lesson/TopicPractice";
 
 export default function TopicLesson() {
@@ -27,12 +28,27 @@ export default function TopicLesson() {
   const [content, setContent] = useState(null);
   const [isEditing, setIsEditing] = useState(false);
   const [saving, setSaving] = useState(false);
+  const requestNumber = useRef(0);
 
-  useEffect(() => { loadData(); }, [topicId]);
+  useEffect(() => {
+    loadData();
+    return () => { requestNumber.current++; };
+  }, [courseCode, topicId, user?.id]);
 
   const loadData = async () => {
+    const request = ++requestNumber.current;
+    setLoading(true);
+    setContent(null);
+    setTopic(null);
+    setProgress(null);
+    setUnit(null);
+    setIsEditing(false);
     try {
-      const topics = await base44.entities.Topic.filter({ id: topicId });
+      const curriculum = await loadCurriculum(courseCode);
+      let topics = curriculum.topics.filter(row => row.id === topicId);
+      if (!topics.length) topics = curriculum.topics.filter(row => row.progress_ids?.includes(topicId));
+      if (!topics.length) topics = await base44.entities.Topic.filter({ id: topicId });
+      if (request !== requestNumber.current) return;
       if (topics.length > 0) {
         setTopic(topics[0]);
         if (topics[0].lesson_content || topics[0].cheatsheet || topics[0].worked_examples?.length) {
@@ -43,13 +59,14 @@ export default function TopicLesson() {
             examples: topics[0].worked_examples || []
           });
         }
-        const units = await base44.entities.Unit.filter({ id: topics[0].unit_id });
+        const units = curriculum.units.filter((row) => row.id === topics[0].unit_id);
         if (units.length > 0) setUnit(units[0]);
       }
-      const prog = await base44.entities.Progress.filter({ ...byStudent(user), topic_id: topicId });
-      if (prog.length > 0) setProgress(prog[0]);
+      const ids = [...new Set([topics[0]?.id || topicId,...(topics[0]?.progress_ids || [])])];
+      const prog = (await Promise.all(ids.map(id=>base44.entities.Progress.filter({ ...byStudent(user), topic_id: id })))).flat();
+      if (request === requestNumber.current) setProgress(prog[0] || null);
     } catch (e) {}
-    setLoading(false);
+    if (request === requestNumber.current) setLoading(false);
   };
 
   const generateContent = async () => {
@@ -85,7 +102,8 @@ export default function TopicLesson() {
 
   const saveLessonContent = async (nextContent) => {
     setSaving(true);
-    await base44.entities.Topic.update(topic.id, {
+    await base44.entities.Topic.update(topic.stored_id || topic.id, {
+      ...(topic.ced ? {ced_lesson_revision:CED_VERSION,ced_topic:topic.topic_number} : {}),
       lesson_content: nextContent.explanation,
       latex_formulas: nextContent.formulas,
       cheatsheet: nextContent.cheatsheet.join("\n"),
@@ -108,7 +126,7 @@ export default function TopicLesson() {
           course_id: courseCode,
           course_code: courseCode,
           unit_id: topic?.unit_id,
-          topic_id: topicId,
+          topic_id: topic.id,
           status: "completed",
           mastery_score: 100,
           last_studied: new Date().toISOString()
@@ -122,7 +140,7 @@ export default function TopicLesson() {
   if (!topic) return <div className="p-6 text-center text-muted-foreground">Topic not found</div>;
 
   const isCompleted = progress?.status === "completed";
-  const canEditLesson = ["admin", "tutor"].includes(user?.role);
+  const canEditLesson = (!topic.ced || topic.stored_id) && ["admin", "tutor"].includes(user?.role);
   const cleanLessonText = (text) => String(text || "")
     .split("\n\n")
     .filter((paragraph) => !paragraph.trim().startsWith("Worked Example"))
@@ -189,6 +207,8 @@ export default function TopicLesson() {
           ) : (
             <>
               <RichTextRenderer html={cleanLessonText(content.explanation)} />
+              {topic.ced && <p className="text-sm text-muted-foreground">Course framework: <a className="underline" href={topic.ced.url} target="_blank" rel="noreferrer">College Board topic requirements ({topic.ced.effective})</a>. </p>}
+
 
           <FormulaList formulas={content.formulas || []} />
 
@@ -209,7 +229,7 @@ export default function TopicLesson() {
                 )}
               </section>
 
-              <TopicPractice topicId={topicId} />
+              <TopicPractice topicId={topic.id} courseCode={courseCode} />
             </>
           )}
         </div>

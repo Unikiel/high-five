@@ -1,0 +1,1062 @@
+{
+  "code": "AP_STATS",
+  "ced": {
+    "effective": "Fall 2026",
+    "url": "https://apcentral.collegeboard.org/media/pdf/ap-statistics-course-and-exam-description.pdf"
+  },
+  "units": [
+    {
+      "number": 1,
+      "title": "Exploring One-Variable Data and Collecting Data",
+      "weight": "20–30%",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Introducing Statistics: What Can We Learn from Data?",
+          "page": 35,
+          "legacyTopics": [
+            "1.1"
+          ],
+          "lesson": "A principal has one arrival time for each of 50 randomly chosen students. Each time is a datum, the 50 students form the sample, and all enrolled students form the population. A useful investigative question anticipates variation, identifies the population and a measurable variable, and specifies a goal. “What proportion of this school’s students arrive before 8 on a typical Tuesday?” directs an estimation study.",
+          "knowledge": [
+            "1.1.A.1",
+            "1.1.A.2",
+            "1.1.A.3",
+            "1.1.A.4",
+            "1.1.A.5",
+            "1.1.A.6",
+            "1.1.B.1",
+            "1.1.B.2"
+          ]
+        },
+        {
+          "id": "1.2",
+          "title": "Variables",
+          "page": 37,
+          "legacyTopics": [
+            "1.2"
+          ],
+          "lesson": "Each row of a data set represents one observational unit. A locker number labels a category even when its digits look numeric. Number of siblings is a discrete count; travel time is modeled as continuous. A population value is a parameter. Computing a mean from a sample gives a statistic that varies across samples.",
+          "knowledge": [
+            "1.2.A.1",
+            "1.2.A.2",
+            "1.2.A.3",
+            "1.2.A.4",
+            "1.2.A.5",
+            "1.2.B.1",
+            "1.2.B.2",
+            "1.2.C.1",
+            "1.2.C.2"
+          ]
+        },
+        {
+          "id": "1.3",
+          "title": "Tabular Representation and Summary Statistics for One Categorical Variable",
+          "page": 39,
+          "legacyTopics": [
+            "1.3"
+          ],
+          "lesson": "Count each observation once. In a class of 30 with 12 bus riders, the bus category has frequency 12 and relative frequency 0.40. Frequencies sum to 30 and relative frequencies to 1, apart from rounding. Note missing responses before choosing the denominator.",
+          "knowledge": [
+            "1.3.A.1",
+            "1.3.A.2",
+            "1.3.B.1",
+            "1.3.B.2"
+          ]
+        },
+        {
+          "id": "1.4",
+          "title": "Graphical Representations for One Categorical Variable",
+          "page": 40,
+          "legacyTopics": [
+            "1.4"
+          ],
+          "lesson": "Use separated bars for distinct categories or a pie whose slice angles are proportional to category shares. A 25% share takes 90 degrees. To compare groups of unequal sizes, graph percentages with the same scale and a zero baseline for bar lengths.",
+          "knowledge": [
+            "1.4.A.1",
+            "1.4.A.2",
+            "1.4.B.1",
+            "1.4.C.1"
+          ]
+        },
+        {
+          "id": "1.5",
+          "title": "Graphical Representations for One Quantitative Variable",
+          "page": 41,
+          "legacyTopics": [
+            "1.5"
+          ],
+          "lesson": "A dotplot preserves individual measurements, a stemplot preserves digits with a key, and a histogram groups adjacent numerical intervals. Assign boundary values to exactly one bin. Changing bin width can hide clusters. Label horizontal units and indicate whether the vertical scale records frequency or relative frequency.",
+          "knowledge": [
+            "1.5.A.1",
+            "1.5.A.2",
+            "1.5.A.3",
+            "1.5.A.4"
+          ]
+        },
+        {
+          "id": "1.6",
+          "title": "Descriptions for One Quantitative Variable Distributions",
+          "page": 42,
+          "legacyTopics": [
+            "1.6"
+          ],
+          "lesson": "Describe shape, center, spread and unusual observations in context. A long right tail describes relatively few large values. It does not require most observations to exceed the median. Distinguish a second cluster from an isolated point by locating the gap and giving its approximate values.",
+          "knowledge": [
+            "1.6.A.1",
+            "1.6.A.2",
+            "1.6.A.3",
+            "1.6.A.4",
+            "1.6.A.5",
+            "1.6.A.6",
+            "1.6.B.1"
+          ]
+        },
+        {
+          "id": "1.7",
+          "title": "Summary Statistics for One Quantitative Variable",
+          "page": 44,
+          "legacyTopics": [
+            "1.7"
+          ],
+          "lesson": "Mean and sample standard deviation use every observation, while median and IQR resist extreme values. Screen for unusual observations below Q1 − 1.5 IQR or above Q3 + 1.5 IQR. Adding 10 to every observation moves center and quartiles by 10; multiplying by 3 triples SD and IQR. Sample variance divides the sum of squared deviations by n − 1.",
+          "knowledge": [
+            "1.7.A.1",
+            "1.7.A.2",
+            "1.7.A.3",
+            "1.7.A.4",
+            "1.7.A.5",
+            "1.7.A.6",
+            "1.7.B.1",
+            "1.7.B.2",
+            "1.7.B.3",
+            "1.7.B.4",
+            "1.7.C.1",
+            "1.7.D.1",
+            "1.7.D.1.i",
+            "1.7.D.1.ii",
+            "1.7.E.1",
+            "1.7.F.1",
+            "1.7.F.2"
+          ]
+        },
+        {
+          "id": "1.8",
+          "title": "Graphical Representations of Summary Statistics for One Quantitative Variable",
+          "page": 47,
+          "legacyTopics": [
+            "1.8"
+          ],
+          "lesson": "Draw the box from Q1 to Q3, mark the median, and extend modified-boxplot whiskers to the most extreme observed values inside the fences. Plot points beyond separately. A long upper whisker and a median near the lower quartile suggest right skew; extreme high values can pull the mean above the median.",
+          "knowledge": [
+            "1.8.A.1",
+            "1.8.A.2",
+            "1.8.B.1"
+          ]
+        },
+        {
+          "id": "1.9",
+          "title": "Comparisons of the Distributions for One Quantitative Variable",
+          "page": 48,
+          "legacyTopics": [
+            "1.9"
+          ],
+          "lesson": "Use a common scale and compare distributions directly. If group A has a longer right tail and median 8 minutes versus B’s 12, say both in the context of the outcome. A z score is (value − population mean)/population SD. A z of −1.5 means 1.5 SD below its own population mean and permits comparison across scales.",
+          "knowledge": [
+            "1.9.A.1",
+            "1.9.B.1",
+            "1.9.C.1",
+            "1.9.D.1",
+            "1.9.D.2",
+            "1.9.E.1"
+          ]
+        },
+        {
+          "id": "1.10",
+          "title": "The Investigative Question Revisited and Data Collection",
+          "page": 50,
+          "legacyTopics": [
+            "3.2",
+            "3.1"
+          ],
+          "lesson": "Write the investigative question before collecting data. Specify the variables and observational units, the parameter and analysis goal, and the population or causal comparison warranted. “Among all county commuters, is the proportion using a bus greater than 0.20?” sets a direction for a test. A census measures the whole population. Measuring volunteers without imposing treatments is observational. Random sampling supports generalization. Random treatment assignment supports a causal conclusion.",
+          "knowledge": [
+            "1.10.A.1",
+            "1.10.A.2",
+            "1.10.A.2.i",
+            "1.10.A.2.ii",
+            "1.10.A.3",
+            "1.10.B.1",
+            "1.10.C.1",
+            "1.10.C.2",
+            "1.10.C.3",
+            "1.10.C.4",
+            "1.10.D.1",
+            "1.10.D.2",
+            "1.10.D.3",
+            "1.10.D.4",
+            "1.10.D.5",
+            "1.10.E.1",
+            "1.10.E.2",
+            "1.10.E.3",
+            "1.10.E.4"
+          ]
+        },
+        {
+          "id": "1.11",
+          "title": "Random Sampling",
+          "page": 53,
+          "legacyTopics": [
+            "3.3"
+          ],
+          "lesson": "Number a complete roster and draw distinct random numbers for a simple random sample. In a stratified sample, randomly sample within each group; in a cluster sample, randomly select groups and observe everyone in them. A systematic sample starts randomly and takes every kth entry. Periodic ordering can distort it. Justify design using representation, access and cost.",
+          "knowledge": [
+            "1.11.A.1",
+            "1.11.A.2",
+            "1.11.A.3",
+            "1.11.A.4",
+            "1.11.A.5",
+            "1.11.A.6",
+            "1.11.B.1"
+          ]
+        },
+        {
+          "id": "1.12",
+          "title": "Potential Problems with Sampling",
+          "page": 55,
+          "legacyTopics": [
+            "3.4"
+          ],
+          "lesson": "Sampling only people at the gym undercovers nonmembers. A selected person who never replies contributes nonresponse; a misleading answer from someone who responds contributes response bias. Volunteers can differ systematically from nonvolunteers. Increasing sample size reduces random variability but leaves systematic selection or measurement bias.",
+          "knowledge": [
+            "1.12.A.1",
+            "1.12.A.2",
+            "1.12.A.3",
+            "1.12.A.4",
+            "1.12.A.5",
+            "1.12.A.6"
+          ]
+        },
+        {
+          "id": "1.13",
+          "title": "Experimental Design",
+          "page": 56,
+          "legacyTopics": [
+            "3.5",
+            "3.6",
+            "3.7"
+          ],
+          "lesson": "Compare treatments under the same conditions, randomly assign units and replicate with multiple independent units. Blocking by a relevant characteristic before random assignment reduces variability. A matched-pairs design compares two responses within each pair; randomize order when one person receives both treatments. A placebo controls expectations; masking participants and observers can reduce differential treatment or measurement. Specify the limits of causal and population conclusions.",
+          "knowledge": [
+            "1.13.A.1",
+            "1.13.A.1.i",
+            "1.13.A.1.ii",
+            "1.13.A.1.iii",
+            "1.13.A.1.iv",
+            "1.13.A.2",
+            "1.13.A.3",
+            "1.13.A.4",
+            "1.13.A.5",
+            "1.13.A.6",
+            "1.13.A.7",
+            "1.13.A.8",
+            "1.13.A.9",
+            "1.13.A.10",
+            "1.13.B.1",
+            "1.13.B.2",
+            "1.13.B.3",
+            "1.13.B.4",
+            "1.13.C.1",
+            "1.13.D.1",
+            "1.13.D.2"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Probability, Random Variables, and Probability Distributions",
+      "weight": "15–25%",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+          "page": 67,
+          "legacyTopics": [
+            "2.2",
+            "2.1"
+          ],
+          "lesson": "In a two-way table record both variables for every individual. Compare conditional distributions with side-by-side or segmented bars; use separate denominators for the groups. If 20 of 40 novices and 40 of 100 experts prefer option A, more experts choose A in count but the larger within-group share is novices’ 50%.",
+          "knowledge": [
+            "2.1.A.1",
+            "2.1.A.2",
+            "2.1.A.3",
+            "2.1.B.1"
+          ]
+        },
+        {
+          "id": "2.2",
+          "title": "Summary Statistics for Two Categorical Variables",
+          "page": 68,
+          "legacyTopics": [
+            "2.3"
+          ],
+          "lesson": "A joint proportion uses one cell divided by the grand total; a marginal proportion uses a row or column total divided by the grand total. A conditional proportion restricts its denominator to the given group. Different conditional proportions suggest an association between the categorical variables.",
+          "knowledge": [
+            "2.2.A.1",
+            "2.2.A.2",
+            "2.2.A.3",
+            "2.2.B.1",
+            "2.2.C.1"
+          ]
+        },
+        {
+          "id": "2.3",
+          "title": "Estimating Probabilities Using Simulation",
+          "page": 69,
+          "legacyTopics": [
+            "4.2",
+            "4.1"
+          ],
+          "lesson": "To model a 30% success chance, let digits 0 through 2 represent successes and 3 through 9 failures. One trial might consist of four independent draws; record whether at least one succeeds. Repeat many whole trials and divide favorable trials by all trials. The long-run proportion stabilizes without requiring short runs to balance.",
+          "knowledge": [
+            "2.3.A.1",
+            "2.3.A.2",
+            "2.3.A.3",
+            "2.3.A.4",
+            "2.3.A.5",
+            "2.3.A.6",
+            "2.3.A.7"
+          ]
+        },
+        {
+          "id": "2.4",
+          "title": "Introduction to Probability",
+          "page": 70,
+          "legacyTopics": [
+            "4.3"
+          ],
+          "lesson": "List mutually exclusive elementary outcomes that exhaust the sample space. Add their probabilities to find an event. For a fair die, the complement of rolling above 4 is rolling 1 through 4, so P(above 4) = 1 − 4/6. Equally likely outcomes are required for counting favorable outcomes over total outcomes.",
+          "knowledge": [
+            "2.4.A.1",
+            "2.4.A.2",
+            "2.4.A.3",
+            "2.4.A.4"
+          ]
+        },
+        {
+          "id": "2.5",
+          "title": "Mutually Exclusive Events",
+          "page": 71,
+          "legacyTopics": [
+            "4.4"
+          ],
+          "lesson": "Disjoint events cannot occur on a single trial. A single die roll cannot be both even and 5, so their intersection has probability zero. For disjoint events add their probabilities to find the chance of either. Two disjoint events with positive probability are dependent.",
+          "knowledge": [
+            "2.5.A.1",
+            "2.5.A.2"
+          ]
+        },
+        {
+          "id": "2.6",
+          "title": "Conditional Probability",
+          "page": 72,
+          "legacyTopics": [
+            "4.5"
+          ],
+          "lesson": "Conditioning restricts the sample space. Among 24 riders with passes, 15 rode yesterday, so P(rode yesterday given pass) = 15/24. In general P(A given B) = P(A and B)/P(B) when P(B)>0; multiplying by P(B) recovers the joint probability.",
+          "knowledge": [
+            "2.6.A.1",
+            "2.6.A.2"
+          ]
+        },
+        {
+          "id": "2.7",
+          "title": "Independent Events and Unions of Events",
+          "page": 73,
+          "legacyTopics": [
+            "4.6"
+          ],
+          "lesson": "Check independence by testing P(A and B) = P(A)P(B), or by comparing a conditional probability with its marginal. The inclusive union counts overlap once. If the two marginal probabilities are .4 and .5 and their overlap is .12, P(either) = .4 + .5 − .12 = .78, and the events are dependent.",
+          "knowledge": [
+            "2.7.A.1",
+            "2.7.A.2",
+            "2.7.A.3"
+          ]
+        },
+        {
+          "id": "2.8",
+          "title": "Introduction to Random Variables and Probability Distributions",
+          "page": 74,
+          "legacyTopics": [
+            "4.7"
+          ],
+          "lesson": "Define X as the number of heads on two fair independent flips. X has possible values 0, 1, 2 with probabilities .25, .50, .25. Its cumulative distribution through 1 is .75. Every mass lies between 0 and 1 and the masses sum to 1. A bar at 1 shows a probability; the cumulative value includes the earlier bar.",
+          "knowledge": [
+            "2.8.A.1",
+            "2.8.A.2",
+            "2.8.A.3",
+            "2.8.A.4",
+            "2.8.A.5"
+          ]
+        },
+        {
+          "id": "2.9",
+          "title": "Parameters of Random Variables",
+          "page": 75,
+          "legacyTopics": [
+            "4.8"
+          ],
+          "lesson": "Expected value weights each possible value by its probability. For a prize of $0 with probability .75 and $8 otherwise, the long-run average is $2. Variance is .75(0−2)² + .25(8−2)² = 12; SD is about $3.46. The mean need not be attainable on any single trial.",
+          "knowledge": [
+            "2.9.A.1",
+            "2.9.A.2",
+            "2.9.A.3",
+            "2.9.B.1"
+          ]
+        },
+        {
+          "id": "2.10",
+          "title": "The Binomial Distribution",
+          "page": 77,
+          "legacyTopics": [
+            "4.10",
+            "4.11"
+          ],
+          "lesson": "A binomial count requires a fixed number of independent success/failure trials with common success probability. For ten trials with p=.3 the mean is 3 and SD is √2.1. The chance of exactly two is C(10,2)(.3)²(.7)⁸. For at least two use 1 − P(X≤1). Repeated sets of ten simulated trials can approximate either probability.",
+          "knowledge": [
+            "2.10.A.1",
+            "2.10.B.1",
+            "2.10.C.1",
+            "2.10.D.1",
+            "2.10.E.1"
+          ]
+        },
+        {
+          "id": "2.11",
+          "title": "The Normal Distribution",
+          "page": 79,
+          "legacyTopics": [
+            "1.10",
+            "5.2"
+          ],
+          "lesson": "A normal curve is continuous, symmetric and centered at its mean. About 68%, 95% and 99.7% lie within one, two and three SDs. Standardize endpoints and subtract cumulative areas for an interval. The 90th percentile has z about 1.282, so for a mean of 50 and SD 5 its value is 56.41.",
+          "knowledge": [
+            "2.11.A.1",
+            "2.11.A.2",
+            "2.11.A.3",
+            "2.11.A.4",
+            "2.11.A.5",
+            "2.11.B.1",
+            "2.11.C.1",
+            "2.11.D.1",
+            "2.11.E.1",
+            "2.11.E.2",
+            "2.11.E.2.i",
+            "2.11.E.2.ii",
+            "2.11.E.2.iii",
+            "2.11.E.2.iv",
+            "2.11.F.1"
+          ]
+        },
+        {
+          "id": "2.12",
+          "title": "Sampling Distributions and the Central Limit Theorem",
+          "page": 82,
+          "legacyTopics": [
+            "5.3",
+            "5.1"
+          ],
+          "lesson": "Repeatedly draw samples of the same size, compute one statistic per sample, then graph those statistics. A sampling distribution describes that statistic’s variability. The central limit theorem can make the sampling distribution of the mean approximately normal for a sufficiently large independent sample even when individual values remain skewed. Larger n narrows the distribution.",
+          "knowledge": [
+            "2.12.A.1",
+            "2.12.A.2",
+            "2.12.A.3",
+            "2.12.A.4"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Inference for Categorical Data: Proportions",
+      "weight": "15–25%",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Estimators",
+          "page": 91,
+          "legacyTopics": [
+            "5.4"
+          ],
+          "lesson": "An estimator is unbiased if its mean over repeated samples equals the parameter. One sample estimate can miss widely even with an unbiased estimator. Compare two simulated sampling distributions using both the distance of their centers from the target and their variability.",
+          "knowledge": [
+            "3.1.A.1",
+            "3.1.B.1"
+          ]
+        },
+        {
+          "id": "3.2",
+          "title": "Sampling Distributions for Sample Proportions",
+          "page": 92,
+          "legacyTopics": [
+            "5.5"
+          ],
+          "lesson": "The sample proportion has mean p and, for independent observations, SD √[p(1−p)/n]. Verify random selection; when sampling without replacement check sample size against population size. With np and n(1−p) both at least 10, normal areas approximate the probability of a range of sample proportions.",
+          "knowledge": [
+            "3.2.A.1",
+            "3.2.B.1",
+            "3.2.B.1.i",
+            "3.2.B.1.ii",
+            "3.2.B.2",
+            "3.2.C.1"
+          ]
+        },
+        {
+          "id": "3.3",
+          "title": "Constructing a Confidence Interval for a Population Proportion",
+          "page": 93,
+          "legacyTopics": [
+            "6.2"
+          ],
+          "lesson": "A one-proportion z interval uses sample proportion ± z*√[sample proportion × (1−sample proportion)/n]. Check randomness, independence and at least ten observed successes and failures. To plan for a maximum margin m, round z*²p*(1−p*)/m² up to a whole sample size. Use .5 for the planning estimate p* when no prior value is available.",
+          "knowledge": [
+            "3.3.A.1",
+            "3.3.A.2",
+            "3.3.B.1",
+            "3.3.B.1.i",
+            "3.3.B.1.ii",
+            "3.3.B.1.iii",
+            "3.3.C.1",
+            "3.3.C.2",
+            "3.3.D.1",
+            "3.3.D.2",
+            "3.3.D.3",
+            "3.3.D.4"
+          ]
+        },
+        {
+          "id": "3.4",
+          "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion",
+          "page": 95,
+          "legacyTopics": [
+            "6.3"
+          ],
+          "lesson": "If a 95% interval is (.42,.56), report that you are 95% confident the population proportion lies between .42 and .56. In repeated sampling, about 95% of intervals constructed by this method capture the fixed parameter. Increasing confidence widens an interval; quadrupling sample size roughly halves its margin, all else held fixed.",
+          "knowledge": [
+            "3.4.A.1",
+            "3.4.A.2",
+            "3.4.A.3",
+            "3.4.B.1",
+            "3.4.C.1",
+            "3.4.C.1.i",
+            "3.4.C.1.ii",
+            "3.4.C.1.iii",
+            "3.4.C.2"
+          ]
+        },
+        {
+          "id": "3.5",
+          "title": "Setting Up a Test for a Population Proportion",
+          "page": 97,
+          "legacyTopics": [
+            "6.4"
+          ],
+          "lesson": "For a claim that fewer than 30% of residents commute by car, define p for all residents, set H0: p=.30 and Ha: p<.30 before seeing results. For a one-proportion z test, check random selection, independence and large expected counts using .30, the null value.",
+          "knowledge": [
+            "3.5.A.1",
+            "3.5.A.2",
+            "3.5.B.1",
+            "3.5.B.2",
+            "3.5.B.3",
+            "3.5.C.1",
+            "3.5.C.1.i",
+            "3.5.C.1.ii",
+            "3.5.C.1.iii"
+          ]
+        },
+        {
+          "id": "3.6",
+          "title": "p-Values",
+          "page": 99,
+          "legacyTopics": [
+            "6.5"
+          ],
+          "lesson": "A p-value of .018 in a lower-tail test means that assuming the null model, the chance of a result as low as the observed statistic or lower is .018. The p-value conditions on the null and accounts for the alternative’s direction. A two-sided test includes equally or more extreme results in either direction.",
+          "knowledge": [
+            "3.6.A.1",
+            "3.6.A.1.i",
+            "3.6.A.1.ii",
+            "3.6.A.1.iii",
+            "3.6.A.2",
+            "3.6.A.2.i",
+            "3.6.A.2.ii",
+            "3.6.A.2.iii",
+            "3.6.A.3",
+            "3.6.A.4",
+            "3.6.A.5"
+          ]
+        },
+        {
+          "id": "3.7",
+          "title": "Carrying Out a Test for a Population Proportion",
+          "page": 101,
+          "legacyTopics": [
+            "6.6"
+          ],
+          "lesson": "With 52 successes out of 200 and H0: p=.32, the statistic is (.26−.32)/√(.32×.68/200) ≈ −1.82. The lower-tail p-value is about .035. At .05 this supports the claim that the population proportion is below .32. If evidence is insufficient, describe what the data failed to establish.",
+          "knowledge": [
+            "3.7.A.1",
+            "3.7.A.2",
+            "3.7.A.3",
+            "3.7.B.1",
+            "3.7.B.2",
+            "3.7.B.3",
+            "3.7.B.4",
+            "3.7.B.5",
+            "3.7.B.6"
+          ]
+        },
+        {
+          "id": "3.8",
+          "title": "Potential Errors When Performing Tests",
+          "page": 103,
+          "legacyTopics": [
+            "6.7"
+          ],
+          "lesson": "A Type I error rejects a true null, with probability α under the test model. A Type II error fails to reject a false null; its probability β depends on the actual alternative. Power is 1−β. Raising α trades more false positives for greater power. At fixed α, more observations or a larger true effect usually increase power.",
+          "knowledge": [
+            "3.8.A.1",
+            "3.8.A.2",
+            "3.8.A.3",
+            "3.8.B.1",
+            "3.8.B.2",
+            "3.8.C.1",
+            "3.8.C.1.i",
+            "3.8.C.1.ii",
+            "3.8.C.1.iii",
+            "3.8.C.1.iv",
+            "3.8.D.1",
+            "3.8.D.2",
+            "3.8.D.3"
+          ]
+        },
+        {
+          "id": "3.9",
+          "title": "Sampling Distributions for the Difference Between Sample Proportions",
+          "page": 105,
+          "legacyTopics": [],
+          "lesson": "For independent samples, the center of p-hat A minus p-hat B is pA−pB. The SD is √[pA(1−pA)/nA + pB(1−pB)/nB]. The variances add even though the statistics are subtracted. Check independence between and within samples, including the 10% condition when applicable, and both expected category counts in each population before using a normal model.",
+          "knowledge": [
+            "3.9.A.1",
+            "3.9.B.1",
+            "3.9.B.1.i",
+            "3.9.B.1.ii",
+            "3.9.B.2",
+            "3.9.B.3",
+            "3.9.C.1"
+          ]
+        },
+        {
+          "id": "3.10",
+          "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions",
+          "page": 107,
+          "legacyTopics": [
+            "6.8"
+          ],
+          "lesson": "For a two-proportion interval, use the observed difference ± z* times the square root of the sum of the two estimated variances. Compute each variance using that group’s own observed proportion. Verify independent, random samples and at least ten successes and ten failures per group. State the subtraction order and keep it throughout.",
+          "knowledge": [
+            "3.10.A.1",
+            "3.10.A.2",
+            "3.10.B.1",
+            "3.10.B.1.i",
+            "3.10.B.1.ii",
+            "3.10.B.1.iii",
+            "3.10.C.1",
+            "3.10.C.2",
+            "3.10.D.1",
+            "3.10.D.2"
+          ]
+        },
+        {
+          "id": "3.11",
+          "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+          "page": 109,
+          "legacyTopics": [
+            "6.9"
+          ],
+          "lesson": "For urban minus rural support, a 95% interval (.04,.12) estimates that urban support exceeds rural support by 4 to 12 percentage points. A wholly negative interval supports the opposite ordering. If the interval contains 0, the data are compatible with equality and with other values inside the interval.",
+          "knowledge": [
+            "3.11.A.1",
+            "3.11.A.2",
+            "3.11.A.3",
+            "3.11.B.1"
+          ]
+        },
+        {
+          "id": "3.12",
+          "title": "Setting Up a Test for the Difference Between Two Population Proportions",
+          "page": 111,
+          "legacyTopics": [
+            "6.10"
+          ],
+          "lesson": "For H0: pA=pB, choose a two-proportion z test. Specify both populations, a directional or two-sided alternative, and random independent samples or a randomized comparison. Under equality, estimate the shared proportion by total successes divided by total observations; use it for the null standard error.",
+          "knowledge": [
+            "3.12.A.1",
+            "3.12.A.2",
+            "3.12.B.1",
+            "3.12.C.1",
+            "3.12.C.1.i",
+            "3.12.C.1.ii",
+            "3.12.C.1.iii"
+          ]
+        },
+        {
+          "id": "3.13",
+          "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+          "page": 113,
+          "legacyTopics": [],
+          "lesson": "Suppose 48/80 and 30/75 respond favorably. Under equality the pooled estimate is 78/155≈.503. The difference is .20 and its null SE is √[.503(.497)(1/80+1/75)]≈.0804, giving z≈2.49 and a two-sided p≈.013. At .05 the samples provide evidence of different population proportions.",
+          "knowledge": [
+            "3.13.A.1",
+            "3.13.A.2",
+            "3.13.B.1",
+            "3.13.C.1",
+            "3.13.C.2",
+            "3.13.C.3"
+          ]
+        },
+        {
+          "id": "3.14",
+          "title": "Setting Up a Chi-Square Test for Homogeneity or Independence",
+          "page": 115,
+          "legacyTopics": [
+            "8.2",
+            "8.3"
+          ],
+          "lesson": "Independent random samples from several populations give a homogeneity test. A single random sample classified on two variables gives an independence test. The null specifies common distributions or no association. Check randomization/independence and that every expected count is at least 5. The chi-square distribution is nonnegative and right-skewed, with shape determined by degrees of freedom.",
+          "knowledge": [
+            "3.14.A.1",
+            "3.14.A.2",
+            "3.14.B.1",
+            "3.14.B.2",
+            "3.14.B.3",
+            "3.14.B.4",
+            "3.14.C.1",
+            "3.14.C.2",
+            "3.14.D.1",
+            "3.14.D.1.i",
+            "3.14.D.1.ii",
+            "3.14.D.1.iii"
+          ]
+        },
+        {
+          "id": "3.15",
+          "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence",
+          "page": 117,
+          "legacyTopics": [
+            "8.4"
+          ],
+          "lesson": "Find each expected cell count as row total × column total / grand total. Sum (observed−expected)²/expected for all cells and find the right-tail probability with (rows−1)(columns−1) degrees of freedom. Large contributions identify cells driving the discrepancy; compare observed and expected counts to determine direction.",
+          "knowledge": [
+            "3.15.A.1",
+            "3.15.B.1",
+            "3.15.B.2",
+            "3.15.C.1",
+            "3.15.D.1",
+            "3.15.D.2",
+            "3.15.D.3"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Inference for Quantitative Data: Means",
+      "weight": "10–20%",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Sampling Distributions for Sample Means",
+          "page": 126,
+          "legacyTopics": [
+            "5.6",
+            "6.1"
+          ],
+          "lesson": "Independent sample means center at μ with SD σ/√n. A population with μ=30 and σ=12 gives sample means of size 36 an SD of 2. Approximate normality follows directly for a normal population or through a sufficiently large sample for other populations. Check independence before computing a normal area.",
+          "knowledge": [
+            "4.1.A.1",
+            "4.1.B.1",
+            "4.1.B.1.i",
+            "4.1.B.1.ii",
+            "4.1.B.2",
+            "4.1.B.3",
+            "4.1.C.1"
+          ]
+        },
+        {
+          "id": "4.2",
+          "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference",
+          "page": 128,
+          "legacyTopics": [
+            "7.2"
+          ],
+          "lesson": "When σ is unknown, estimate a population mean with x-bar ± t* s/√n using n−1 degrees of freedom. The t distribution has heavier tails than the normal, especially for small samples. For paired measurements compute each difference first, use their SD, and count pairs. Check independence of units and the shape or size of the sample of measurements or differences.",
+          "knowledge": [
+            "4.2.A.1",
+            "4.2.A.2",
+            "4.2.B.1",
+            "4.2.B.2",
+            "4.2.B.3",
+            "4.2.C.1",
+            "4.2.C.1.i",
+            "4.2.C.1.ii",
+            "4.2.C.1.iii",
+            "4.2.D.1",
+            "4.2.D.2",
+            "4.2.E.1",
+            "4.2.E.2"
+          ]
+        },
+        {
+          "id": "4.3",
+          "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference",
+          "page": 131,
+          "legacyTopics": [
+            "7.3"
+          ],
+          "lesson": "A 95% paired interval of (1.2,3.4) seconds for before minus after estimates an average reduction of 1.2 to 3.4 seconds for the population of pairs. State confidence, variable, population, units and direction. Higher confidence raises t* and the margin; larger n usually narrows the interval.",
+          "knowledge": [
+            "4.3.A.1",
+            "4.3.A.2",
+            "4.3.A.3",
+            "4.3.B.1",
+            "4.3.C.1",
+            "4.3.C.1.i",
+            "4.3.C.1.ii",
+            "4.3.C.1.iii",
+            "4.3.C.2"
+          ]
+        },
+        {
+          "id": "4.4",
+          "title": "Setting Up a Test for a Population Mean or Population Mean Difference",
+          "page": 133,
+          "legacyTopics": [
+            "7.4"
+          ],
+          "lesson": "For paired readings write H0: μd=0, where d is a consistently ordered within-pair difference. A claim that measurements rise calls for Ha: μd>0 if d is after minus before. Analyze one independent difference per pair. With a small number of pairs inspect the differences for strong skew or outliers.",
+          "knowledge": [
+            "4.4.A.1",
+            "4.4.A.2",
+            "4.4.A.3",
+            "4.4.B.1",
+            "4.4.B.2",
+            "4.4.C.1",
+            "4.4.C.1.i",
+            "4.4.C.1.ii",
+            "4.4.C.1.iii"
+          ]
+        },
+        {
+          "id": "4.5",
+          "title": "Carrying Out a Test for a Population Mean or Population Mean Difference",
+          "page": 135,
+          "legacyTopics": [
+            "7.5"
+          ],
+          "lesson": "For 16 independent pairs with mean difference 2.4 and SD 4, t=(2.4−0)/(4/4)=2.4 with 15 degrees of freedom. The upper-tail probability is about .015. Interpret it under a zero population mean difference and compare it with the stated α before giving a contextual conclusion.",
+          "knowledge": [
+            "4.5.A.1",
+            "4.5.A.2",
+            "4.5.B.1",
+            "4.5.C.1",
+            "4.5.C.2",
+            "4.5.C.3"
+          ]
+        },
+        {
+          "id": "4.6",
+          "title": "Sampling Distributions for the Difference Between Two Sample Means",
+          "page": 137,
+          "legacyTopics": [],
+          "lesson": "If two sample means are independent, their difference has mean μA−μB and SD √(σA²/nA+σB²/nB). With σA=4, nA=16, σB=6, nB=36 the SD is √2. Check the normal-population or sufficiently-large-sample condition in each group; paired data require the distribution of individual differences instead.",
+          "knowledge": [
+            "4.6.A.1",
+            "4.6.B.1",
+            "4.6.B.1.i",
+            "4.6.B.1.ii",
+            "4.6.B.2",
+            "4.6.B.3",
+            "4.6.B.4",
+            "4.6.C.1"
+          ]
+        },
+        {
+          "id": "4.7",
+          "title": "Constructing a Confidence Interval for the Difference Between Two Population Means",
+          "page": 139,
+          "legacyTopics": [
+            "7.6"
+          ],
+          "lesson": "For independent groups use (mean A−mean B) ± t*√(sA²/nA+sB²/nB). Use technology for Welch degrees of freedom or a justified conservative df. Identify the two populations and check independence and shape/sample size in each. Using a pooled variance requires an additional model assumption.",
+          "knowledge": [
+            "4.7.A.1",
+            "4.7.A.2",
+            "4.7.B.1",
+            "4.7.B.1.i",
+            "4.7.B.1.ii",
+            "4.7.B.1.iii",
+            "4.7.C.1",
+            "4.7.C.2",
+            "4.7.D.1",
+            "4.7.D.2"
+          ]
+        },
+        {
+          "id": "4.8",
+          "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means",
+          "page": 141,
+          "legacyTopics": [
+            "7.7"
+          ],
+          "lesson": "A 90% interval (−2,5) minutes for route A minus route B allows route A’s population mean time to be two minutes shorter or up to five minutes longer. Include both signs when interpreting evidence for a difference; the inclusion of 0 makes equal population means plausible.",
+          "knowledge": [
+            "4.8.A.1",
+            "4.8.A.2",
+            "4.8.A.3",
+            "4.8.B.1"
+          ]
+        },
+        {
+          "id": "4.9",
+          "title": "Setting Up a Test for the Difference Between Two Population Means",
+          "page": 143,
+          "legacyTopics": [
+            "7.8"
+          ],
+          "lesson": "An independent-groups test compares two population means, commonly H0: μA−μB=0. Define the groups and claim before choosing the tail. Check independent observations and normality or adequate size separately in each group. Measurements from the same people twice must be paired.",
+          "knowledge": [
+            "4.9.A.1",
+            "4.9.A.2",
+            "4.9.B.1",
+            "4.9.C.1",
+            "4.9.C.1.i",
+            "4.9.C.1.ii",
+            "4.9.C.1.iii"
+          ]
+        },
+        {
+          "id": "4.10",
+          "title": "Carrying Out a Test for the Difference Between Two Population Means",
+          "page": 145,
+          "legacyTopics": [
+            "7.9",
+            "7.1"
+          ],
+          "lesson": "For independent groups with means 18 and 15, SDs 4 and 3, and sizes 25 and 36, the estimated SE is √(16/25+9/36)≈.943. Against equal means, t≈3.18. Use a t distribution with appropriate degrees of freedom and the alternative’s tail, then state the evidence in terms of the two populations.",
+          "knowledge": [
+            "4.10.A.1",
+            "4.10.A.2",
+            "4.10.B.1",
+            "4.10.C.1",
+            "4.10.C.2",
+            "4.10.C.3"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Regression Analysis",
+      "weight": "10–20%",
+      "topics": [
+        {
+          "id": "5.1",
+          "title": "Graphical Representations Between Two Quantitative Variables",
+          "page": 153,
+          "legacyTopics": [
+            "2.4"
+          ],
+          "lesson": "Plot one ordered pair per unit, with explanatory variable on x and response on y. Describe direction, form, strength and unusual points in context. For a curved increasing pattern, a strong association may exist even if the linear correlation is modest. Use values along the plot to support any comparison.",
+          "knowledge": [
+            "5.1.A.1",
+            "5.1.A.2",
+            "5.1.B.1",
+            "5.1.B.2",
+            "5.1.B.3",
+            "5.1.B.4",
+            "5.1.B.5",
+            "5.1.C.1"
+          ]
+        },
+        {
+          "id": "5.2",
+          "title": "Correlation",
+          "page": 155,
+          "legacyTopics": [
+            "2.5"
+          ],
+          "lesson": "Correlation r measures strength and direction of a linear relationship and ranges from −1 to 1. Switching x and y or converting centimeters to meters leaves r unchanged. A single extreme point can change it substantially. Association from observational data alone cannot establish a causal effect.",
+          "knowledge": [
+            "5.2.A.1",
+            "5.2.A.2",
+            "5.2.A.3",
+            "5.2.A.4"
+          ]
+        },
+        {
+          "id": "5.3",
+          "title": "Linear Regression Models",
+          "page": 156,
+          "legacyTopics": [
+            "2.6"
+          ],
+          "lesson": "For predicted electricity use = 12 + .8 × floor area, a one-unit increase in area raises predicted use by .8 units. Substitute only plausible values of the predictor. The intercept represents the predicted response at zero; it can have little physical meaning when zero is outside the observed range.",
+          "knowledge": [
+            "5.3.A.1",
+            "5.3.A.2",
+            "5.3.A.3",
+            "5.3.A.4"
+          ]
+        },
+        {
+          "id": "5.4",
+          "title": "Residuals",
+          "page": 157,
+          "legacyTopics": [
+            "2.7"
+          ],
+          "lesson": "Residual = observed response − predicted response. If actual use is 29 and predicted use is 32, the residual is −3: the model overpredicted by 3. Plot residuals against x. Random scatter around zero supports a linear model; curvature or widening spread calls its adequacy into question.",
+          "knowledge": [
+            "5.4.A.1",
+            "5.4.B.1",
+            "5.4.C.1",
+            "5.4.C.2",
+            "5.4.C.3",
+            "5.4.C.4"
+          ]
+        },
+        {
+          "id": "5.5",
+          "title": "Least-Squares Regression",
+          "page": 158,
+          "legacyTopics": [
+            "2.8"
+          ],
+          "lesson": "The least-squares line minimizes the sum of squared vertical residuals. Its slope is r × sy/sx and its intercept is mean y minus slope × mean x. It passes through the point of means. In simple linear regression, r² is the proportion of variability in y explained by the linear model with x. Interpret every coefficient with the original units.",
+          "knowledge": [
+            "5.5.A.1",
+            "5.5.A.2",
+            "5.5.A.3",
+            "5.5.A.4",
+            "5.5.A.5",
+            "5.5.B.1",
+            "5.5.B.2",
+            "5.5.B.3"
+          ]
+        }
+      ]
+    }
+  ]
+}

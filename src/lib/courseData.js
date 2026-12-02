@@ -1,3 +1,6 @@
+import { legacyFrameworks } from '../content/legacy/curriculum.js';
+import CED_COURSES from '../content/outlines.json';
+
 export const COURSES = [
   {
     code: "AP_CALC_AB",
@@ -210,6 +213,13 @@ export const COURSES = [
   }
 ];
 
+// Use the same topic map as lessons, assessments and coverage checks.
+for (const source of CED_COURSES) {
+  const course = COURSES.find((entry) => entry.code === source.code);
+  course.units = source.units.map((unit) => ({ ...unit, topics: unit.topics.map((topic) => topic.title) }));
+  course.ced = source.ced;
+}
+
 COURSES.find((course) => course.code === "AP_CALC_BC").units = [
   { ...COURSES.find((course) => course.code === "AP_CALC_AB").units[0], weight: "4-7%" },
   { ...COURSES.find((course) => course.code === "AP_CALC_AB").units[1], weight: "4-7%" },
@@ -222,5 +232,14 @@ COURSES.find((course) => course.code === "AP_CALC_BC").units = [
   { number: 9, title: "Parametric Equations, Polar Coordinates, and Vector-Valued Functions", weight: "11-12%", topics: ["Defining and Differentiating Parametric Equations", "Second Derivatives of Parametric Equations", "Finding Arc Lengths of Curves Given by Parametric Equations", "Defining and Differentiating Vector-Valued Functions", "Integrating Vector-Valued Functions", "Solving Motion Problems Using Parametric and Vector-Valued Functions", "Defining Polar Coordinates and Differentiating in Polar Form", "Finding Areas of Polar Regions", "Finding Arc Lengths of Polar Curves"] },
   { number: 10, title: "Infinite Sequences and Series", weight: "17-18%", topics: ["Defining Convergent and Divergent Infinite Series", "Working with Geometric Series", "The nth Term Test", "Integral Test", "Harmonic Series and p-Series", "Comparison Tests", "Alternating Series Test", "Ratio Test", "Determining Absolute or Conditional Convergence", "Alternating Series Error Bound", "Finding Taylor Polynomial Approximations", "Lagrange Error Bound", "Radius and Interval of Convergence", "Representing Functions as Power Series", "Maclaurin Series for Common Functions", "Taylor Series"] }
 ];
+
+for (const framework of Object.values(legacyFrameworks)) {
+  const course = COURSES.find(c => c.code === framework.code);
+  course.units = framework.units.map(u => ({
+    number:u.number,title:u.title,weight:u.weight || course.units.find(old=>old.number===u.number)?.weight || '',
+    topics:u.topics.map(t=>t.title)
+  }));
+  course.ced = framework.ced;
+}
 
 export const getCourseByCode = (code) => COURSES.find((course) => course.code === code);

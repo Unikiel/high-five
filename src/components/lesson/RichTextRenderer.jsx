@@ -6,7 +6,7 @@ function htmlToText(html) {
     .replace(/<\s*br\s*\/?>/gi, "\n")
     .replace(/<\/p>/gi, "\n")
     .replace(/<\/li>/gi, "\n")
-    .replace(/<[^>]+>/g, "")
+    .replace(/<\/?(?:p|div|span|strong|em|b|i|u|ol|ul|li|h[1-6]|table|thead|tbody|tr|td|th|a|code|pre)(?:\s[^<>]*?)?\s*>/gi, "")
     .replace(/&nbsp;/g, " ")
     .replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<")

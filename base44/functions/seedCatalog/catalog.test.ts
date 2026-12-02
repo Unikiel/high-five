@@ -2,12 +2,12 @@ import { describe, expect, it } from 'vitest';
 import { CATALOG, type CatalogCourse, expandCatalog, parseWeight } from './catalog.ts';
 
 describe('CATALOG', () => {
-  it('has 10 courses with unique codes', () => {
-    expect(CATALOG).toHaveLength(10);
-    expect(new Set(CATALOG.map((c) => c.code)).size).toBe(10);
+  it('has 14 courses with unique codes', () => {
+    expect(CATALOG).toHaveLength(14);
+    expect(new Set(CATALOG.map((c) => c.code)).size).toBe(14);
   });
 
-  // These totals were measured from src/lib/courseData.js at port time. They are
+  // These totals describe the original Base44 records before CED remapping. They are
   // pinned rather than derived so that content silently disappearing during a
   // later edit fails here instead of surfacing as missing lessons in the app.
   it('still contains every unit and topic that was ported', () => {
@@ -17,8 +17,8 @@ describe('CATALOG', () => {
       (n, c) => n + c.units.reduce((m, u) => m + u.topics.length, 0),
       0,
     );
-    expect(units).toBe(68);
-    expect(topics).toBe(524);
+    expect(units).toBe(94);
+    expect(topics).toBe(742);
   });
 
   it('keeps the corrected AP Calculus BC exam weights', () => {

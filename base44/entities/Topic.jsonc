@@ -56,6 +56,8 @@
     "order": {
       "type": "number"
     },
+    "ced_lesson_revision": {"type": "string"},
+    "ced_topic": {"type": "string"},
     "content_version": {
       "type": "number",
       "description": "Version of the AI-enriched lesson content"

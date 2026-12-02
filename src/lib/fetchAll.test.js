@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { fetchAll } from "@/lib/fetchAll";
+import { fetchAll, fetchFiltered } from "@/lib/fetchAll";
 
 /** A mock entity that serves `rows` in pages of at most `pageCap` records. */
 function mockEntity(rows, pageCap = Infinity) {
@@ -14,6 +14,11 @@ function mockEntity(rows, pageCap = Infinity) {
 }
 
 describe("fetchAll", () => {
+  it("reads overlapping filtered pages using the raw offset and keeps one copy per id", async () => {
+    const rows = ["a","b","b","c","d"].map(id=>({id}));
+    const entity = { filter: async (filter, sort, limit, skip) => rows.slice(skip,skip+2) };
+    expect((await fetchFiltered(entity,{})).map(row=>row.id)).toEqual(["a","b","c","d"]);
+  });
   it("returns every row when the table fits in one page", async () => {
     const entity = mockEntity([{ id: "a" }, { id: "b" }]);
     expect(await fetchAll(entity)).toEqual([{ id: "a" }, { id: "b" }]);

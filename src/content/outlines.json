@@ -1,0 +1,1150 @@
+[
+ {
+  "code": "AP_MACRO",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-macroeconomics-course-and-exam-description.pdf",
+   "effective": "Fall 2026",
+   "verified": "2026-11-30"
+  },
+  "exam": {
+   "questions": 60,
+   "minutes": 70,
+   "unitWeights": [
+    4,
+    8,
+    12,
+    12,
+    17,
+    7
+   ],
+   "frqMinutes": 60
+  },
+  "units": [
+   {
+    "number": 1,
+    "title": "Basic Economic Concepts",
+    "weight": "5-10%",
+    "topics": [
+     {
+      "id": "1.1",
+      "title": "Scarcity"
+     },
+     {
+      "id": "1.2",
+      "title": "Opportunity Cost and the Production Possibilities Curve (PPC)"
+     },
+     {
+      "id": "1.3",
+      "title": "Comparative Advantage and Gains from Trade"
+     },
+     {
+      "id": "1.4",
+      "title": "Demand"
+     },
+     {
+      "id": "1.5",
+      "title": "Supply"
+     },
+     {
+      "id": "1.6",
+      "title": "Market Equilibrium, Disequilibrium, and Changes in Equilibrium"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "title": "Economic Indicators and the Business Cycle",
+    "weight": "12-17%",
+    "topics": [
+     {
+      "id": "2.1",
+      "title": "The Circular Flow and GDP"
+     },
+     {
+      "id": "2.2",
+      "title": "Limitations of GDP"
+     },
+     {
+      "id": "2.3",
+      "title": "Unemployment"
+     },
+     {
+      "id": "2.4",
+      "title": "Price Indices and Inflation"
+     },
+     {
+      "id": "2.5",
+      "title": "Costs of Inflation"
+     },
+     {
+      "id": "2.6",
+      "title": "Real v. Nominal GDP"
+     },
+     {
+      "id": "2.7",
+      "title": "Business Cycles"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "title": "National Income and Price Determination",
+    "weight": "17-27%",
+    "topics": [
+     {
+      "id": "3.1",
+      "title": "Aggregate Demand (AD)"
+     },
+     {
+      "id": "3.2",
+      "title": "Multipliers"
+     },
+     {
+      "id": "3.3",
+      "title": "Short-Run Aggregate Supply (SRAS)"
+     },
+     {
+      "id": "3.4",
+      "title": "Long-Run Aggregate Supply (LRAS)"
+     },
+     {
+      "id": "3.5",
+      "title": "Equilibrium in the Aggregate Demand–Aggregate Supply (AD–AS) Model"
+     },
+     {
+      "id": "3.6",
+      "title": "Changes in the AD–AS Model in the Short Run"
+     },
+     {
+      "id": "3.7",
+      "title": "Long-Run Self-Adjustment"
+     },
+     {
+      "id": "3.8",
+      "title": "Fiscal Policy"
+     },
+     {
+      "id": "3.9",
+      "title": "Automatic Stabilizers"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "title": "Financial Sector",
+    "weight": "18-23%",
+    "topics": [
+     {
+      "id": "4.1",
+      "title": "Financial Assets"
+     },
+     {
+      "id": "4.2",
+      "title": "Nominal v. Real Interest Rates"
+     },
+     {
+      "id": "4.3",
+      "title": "Definition, Measurement, and Functions of Money"
+     },
+     {
+      "id": "4.4",
+      "title": "Banking and the Expansion of the Money Supply"
+     },
+     {
+      "id": "4.5",
+      "title": "The Money Market"
+     },
+     {
+      "id": "4.6",
+      "title": "Monetary Policy"
+     },
+     {
+      "id": "4.7",
+      "title": "The Loanable Funds Market"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "title": "Long-Run Consequences of Stabilization Policies",
+    "weight": "20-30%",
+    "topics": [
+     {
+      "id": "5.1",
+      "title": "Fiscal and Monetary Policy Actions in the Short Run"
+     },
+     {
+      "id": "5.2",
+      "title": "The Phillips Curve"
+     },
+     {
+      "id": "5.3",
+      "title": "Money Growth and Inflation"
+     },
+     {
+      "id": "5.4",
+      "title": "Government Deficits and the National Debt"
+     },
+     {
+      "id": "5.5",
+      "title": "Crowding Out"
+     },
+     {
+      "id": "5.6",
+      "title": "Economic Growth"
+     },
+     {
+      "id": "5.7",
+      "title": "Public Policy and Economic Growth"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "title": "Open Economy—International Trade and Finance",
+    "weight": "10-13%",
+    "topics": [
+     {
+      "id": "6.1",
+      "title": "Balance of Payments Accounts"
+     },
+     {
+      "id": "6.2",
+      "title": "Exchange Rates"
+     },
+     {
+      "id": "6.3",
+      "title": "The Foreign Exchange Market"
+     },
+     {
+      "id": "6.4",
+      "title": "Effect of Changes in Policies and Economic Conditions on the Foreign Exchange Market"
+     },
+     {
+      "id": "6.5",
+      "title": "Changes in the Foreign Exchange Market and Net Exports"
+     },
+     {
+      "id": "6.6",
+      "title": "Real Interest Rates and International Capital Flows"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "AP_MICRO",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-microeconomics-course-and-exam-description.pdf",
+   "effective": "Fall 2026",
+   "verified": "2026-12-01"
+  },
+  "exam": {
+   "questions": 60,
+   "minutes": 70,
+   "unitWeights": [
+    8,
+    14,
+    14,
+    11,
+    7,
+    6
+   ],
+   "frqMinutes": 60
+  },
+  "units": [
+   {
+    "number": 1,
+    "title": "Basic Economic Concepts",
+    "weight": "12-15%",
+    "topics": [
+     {
+      "id": "1.1",
+      "title": "Scarcity"
+     },
+     {
+      "id": "1.2",
+      "title": "Resource Allocation and Economic Systems"
+     },
+     {
+      "id": "1.3",
+      "title": "Production Possibilities Curve"
+     },
+     {
+      "id": "1.4",
+      "title": "Comparative Advantage and Trade"
+     },
+     {
+      "id": "1.5",
+      "title": "Cost-Benefit Analysis"
+     },
+     {
+      "id": "1.6",
+      "title": "Marginal Analysis and Consumer Choice"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "title": "Supply and Demand",
+    "weight": "20-25%",
+    "topics": [
+     {
+      "id": "2.1",
+      "title": "Demand"
+     },
+     {
+      "id": "2.2",
+      "title": "Supply"
+     },
+     {
+      "id": "2.3",
+      "title": "Price Elasticity of Demand"
+     },
+     {
+      "id": "2.4",
+      "title": "Price Elasticity of Supply"
+     },
+     {
+      "id": "2.5",
+      "title": "Other Elasticities"
+     },
+     {
+      "id": "2.6",
+      "title": "Market Equilibrium and Consumer and Producer Surplus"
+     },
+     {
+      "id": "2.7",
+      "title": "Market Disequilibrium and Changes in Equilibrium"
+     },
+     {
+      "id": "2.8",
+      "title": "The Effects of Government Intervention in Markets"
+     },
+     {
+      "id": "2.9",
+      "title": "International Trade and Public Policy"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "title": "Production, Cost, and the Perfect Competition Model",
+    "weight": "22-25%",
+    "topics": [
+     {
+      "id": "3.1",
+      "title": "The Production Function"
+     },
+     {
+      "id": "3.2",
+      "title": "Short-Run Production Costs"
+     },
+     {
+      "id": "3.3",
+      "title": "Long-Run Production Costs"
+     },
+     {
+      "id": "3.4",
+      "title": "Types of Profit"
+     },
+     {
+      "id": "3.5",
+      "title": "Profit Maximization"
+     },
+     {
+      "id": "3.6",
+      "title": "Firms' Short-Run Decisions to Produce and Long-Run Decisions to Enter or Exit a Market"
+     },
+     {
+      "id": "3.7",
+      "title": "Perfect Competition"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "title": "Imperfect Competition",
+    "weight": "15-22%",
+    "topics": [
+     {
+      "id": "4.1",
+      "title": "Introduction to Imperfectly Competitive Markets"
+     },
+     {
+      "id": "4.2",
+      "title": "Monopoly"
+     },
+     {
+      "id": "4.3",
+      "title": "Price Discrimination"
+     },
+     {
+      "id": "4.4",
+      "title": "Monopolistic Competition"
+     },
+     {
+      "id": "4.5",
+      "title": "Oligopoly and Game Theory"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "title": "Factor Markets",
+    "weight": "10-13%",
+    "topics": [
+     {
+      "id": "5.1",
+      "title": "Introduction to Factor Markets"
+     },
+     {
+      "id": "5.2",
+      "title": "Changes in Factor Demand and Factor Supply"
+     },
+     {
+      "id": "5.3",
+      "title": "Profit-Maximizing Behavior in Perfectly Competitive Factor Markets"
+     },
+     {
+      "id": "5.4",
+      "title": "Monopsonistic Markets"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "title": "Market Failure and the Role of Government",
+    "weight": "8-13%",
+    "topics": [
+     {
+      "id": "6.1",
+      "title": "Socially Efficient and Inefficient Market Outcomes"
+     },
+     {
+      "id": "6.2",
+      "title": "Externalities"
+     },
+     {
+      "id": "6.3",
+      "title": "Public and Private Goods"
+     },
+     {
+      "id": "6.4",
+      "title": "The Effects of Government Intervention in Different Market Structures"
+     },
+     {
+      "id": "6.5",
+      "title": "Inequality"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "AP_PSYCH",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-psychology-course-and-exam-description.pdf",
+   "effective": "Fall 2025, October 2025 corrections",
+   "verified": "2026-11-30"
+  },
+  "exam": {
+   "questions": 75,
+   "minutes": 90,
+   "unitWeights": [
+    15,
+    15,
+    15,
+    15,
+    15
+   ],
+   "frqMinutes": 70
+  },
+  "units": [
+   {
+    "number": 1,
+    "title": "Biological Bases of Behavior",
+    "weight": "15-25%",
+    "topics": [
+     {
+      "id": "1.1",
+      "title": "Interaction of Heredity and Environment"
+     },
+     {
+      "id": "1.2",
+      "title": "Overview of the Nervous System"
+     },
+     {
+      "id": "1.3",
+      "title": "The Neuron and Neural Firing"
+     },
+     {
+      "id": "1.4",
+      "title": "The Brain"
+     },
+     {
+      "id": "1.5",
+      "title": "Sleep"
+     },
+     {
+      "id": "1.6",
+      "title": "Sensation"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "title": "Cognition",
+    "weight": "15-25%",
+    "topics": [
+     {
+      "id": "2.1",
+      "title": "Perception"
+     },
+     {
+      "id": "2.2",
+      "title": "Thinking, Problem-Solving, Judgments, and Decision-Making"
+     },
+     {
+      "id": "2.3",
+      "title": "Introduction to Memory"
+     },
+     {
+      "id": "2.4",
+      "title": "Encoding Memories"
+     },
+     {
+      "id": "2.5",
+      "title": "Storing Memories"
+     },
+     {
+      "id": "2.6",
+      "title": "Retrieving Memories"
+     },
+     {
+      "id": "2.7",
+      "title": "Forgetting and Other Memory Challenges"
+     },
+     {
+      "id": "2.8",
+      "title": "Intelligence and Achievement"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "title": "Development and Learning",
+    "weight": "15-25%",
+    "topics": [
+     {
+      "id": "3.1",
+      "title": "Themes and Methods in Developmental Psychology"
+     },
+     {
+      "id": "3.2",
+      "title": "Physical Development Across the Lifespan"
+     },
+     {
+      "id": "3.3",
+      "title": "Gender and Sexual Orientation"
+     },
+     {
+      "id": "3.4",
+      "title": "Cognitive Development Across the Lifespan"
+     },
+     {
+      "id": "3.5",
+      "title": "Communication and Language Development"
+     },
+     {
+      "id": "3.6",
+      "title": "Social-Emotional Development Across the Lifespan"
+     },
+     {
+      "id": "3.7",
+      "title": "Classical Conditioning"
+     },
+     {
+      "id": "3.8",
+      "title": "Operant Conditioning"
+     },
+     {
+      "id": "3.9",
+      "title": "Social, Cognitive, and Neurological Factors in Learning"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "title": "Social Psychology and Personality",
+    "weight": "15-25%",
+    "topics": [
+     {
+      "id": "4.1",
+      "title": "Attribution Theory and Person Perception"
+     },
+     {
+      "id": "4.2",
+      "title": "Attitude Formation and Attitude Change"
+     },
+     {
+      "id": "4.3",
+      "title": "Psychology of Social Situations"
+     },
+     {
+      "id": "4.4",
+      "title": "Psychodynamic and Humanistic Theories of Personality"
+     },
+     {
+      "id": "4.5",
+      "title": "Social-Cognitive and Trait Theories of Personality"
+     },
+     {
+      "id": "4.6",
+      "title": "Motivation"
+     },
+     {
+      "id": "4.7",
+      "title": "Emotion"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "title": "Mental and Physical Health",
+    "weight": "15-25%",
+    "topics": [
+     {
+      "id": "5.1",
+      "title": "Introduction to Health Psychology"
+     },
+     {
+      "id": "5.2",
+      "title": "Positive Psychology"
+     },
+     {
+      "id": "5.3",
+      "title": "Explaining and Classifying Psychological Disorders"
+     },
+     {
+      "id": "5.4",
+      "title": "Selection of Categories of Psychological Disorders"
+     },
+     {
+      "id": "5.5",
+      "title": "Treatment of Psychological Disorders"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "code": "AP_USH",
+  "ced": {
+   "url": "https://apcentral.collegeboard.org/media/pdf/ap-us-history-course-and-exam-description.pdf",
+   "effective": "Fall 2026",
+   "verified": "2026-11-30"
+  },
+  "exam": {
+   "questions": 55,
+   "minutes": 55,
+   "unitWeights": [
+    3,
+    4,
+    8,
+    8,
+    8,
+    7,
+    7,
+    7,
+    3
+   ],
+   "frqMinutes": 140
+  },
+  "units": [
+   {
+    "number": 1,
+    "title": "Period 1: 1491–1607",
+    "weight": "4-6%",
+    "topics": [
+     {
+      "id": "1.1",
+      "title": "Contextualizing Period 1"
+     },
+     {
+      "id": "1.2",
+      "title": "Native American Societies Before European Contact"
+     },
+     {
+      "id": "1.3",
+      "title": "European Exploration in the Americas"
+     },
+     {
+      "id": "1.4",
+      "title": "Columbian Exchange, Spanish Exploration, and Conquest"
+     },
+     {
+      "id": "1.5",
+      "title": "Labor, Slavery, and Caste in the Spanish Colonial System"
+     },
+     {
+      "id": "1.6",
+      "title": "Cultural Interactions Between Europeans, Native Americans, and Africans"
+     },
+     {
+      "id": "1.7",
+      "title": "Causation in Period 1"
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "title": "Period 2: 1607–1754",
+    "weight": "6-8%",
+    "topics": [
+     {
+      "id": "2.1",
+      "title": "Contextualizing Period 2"
+     },
+     {
+      "id": "2.2",
+      "title": "European Colonization"
+     },
+     {
+      "id": "2.3",
+      "title": "The Regions of British Colonies"
+     },
+     {
+      "id": "2.4",
+      "title": "Transatlantic Trade"
+     },
+     {
+      "id": "2.5",
+      "title": "Interactions Between American Indians and Europeans"
+     },
+     {
+      "id": "2.6",
+      "title": "Slavery in the British Colonies"
+     },
+     {
+      "id": "2.7",
+      "title": "Colonial Society and Culture"
+     },
+     {
+      "id": "2.8",
+      "title": "Comparison in Period 2"
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "title": "Period 3: 1754–1800",
+    "weight": "10-17%",
+    "topics": [
+     {
+      "id": "3.1",
+      "title": "Contextualizing Period 3"
+     },
+     {
+      "id": "3.2",
+      "title": "The Seven Years' War (The French and Indian War)"
+     },
+     {
+      "id": "3.3",
+      "title": "Taxation Without Representation"
+     },
+     {
+      "id": "3.4",
+      "title": "Philosophical Foundations of the American Revolution"
+     },
+     {
+      "id": "3.5",
+      "title": "The American Revolution"
+     },
+     {
+      "id": "3.6",
+      "title": "The Influence of Revolutionary Ideals"
+     },
+     {
+      "id": "3.7",
+      "title": "The Articles of Confederation"
+     },
+     {
+      "id": "3.8",
+      "title": "The Constitutional Convention and Debates over Ratification"
+     },
+     {
+      "id": "3.9",
+      "title": "The Constitution"
+     },
+     {
+      "id": "3.10",
+      "title": "Shaping a New Republic"
+     },
+     {
+      "id": "3.11",
+      "title": "Developing an American Identity"
+     },
+     {
+      "id": "3.12",
+      "title": "Movement in the Early Republic"
+     },
+     {
+      "id": "3.13",
+      "title": "Continuity and Change in Period 3"
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "title": "Period 4: 1800–1848",
+    "weight": "10-17%",
+    "topics": [
+     {
+      "id": "4.1",
+      "title": "Contextualizing Period 4"
+     },
+     {
+      "id": "4.2",
+      "title": "The Rise of Political Parties and the Era of Jefferson"
+     },
+     {
+      "id": "4.3",
+      "title": "Politics and Regional Interests"
+     },
+     {
+      "id": "4.4",
+      "title": "America on the World Stage"
+     },
+     {
+      "id": "4.5",
+      "title": "Market Revolution: Industrialization"
+     },
+     {
+      "id": "4.6",
+      "title": "Market Revolution: Society and Culture"
+     },
+     {
+      "id": "4.7",
+      "title": "Expanding Democracy"
+     },
+     {
+      "id": "4.8",
+      "title": "Jackson and Federal Power"
+     },
+     {
+      "id": "4.9",
+      "title": "The Development of an American Culture"
+     },
+     {
+      "id": "4.10",
+      "title": "The Second Great Awakening"
+     },
+     {
+      "id": "4.11",
+      "title": "An Age of Reform"
+     },
+     {
+      "id": "4.12",
+      "title": "African Americans in the Early Republic"
+     },
+     {
+      "id": "4.13",
+      "title": "The Society of the South in the Early Republic"
+     },
+     {
+      "id": "4.14",
+      "title": "Causation in Period 4"
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "title": "Period 5: 1844–1877",
+    "weight": "10-17%",
+    "topics": [
+     {
+      "id": "5.1",
+      "title": "Contextualizing Period 5"
+     },
+     {
+      "id": "5.2",
+      "title": "Manifest Destiny"
+     },
+     {
+      "id": "5.3",
+      "title": "The Mexican–American War"
+     },
+     {
+      "id": "5.4",
+      "title": "The Compromise of 1850"
+     },
+     {
+      "id": "5.5",
+      "title": "Sectional Conflict: Regional Differences"
+     },
+     {
+      "id": "5.6",
+      "title": "Failure of Compromise"
+     },
+     {
+      "id": "5.7",
+      "title": "Election of 1860 and Secession"
+     },
+     {
+      "id": "5.8",
+      "title": "Military Conflict in the Civil War"
+     },
+     {
+      "id": "5.9",
+      "title": "Government Policies During the Civil War"
+     },
+     {
+      "id": "5.10",
+      "title": "Reconstruction"
+     },
+     {
+      "id": "5.11",
+      "title": "Failure of Reconstruction"
+     },
+     {
+      "id": "5.12",
+      "title": "Comparison in Period 5"
+     }
+    ]
+   },
+   {
+    "number": 6,
+    "title": "Period 6: 1865–1898",
+    "weight": "10-17%",
+    "topics": [
+     {
+      "id": "6.1",
+      "title": "Contextualizing Period 6"
+     },
+     {
+      "id": "6.2",
+      "title": "Westward Expansion: Economic Development"
+     },
+     {
+      "id": "6.3",
+      "title": "Westward Expansion: Social and Cultural Development"
+     },
+     {
+      "id": "6.4",
+      "title": "The \"New South\""
+     },
+     {
+      "id": "6.5",
+      "title": "Technological Innovation"
+     },
+     {
+      "id": "6.6",
+      "title": "The Rise of Industrial Capitalism"
+     },
+     {
+      "id": "6.7",
+      "title": "Labor in the Gilded Age"
+     },
+     {
+      "id": "6.8",
+      "title": "Immigration and Migration in the Gilded Age"
+     },
+     {
+      "id": "6.9",
+      "title": "Responses to Immigration in the Gilded Age"
+     },
+     {
+      "id": "6.10",
+      "title": "Development of the Middle Class"
+     },
+     {
+      "id": "6.11",
+      "title": "Reform in the Gilded Age"
+     },
+     {
+      "id": "6.12",
+      "title": "Controversies over the Role of Government in the Gilded Age"
+     },
+     {
+      "id": "6.13",
+      "title": "Politics in the Gilded Age"
+     },
+     {
+      "id": "6.14",
+      "title": "Continuity and Change in Period 6"
+     }
+    ]
+   },
+   {
+    "number": 7,
+    "title": "Period 7: 1890–1945",
+    "weight": "10-17%",
+    "topics": [
+     {
+      "id": "7.1",
+      "title": "Contextualizing Period 7"
+     },
+     {
+      "id": "7.2",
+      "title": "Imperialism: Debates"
+     },
+     {
+      "id": "7.3",
+      "title": "The Spanish–American War"
+     },
+     {
+      "id": "7.4",
+      "title": "The Progressives"
+     },
+     {
+      "id": "7.5",
+      "title": "World War I: Military and Diplomacy"
+     },
+     {
+      "id": "7.6",
+      "title": "World War I: Home Front"
+     },
+     {
+      "id": "7.7",
+      "title": "1920s: Innovations in Communication and Technology"
+     },
+     {
+      "id": "7.8",
+      "title": "1920s: Cultural and Political Controversies"
+     },
+     {
+      "id": "7.9",
+      "title": "The Great Depression"
+     },
+     {
+      "id": "7.10",
+      "title": "The New Deal"
+     },
+     {
+      "id": "7.11",
+      "title": "Interwar Foreign Policy"
+     },
+     {
+      "id": "7.12",
+      "title": "World War II: Mobilization"
+     },
+     {
+      "id": "7.13",
+      "title": "World War II: Military"
+     },
+     {
+      "id": "7.14",
+      "title": "Postwar Diplomacy"
+     },
+     {
+      "id": "7.15",
+      "title": "Comparison in Period 7"
+     }
+    ]
+   },
+   {
+    "number": 8,
+    "title": "Period 8: 1945–1980",
+    "weight": "10-17%",
+    "topics": [
+     {
+      "id": "8.1",
+      "title": "Contextualizing Period 8"
+     },
+     {
+      "id": "8.2",
+      "title": "The Cold War from 1945 to 1980"
+     },
+     {
+      "id": "8.3",
+      "title": "The Red Scare"
+     },
+     {
+      "id": "8.4",
+      "title": "Economy after 1945"
+     },
+     {
+      "id": "8.5",
+      "title": "Culture after 1945"
+     },
+     {
+      "id": "8.6",
+      "title": "Early Steps in the Civil Rights Movement (1940s and 1950s)"
+     },
+     {
+      "id": "8.7",
+      "title": "America as a World Power"
+     },
+     {
+      "id": "8.8",
+      "title": "The Vietnam War"
+     },
+     {
+      "id": "8.9",
+      "title": "The Great Society"
+     },
+     {
+      "id": "8.10",
+      "title": "The African American Civil Rights Movement (1960s)"
+     },
+     {
+      "id": "8.11",
+      "title": "The Civil Rights Movement Expands"
+     },
+     {
+      "id": "8.12",
+      "title": "Youth Culture of the 1960s"
+     },
+     {
+      "id": "8.13",
+      "title": "The Environment and Natural Resources from 1968 to 1980"
+     },
+     {
+      "id": "8.14",
+      "title": "Society in Transition"
+     },
+     {
+      "id": "8.15",
+      "title": "Continuity and Change in Period 8"
+     }
+    ]
+   },
+   {
+    "number": 9,
+    "title": "Period 9: 1980–Present",
+    "weight": "4-6%",
+    "topics": [
+     {
+      "id": "9.1",
+      "title": "Contextualizing Period 9"
+     },
+     {
+      "id": "9.2",
+      "title": "Reagan and Conservatism"
+     },
+     {
+      "id": "9.3",
+      "title": "The End of the Cold War"
+     },
+     {
+      "id": "9.4",
+      "title": "A Changing Economy"
+     },
+     {
+      "id": "9.5",
+      "title": "Migration and Immigration in the 1990s and 2000s"
+     },
+     {
+      "id": "9.6",
+      "title": "Challenges of the 21st Century"
+     },
+     {
+      "id": "9.7",
+      "title": "Causation in Period 9"
+     }
+    ]
+   }
+  ]
+ }
+]
