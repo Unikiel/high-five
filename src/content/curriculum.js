@@ -1,7 +1,7 @@
 import { applyFourCourseReview } from './four-review.js';
 import outlines from './outlines.json';
 import references from './references.json';
-import { writtenForms } from '../../base44/shared/cedWritten.js';
+import { writtenForms } from './cedWritten.js';
 import { legacyFrameworks, legacyCurriculum, legacyBank } from './legacy/curriculum.js';
 
 export const CED_VERSION = '2026-12-01';
