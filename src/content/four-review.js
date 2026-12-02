@@ -76,11 +76,17 @@ function addReviewDetails(course, topics) {
     const topic=topics.get(number);
     topic.questions.push(question(topic,course.code+'-review-'+number+'-'+(index+1),row));
   }
-  for (const [id,number,row] of repairs[course.code] || []) {
+  for (const [id,number,row,destination=number] of repairs[course.code] || []) {
     const topic = topics.get(number);
     const index = topic.questions.findIndex(entry=>entry.id===id);
     if (index < 0) throw new Error('Missing reviewed question '+id);
-    topic.questions[index] = {...question(topic,id,row),provenance:'ced-repair'};
+    const target = topics.get(destination);
+    const fixed = {...question(target,id,row),provenance:'ced-repair'};
+    if (target === topic) topic.questions[index] = fixed;
+    else {
+      topic.questions.splice(index,1);
+      target.questions.push(fixed);
+    }
   }
   if (course.code === 'AP_PSYCH') {
     for (const [number,examples] of Object.entries(readingGoals)) topics.get(number).examples=examples;
@@ -91,7 +97,6 @@ function addReviewDetails(course, topics) {
   if (course.code === 'AP_USH') {
     for (const topic of topics.values()) {
       for (const q of topic.questions.filter(row=>Number.isInteger(row.stimulusOrder))) {
-        q.skill=String(usHistorySkills[q.stimulusOrder-1]);
         if (q.stimulusGroup === '9.4') {
           q.question_text = manufacturingGraphic+'\n\n'+q.question_text.split('\n\n').at(-1);
           q.source_url='https://www.bls.gov/opub/btn/volume-9/forty-years-of-falling-manufacturing-employment.htm';
@@ -221,11 +226,6 @@ const practiceAdditions = {
     ['3.8',['1','A player taps the desk before a win in a randomly determined game and then taps before each later round. Which explanation best fits the new habit?','Accidental pairing of the tap with a reinforcing outcome','The tap necessarily caused the win','Punishment increased the rate of every action','Observational learning required an expert model','A chance contingency can support superstitious behavior.']],
   ],
 };
-const usHistorySkills = [
-  3,3,5, 1,1,4,2, 4,3,1,5, 3,4,1,5, 4,5,5,2, 2,2,5,2,
-  4,5,5,1, 5,3,1,3, 4,3,1, 2,1,4,2, 3,4,2, 5,1,1,5,
-  4,1,5, 4,1,3,5, 4,3,5
-];
 const manufacturingGraphic = 'U.S. employment in manufacturing, millions of jobs (rounded)\nJune 1979  ████████████████████  19.6\nJune 2019  █████████████  12.8\nSource: U.S. Bureau of Labor Statistics, “Forty years of falling manufacturing employment.” The agency also reports rising employment in service industries across these decades. The bars show national employment levels.';
 const readingGoals = {
   '4.4':[
@@ -285,4 +285,18 @@ repairs.AP_MICRO.push(
   ['6afa88a43e77787ea8a0574d','6.5',['2','Two equally skilled workers have different information about job vacancies because one can rely on a larger professional network. Which source of inequality is illustrated?','Differences in social capital','A necessary difference in formal education','A change in the definition of a poverty line','A proportional income tax','Identical access to employment information','Networks can expand access to vacancies and referrals even when workers have comparable training.']],
   ['6afa88a43e77787ea8a0574f','6.5',['3','A government provides school meals to lower-income households. A statistical agency measures cash income and excludes in-kind benefits. With cash incomes unchanged, how will this measure respond?','The cash-income Lorenz curve stays the same although access to food improves','The cash-income curve must become the equality line','Every household receives higher wages','The agency must count the meals as cash earnings','The program necessarily increases measured cash inequality','An in-kind benefit affects consumption opportunities while the specified income measure excludes its value.']],
   ['6afa88a43e77787ea8a0574b','6.5',['3','A two-household economy has cash incomes of 30 and 70. A policy transfers 5 from the higher-income household to the lower-income household. With no other changes, which outcome follows?','The poorer half now receives 35% of total cash income and the distribution is more equal','The poorer half receives 25% and inequality rises','Total cash income rises to 110','Both households have identical income','Poverty necessarily disappears at every poverty threshold','New incomes are 35 and 65. The lower household receives more of an unchanged total without overtaking the higher household.']]
+);
+
+repairs.AP_MACRO.push(
+  ['6afa88a43e77787ea8a05756','1.1',['1','A town can provide an additional bus route free to passengers. Why is the route still economically scarce?','Drivers, buses and road space have competing uses','A zero fare guarantees unlimited capacity','Publicly owned resources have no opportunity cost','The town must charge the market price to use resources','Demand cannot exceed supply at a zero fare','Choosing the route assigns scarce inputs to transport and forgoes other uses.']],
+  ['6afa88a43e77787ea8a05757','1.1',['2','Why can the opportunity cost of extra grain rise as a society moves along its frontier toward grain production?','Later resources switched into grain are better suited to other output','All land is equally productive in both uses','The frontier moves inward with every trade','The price of grain must be rising','Opportunity cost is fixed on every frontier','The output forgone per extra unit increases when progressively less suitable resources switch uses.'],'1.2'],
+  ['6afa88a43e77787ea8a05753','1.1',['2','An efficient farm moves from 100 corn and zero wheat to 80 corn and 50 wheat. What is the average opportunity cost per extra unit of wheat on this move?','0.4 corn','2.5 corn','20 corn','50 corn','80 corn','The move gives up 20 corn to gain 50 wheat, or 20/50=0.4 corn per wheat.'],'1.2'],
+  ['6afa8966617119de0e1d3b08','1.1',['1','What is the defining feature of an output combination on a downward-sloping production possibilities frontier?','More of one output requires sacrificing some of the other with present resources and technology','Both outputs must be equally valuable to consumers','The combination must maximize every household’s utility','The economy has no idle resources at any point inside the frontier','Technology must improve to move along the frontier','A frontier point is productively efficient. Different efficient combinations can meet different preferences.'],'1.2'],
+  ['6afa8966617119de0e1d3b07','1.1',['2','A straight-line frontier connects (100 wheat, 0 tractors) and (0 wheat, 50 tractors). A country produces 50 wheat and 10 tractors. Where is this combination?','Inside the frontier','On the frontier at its midpoint','Outside the frontier','At the maximum tractor output for 50 wheat','At the wheat intercept','At 50 wheat the line allows 25 tractors. Ten tractors at the same wheat output uses less than capacity.'],'1.2']
+);
+repairs.AP_MICRO.push(
+  ['6afa7de4abebf15bdadeb646','1.1',['2','Along a straight segment of its frontier, an economy changes from (10 X, 0 Y) to (8 X, 2 Y). What is its opportunity cost per additional unit of Y on this segment?','1 X','2 X','4 X','5 X','8 X','Two units of X are forgone to gain two units of Y. Divide the loss by the gain.'],'1.3'],
+  ['6afa7de4abebf15bdadeb644','1.1',['3','A technology improves only the production of capital goods. What happens to a two-good frontier if all resources could still produce the same maximum number of consumer goods?','The capital-goods intercept moves outward and the consumer-goods intercept stays fixed','Both intercepts must increase by the same amount','Both intercepts fall','Only the consumer-goods intercept increases','The improvement causes only a move along the old frontier','The increase in productive capacity affects the capital-goods axis. The question holds maximum consumer output constant.'],'1.3'],
+  ['6afa7de4abebf15bdadeb642','1.1',['2','With unchanged resources and technology, a firm moves from its frontier to a point strictly inside it. What conclusion is justified?','It could produce more of at least one good without reducing the other','All employees must have been dismissed','The economy has exhausted its technology','Both goods necessarily became relatively cheaper','The interior point is productively efficient','Underuse or inefficient use of resources can place production inside the frontier. The diagram alone cannot distinguish the causes.'],'1.3'],
+  ['6afa7de4abebf15bdadeb641','1.1',['1','When must increasing production of X require sacrificing some Y in the standard two-good model?','When production is already on a downward-sloping frontier with fixed resources and technology','Whenever the economy has idle resources','Whenever buyers pay cash','Only when the money price of Y rises','Only when X and Y are equally valuable','A move along that frontier means producing more X uses resources already producing Y.'],'1.3']
 );
