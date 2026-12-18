@@ -1,0 +1,40 @@
+{
+  "name": "AiJobUsage",
+  "type": "object",
+  "properties": {
+    "day": {
+      "type": "string",
+      "description": "UTC date (YYYY-MM-DD) this tally covers"
+    },
+    "calls": {
+      "type": "number",
+      "default": 0,
+      "description": "AI calls the background content jobs have used on that day"
+    }
+  },
+  "required": [
+    "day"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

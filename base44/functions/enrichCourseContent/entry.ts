@@ -1,5 +1,6 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
 import { COURSE_NAMES, COURSE_SUBJECT, courseCodeOf, courseScope } from '../../shared/courseNames.ts';
+import { BUDGET_REACHED, reserveAiCalls } from '../../shared/aiBudget.ts';
 
 const AUTOMATION_TOKEN = 'hf-enrich-v2-8f3k2m9xq7';
 const CONTENT_VERSION = 2;
@@ -64,6 +65,9 @@ Deno.serve(async (req) => {
 
     if (pending.length === 0) {
       return Response.json({ enriched: 0, remaining: 0 });
+    }
+    if (!(await reserveAiCalls(base44, pending.length))) {
+      return Response.json({ enriched: 0, skipped: BUDGET_REACHED, remaining: pendingAll.length });
     }
 
     const startTime = Date.now();

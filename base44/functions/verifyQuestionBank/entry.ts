@@ -1,5 +1,6 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.54';
 import { verifyQuestions } from '../../shared/questionChecks.ts';
+import { BUDGET_REACHED, reserveAiCalls } from '../../shared/aiBudget.ts';
 
 const MAX_PER_RUN = 96;
 
@@ -21,6 +22,9 @@ export default async function (req) {
     const query = Array.isArray(body.ids) ? { id: { $in: body.ids } } : unchecked;
     const questions = await Question.filter(query, 'created_date', limit);
     if (questions.length === 0) return Response.json({ checked: 0, remaining: 0 });
+    if (!(await reserveAiCalls(base44, Math.ceil(questions.length / 8)))) {
+      return Response.json({ checked: 0, skipped: BUDGET_REACHED });
+    }
 
     const verdicts = await verifyQuestions(base44, questions);
     const changes = [];

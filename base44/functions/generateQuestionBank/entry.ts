@@ -1,6 +1,7 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
 import { courseCodeOf, courseScope } from '../../shared/courseNames.ts';
 import { LETTERS, SELF_DOUBT, shuffleOptions, verifyQuestions } from '../../shared/questionChecks.ts';
+import { BUDGET_REACHED, reserveAiCalls } from '../../shared/aiBudget.ts';
 import { QUESTIONS_SCHEMA, buildPrompt } from './prompt.ts';
 
 const AUTOMATION_TOKEN = 'hf-qbank-v1-2p8d4n7wk3';
@@ -80,6 +81,13 @@ Deno.serve(async (req) => {
 
     const chunks = [];
     for (let i = 0; i < pending.length; i += TOPICS_PER_CALL) chunks.push(pending.slice(i, i + TOPICS_PER_CALL));
+
+    // One writing call per chunk, plus one answer-check call per eight drafted questions.
+    const aiCalls = chunks.length + Math.ceil(pending.reduce((sum, topic) => sum + topic.needed, 0) / 8);
+    if (!(await reserveAiCalls(base44, aiCalls))) {
+      return Response.json({ generated: 0, skipped: BUDGET_REACHED, remaining: pendingAll.length });
+    }
+
     const written = await Promise.allSettled(chunks.map((chunk) => writeQuestions(base44, chunk)));
     const failure = written.find((result) => result.status === 'rejected');
     if (failure && written.every((result) => result.status === 'rejected')) throw failure.reason;

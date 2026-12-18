@@ -1,6 +1,7 @@
 import { createClientFromRequest } from 'npm:@base44/sdk@0.8.54';
 import { courseCodeOf, courseScope } from '../../shared/courseNames.ts';
 import { SELF_DOUBT } from '../../shared/questionChecks.ts';
+import { BUDGET_REACHED, reserveAiCalls } from '../../shared/aiBudget.ts';
 import { FREE_RESPONSE_SCHEMA, buildPrompt } from './prompt.ts';
 import { checkFreeResponse } from './check.ts';
 
@@ -90,6 +91,12 @@ export default async function (req) {
 
     const chunks = [];
     for (let i = 0; i < pending.length; i += TOPICS_PER_CALL) chunks.push(pending.slice(i, i + TOPICS_PER_CALL));
+
+    // Each chunk costs one writing call and one audit call.
+    if (!(await reserveAiCalls(base44, chunks.length * 2))) {
+      return Response.json({ generated: 0, skipped: BUDGET_REACHED, remaining_topics: pendingAll.length });
+    }
+
     const written = await Promise.allSettled(chunks.map((chunk) => writeChunk(base44, chunk)));
     if (written.every((result) => result.status === 'rejected')) throw written[0].reason;
 

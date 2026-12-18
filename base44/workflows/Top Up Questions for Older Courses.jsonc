@@ -1,23 +1,4 @@
 {
-  "trigger": {
-    "condition": null,
-    "config": {
-      "trigger_type": "scheduled",
-      "events": [],
-      "schedule_mode": "interval",
-      "cron_expression": null,
-      "one_time_date": null,
-      "timezone": "UTC",
-      "interval_value": 5,
-      "interval_unit": "minutes",
-      "interval_anchor": null,
-      "ends_type": "after_count",
-      "ends_on_date": null,
-      "ends_after_count": 100
-    }
-  },
-  "description": "Brings every topic in the ten original AP courses up to nine answer-checked practice questions, eight topics per run",
-  "name": "Top Up Questions for Older Courses",
   "definition": {
     "document": {
       "dsl": "1.0.0",
@@ -55,5 +36,24 @@
         }
       }
     ]
-  }
+  },
+  "name": "Top Up Questions for Older Courses",
+  "trigger": {
+    "condition": null,
+    "config": {
+      "trigger_type": "scheduled",
+      "events": [],
+      "schedule_mode": "recurring",
+      "cron_expression": "0 */4 * * *",
+      "one_time_date": null,
+      "timezone": "Asia/Singapore",
+      "interval_value": null,
+      "interval_unit": null,
+      "interval_anchor": null,
+      "ends_type": "after_count",
+      "ends_on_date": null,
+      "ends_after_count": 45
+    }
+  },
+  "description": "Brings every topic in the ten original AP courses up to nine answer-checked practice questions, eight topics per run, every four hours. Stops by itself after 45 runs, and never spends more than the shared daily AI limit"
 }
